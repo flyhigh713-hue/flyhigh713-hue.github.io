@@ -4,14 +4,45 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
-      "title": "예진원 국내산 ABC주스, 80ml, 35개",
+      "title": "신선한 대란, 30구, 1박스",
+      "category": "먹거리",
+      "partner": "쿠팡",
+      "price": 7880,
+      "url": "https://link.coupang.com/a/i3Le82ty5k",
+      "image": "images/egg.jpg",
+      "hook": "리뷰 6만 2천개! 30구 7,880원(한 개 263원꼴), 한 달에 20만 명이 사 간 계란이에요. 오늘 밤 8시 전에 주문하면 바로 와요.",
+      "dateAdded": "2026-11-29"
+    },
+    {
+      "title": "곰곰 국내산 썰은 배추 김치, 1kg, 1개",
+      "category": "먹거리",
+      "partner": "쿠팡",
+      "price": 7900,
+      "originalPrice": 11990,
+      "url": "https://link.coupang.com/a/i3LjCelhls",
+      "image": "images/kimchi.jpg",
+      "hook": "34% 할인! 국내산 배추로 담근 1kg 7,900원, 리뷰 7만 개 넘은 김치예요.",
+      "dateAdded": "2026-11-29"
+    },
+    {
+      "title": "꿀이구마 호박 찹쌀 약과, 30g, 30개",
       "category": "먹거리",
       "partner": "토스쇼핑",
       "price": 6900,
-      "url": "https://toss.shopping/_m/pYuMubBw",
-      "image": "images/abcjuice.jpg",
-      "hook": "평점 4.7(리뷰 18,903개)! 사과·비트·당근 100% 착즙 35포 6,900원, 30일 내 최저가예요.",
-      "dateAdded": "2026-11-28"
+      "url": "https://toss.shopping/_m/fPBdyA4t",
+      "image": "images/yakgwa.jpg",
+      "hook": "평점 4.7(리뷰 1만 9,600개) 약과 1위! 30개 6,900원, 30일 내 최저가예요.",
+      "dateAdded": "2026-11-29"
+    },
+    {
+      "title": "외갓집 소갈비탕, 650g, 4팩",
+      "category": "먹거리",
+      "partner": "토스쇼핑",
+      "price": 14900,
+      "url": "https://toss.shopping/_m/VGiQSHou",
+      "image": "images/galbitang.jpg",
+      "hook": "평점 4.4(리뷰 3,964개) 즉석탕 인기 9위! 650g 4팩 14,900원, 30일 내 최저가예요.",
+      "dateAdded": "2026-11-29"
     },
     {
       "title": "코멧 포켓용 핫팩, 100g, 15개",
@@ -36,34 +67,14 @@
       "dateAdded": "2026-11-28"
     },
     {
-      "title": "리벤스 소프트 클린 화장실 비데티슈, 60매, 10팩",
-      "category": "생활템",
-      "partner": "토스쇼핑",
-      "price": 8770,
-      "url": "https://toss.shopping/_m/TsDv6ygf",
-      "image": "images/bidetissue.jpg",
-      "hook": "평점 4.7(리뷰 906개) 베스트판매자! 60매 10팩 8,770원, 30일 내 최저가예요.",
-      "dateAdded": "2026-11-28"
-    },
-    {
-      "title": "한입과득 청송 부사사과, 가정용, 2kg, 1박스",
-      "category": "먹거리",
-      "partner": "토스쇼핑",
-      "price": 6900,
-      "url": "https://toss.shopping/_m/NCkbrKd",
-      "image": "images/apple.jpg",
-      "hook": "2kg 6,900원, 평점 4.3(리뷰 1,384개) 내일 도착하는 청송 부사사과예요.",
-      "dateAdded": "2026-11-27"
-    },
-    {
       "title": "햇반 흑미밥 작은공기, 130g, 12개",
       "category": "먹거리",
       "partner": "쿠팡",
-      "price": 10980,
+      "price": 11220,
       "originalPrice": 27560,
       "url": "https://link.coupang.com/a/i0sLqnstjg",
       "image": "images/haetban.jpg",
-      "hook": "60% 할인! 한 달에 8,000명 넘게 산 밥, 12개 10,980원이에요.",
+      "hook": "59% 할인! 한 달에 8,000명 넘게 산 밥, 12개 11,220원이에요.",
       "dateAdded": "2026-11-27"
     },
     {
@@ -75,6 +86,16 @@
       "url": "https://link.coupang.com/a/i0sOxscaSO",
       "image": "images/persil.jpg",
       "hook": "63% 할인! 2L 8,270원, 밤 9시 전 주문하면 내일 새벽에 도착해요.",
+      "dateAdded": "2026-11-27"
+    },
+    {
+      "title": "한입과득 청송 부사사과, 가정용, 2kg, 1박스",
+      "category": "먹거리",
+      "partner": "토스쇼핑",
+      "price": 6900,
+      "url": "https://toss.shopping/_m/NCkbrKd",
+      "image": "images/apple.jpg",
+      "hook": "2kg 6,900원, 평점 4.3(리뷰 1,384개) 내일 도착하는 청송 부사사과예요.",
       "dateAdded": "2026-11-27"
     }
   ]
