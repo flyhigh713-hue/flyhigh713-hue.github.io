@@ -67,7 +67,8 @@ GitHub Pages로 https://flyhigh713-hue.github.io/ 에서 열립니다.
 
 - 누르면 하트가 채워지고, 누른 상태는 그 브라우저의 `localStorage`(`dd_likes`)에 저장돼 새로고침해도 유지됩니다. 한 번 더 누르면 취소됩니다.
 - 누를 때마다 통계 서버(`STATS_ENDPOINT`)로 `deal_like`(취소는 `deal_unlike`) 이벤트가 전송됩니다.
-- 상품별 좋아요 수 집계와 `stats.html` 표시는 통계 서버(Apps Script)가 `totalLikes` / `deals[].likes`를 돌려줄 때 나타납니다. 현재 라이브 서버는 `deal_like`를 `invalid type`으로 거부하므로, `apps-script/ddokdeal-stats-Code.gs`를 Apps Script 편집기에 붙여넣고 **배포 > 배포 관리 > 편집 > 새 버전**으로 재배포해야 숫자가 쌓입니다.
+- 상품별 좋아요 수는 통계 서버가 `totalLikes` / `deals[].likes`로 돌려주고, `stats.html`의 ❤️ KPI·상품표·차트에 표시됩니다.
+- 백엔드는 `apps-script/ddokdeal-stats-Code.gs`(Google Apps Script, 배포 버전 2 · 2026-11-29)이며, 배포 URL(`STATS_ENDPOINT`)은 그대로입니다. 코드를 고치면 **배포 > 배포 관리 > 편집 > 새 버젼**으로 재배포해야 반영됩니다.
 
 ## 참고
 
