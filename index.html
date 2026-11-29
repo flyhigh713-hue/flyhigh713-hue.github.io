@@ -379,6 +379,40 @@
   }
   .cta.is-disabled:hover .arrow{transform:none}
 
+  /* ---------- 좋아요 ---------- */
+  .cta-row{display:flex;align-items:stretch;gap:8px;margin-top:14px}
+  .cta-row .cta{margin-top:0;flex:1 1 auto;min-width:0}
+
+  .like{
+    flex:0 0 auto;
+    display:inline-flex;align-items:center;justify-content:center;gap:5px;
+    height:44px;padding:0 12px;
+    border:1px solid var(--line);border-radius:14px;
+    background:#fff;color:#B9ACA3;
+    font-size:13px;font-weight:800;letter-spacing:-.2px;
+    cursor:pointer;
+    transition:border-color .18s ease,color .18s ease,background .18s ease,transform .16s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .like svg{width:17px;height:17px;flex:0 0 auto}
+  .like .heart-fill{
+    opacity:0;transform:scale(.5);transform-origin:12px 12px;
+    transition:opacity .16s ease,transform .24s cubic-bezier(.22,.8,.3,1);
+  }
+  .like:hover{border-color:#FFD2C5;color:#FF7B5C}
+  .like:active{transform:scale(.96)}
+  .like[aria-pressed="true"]{
+    border-color:#FFD0C2;background:var(--accent-soft);color:var(--accent-dark);
+  }
+  .like[aria-pressed="true"] .heart-fill{opacity:1;transform:none}
+  .like.pop{animation:likePop .34s cubic-bezier(.22,.8,.3,1)}
+  @keyframes likePop{0%{transform:scale(1)}42%{transform:scale(1.14)}100%{transform:scale(1)}}
+
+  @media (max-width:359px){
+    .like{padding:0 10px}
+    .like .like-text{display:none}
+  }
+
   .disclosure{
     margin:9px 0 0;
     font-size:10.5px;font-weight:500;line-height:1.5;color:#BCB2AA;letter-spacing:-.1px;
@@ -534,6 +568,30 @@
   var DISCLOSURE_FULL = "이 포스팅은 토스 쉐어링크 / 쿠팡 파트너스 활동의 일환으로 이에 따른 일정액의 수수료를 제공받습니다.";
 
   var state = { deals: [], category: "전체", query: "" };
+
+  /* 좋아요는 이 브라우저에만 저장합니다(localStorage). */
+  var LIKES_KEY = "dd_likes";
+
+  function readLikes() {
+    try {
+      var raw = localStorage.getItem(LIKES_KEY);
+      var obj = raw ? JSON.parse(raw) : null;
+      if (!obj || typeof obj !== "object") return {};
+      var out = {};
+      for (var k in obj) {
+        if (Object.prototype.hasOwnProperty.call(obj, k) && obj[k]) out[k] = 1;
+      }
+      return out;
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function saveLikes() {
+    try { localStorage.setItem(LIKES_KEY, JSON.stringify(likes)); } catch (e) {}
+  }
+
+  var likes = readLikes();
 
   var el = {
     siteTitle: document.getElementById("siteTitle"),
@@ -768,6 +826,18 @@
       ? '<a class="cta" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">특가 보러가기 <span class="arrow" aria-hidden="true">→</span></a>'
       : '<span class="cta is-disabled" role="link" aria-disabled="true" title="링크 준비 중이에요">특가 보러가기 <span class="arrow" aria-hidden="true">→</span></span>';
 
+    var liked = !!likes[deal.id];
+    var likeLabel = liked ? "좋아요 취소" : "좋아요";
+    var likeBtn = '<button type="button" class="like" data-like="' + esc(deal.id) + '"' +
+      ' aria-pressed="' + (liked ? "true" : "false") + '"' +
+      ' aria-label="' + likeLabel + '" title="' + likeLabel + '">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+        '<path class="heart-fill" d="M12 21s-8-4.35-8-10a5 5 0 0 1 8-3 5 5 0 0 1 8 3c0 5.65-8 10-8 10Z" fill="currentColor" stroke="none"/>' +
+        '<path d="M12 21s-8-4.35-8-10a5 5 0 0 1 8-3 5 5 0 0 1 8 3c0 5.65-8 10-8 10Z"/>' +
+      "</svg>" +
+      '<span class="like-text">좋아요</span>' +
+      "</button>";
+
     var disclosure = deal.partner.name
       ? deal.partner.name + " 활동의 일환으로 일정액의 수수료를 제공받습니다."
       : "파트너스 활동의 일환으로 일정액의 수수료를 제공받을 수 있습니다.";
@@ -787,7 +857,7 @@
           (deal.hook ? '<p class="hook">' + esc(deal.hook) + "</p>" : "") +
           priceHtml +
         "</div>" +
-        cta +
+        '<div class="cta-row">' + cta + likeBtn + "</div>" +
         '<p class="disclosure">' + esc(disclosure) + "</p>" +
       "</div>" +
     "</article>";
@@ -963,6 +1033,41 @@
   }
 
   /* ---------- events ---------- */
+
+  /* ❤️ 좋아요 토글 — 상태는 localStorage, 반응은 통계(deal_like / deal_unlike)로 전송 */
+  el.list.addEventListener("click", function (event) {
+    var btn = event.target.closest ? event.target.closest(".like") : null;
+    if (!btn) return;
+    event.preventDefault();
+    var card = btn.closest(".card");
+    var id = btn.getAttribute("data-like") || (card ? card.getAttribute("data-deal-id") : "") || "";
+    if (!id) return;
+
+    var wasLiked = btn.getAttribute("aria-pressed") === "true";
+    if (wasLiked) {
+      delete likes[id];
+    } else {
+      likes[id] = 1;
+    }
+    saveLikes();
+
+    var label = wasLiked ? "좋아요" : "좋아요 취소";
+    btn.setAttribute("aria-pressed", wasLiked ? "false" : "true");
+    btn.setAttribute("aria-label", label);
+    btn.title = label;
+
+    if (!wasLiked) {
+      btn.classList.remove("pop");
+      void btn.offsetWidth;
+      btn.classList.add("pop");
+    }
+
+    track(wasLiked ? "deal_unlike" : "deal_like", {
+      deal_id: id,
+      deal_title: card ? card.getAttribute("data-deal-title") || "" : "",
+      partner: card ? card.getAttribute("data-partner") || "" : ""
+    });
+  });
 
   el.list.addEventListener("click", function (event) {
     var card = event.target.closest ? event.target.closest(".card") : null;

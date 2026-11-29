@@ -61,6 +61,14 @@ GitHub Pages로 https://flyhigh713-hue.github.io/ 에서 열립니다.
 목록 위에 안내 배너가 자동으로 나타나고, 빈 목록 화면에도 입장 버튼이 생깁니다.
 비워 두면 배너는 보이지 않습니다.
 
+## 상품 카드 ❤️ 좋아요
+
+카드마다 오른쪽 아래(특가 보러가기 옆)에 **❤️ 좋아요** 버튼이 있습니다.
+
+- 누르면 하트가 채워지고, 누른 상태는 그 브라우저의 `localStorage`(`dd_likes`)에 저장돼 새로고침해도 유지됩니다. 한 번 더 누르면 취소됩니다.
+- 누를 때마다 통계 서버(`STATS_ENDPOINT`)로 `deal_like`(취소는 `deal_unlike`) 이벤트가 전송됩니다.
+- 상품별 좋아요 수 집계와 `stats.html` 표시는 통계 서버(Apps Script)가 `totalLikes` / `deals[].likes`를 돌려줄 때 나타납니다. 현재 라이브 서버는 `deal_like`를 `invalid type`으로 거부하므로, `apps-script/ddokdeal-stats-Code.gs`를 Apps Script 편집기에 붙여넣고 **배포 > 배포 관리 > 편집 > 새 버전**으로 재배포해야 숫자가 쌓입니다.
+
 ## 참고
 
 - 데이터는 `deals.json?v=타임스탬프`로 `no-store` 요청해서 항상 최신 내용을 읽습니다.

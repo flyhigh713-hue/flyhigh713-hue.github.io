@@ -97,7 +97,7 @@
 
   /* KPIs */
   .kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0 0}
-  @media (min-width:760px){.kpis{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}}
+  @media (min-width:760px){.kpis{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}}
   .kpi{
     background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);
     box-shadow:var(--shadow);padding:15px 16px 16px;
@@ -222,6 +222,11 @@
       <p class="kpi-value" id="kpiChat">–</p>
       <p class="kpi-sub" id="kpiChatSub">클릭률 –</p>
     </div>
+    <div class="kpi">
+      <div class="kpi-label"><i style="background:#E5487A"></i>❤️ 좋아요</div>
+      <p class="kpi-value" id="kpiLike">–</p>
+      <p class="kpi-sub" id="kpiLikeSub">상품 카드 반응</p>
+    </div>
   </section>
 
   <div class="banner empty" id="emptyBanner" hidden>
@@ -254,11 +259,12 @@
             <th style="width:46px">순위</th>
             <th>상품</th>
             <th class="num">클릭</th>
+            <th class="num">❤️</th>
             <th class="num">CTR</th>
           </tr>
         </thead>
         <tbody id="dealTableBody">
-          <tr><td colspan="4" class="muted">–</td></tr>
+          <tr><td colspan="5" class="muted">–</td></tr>
         </tbody>
       </table>
     </div>
@@ -274,6 +280,7 @@
 
   <p class="note">
     방문자 수와 상품 클릭률(CTR)·오픈채팅 클릭률은 똑딜 사이트에서 실시간으로 집계돼요.
+    상품 카드의 ❤️ 좋아요도 함께 집계되며, 통계 서버가 좋아요 수를 돌려주기 시작하면 순위표와 차트에 숫자로 보여요.
     실제 구매 전환율은 쿠팡파트너스·토스 쉐어링크 리포트에서 확인할 수 있어요.
     이 페이지는 검색에 노출되지 않으며, 똑딜 사이트 어디에도 링크가 없어요.
   </p>
@@ -304,6 +311,8 @@
     kpiDealSub: document.getElementById("kpiDealSub"),
     kpiChat: document.getElementById("kpiChat"),
     kpiChatSub: document.getElementById("kpiChatSub"),
+    kpiLike: document.getElementById("kpiLike"),
+    kpiLikeSub: document.getElementById("kpiLikeSub"),
     emptyBanner: document.getElementById("emptyBanner"),
     errorBanner: document.getElementById("errorBanner"),
     errorText: document.getElementById("errorText"),
@@ -441,7 +450,12 @@
     el.kpiChat.textContent = num(s.totalOpenchatClicks);
     el.kpiChatSub.innerHTML = "클릭률 <b>" + pct(s.openchatCtr) + "</b>";
 
-    var noData = !s.totalVisits && !s.totalDealClicks && !s.totalOpenchatClicks;
+    /* 좋아요: 통계 서버가 totalLikes를 돌려줄 때만 숫자로 표시 */
+    var hasLikeStat = typeof s.totalLikes === "number";
+    el.kpiLike.textContent = hasLikeStat ? num(s.totalLikes) : "–";
+    el.kpiLikeSub.textContent = hasLikeStat ? "상품 카드 ❤️ 누른 수" : "통계 서버 반영 후 집계";
+
+    var noData = !s.totalVisits && !s.totalDealClicks && !s.totalOpenchatClicks && !s.totalLikes;
     el.emptyBanner.hidden = !noData;
 
     renderDaily(data.daily || []);
@@ -563,36 +577,50 @@
     });
     var clicks = top.map(function (d) { return d.clicks; });
     var ctr = top.map(function (d) { return d.ctr; });
+    var likes = top.map(function (d) { return Number(d.likes) || 0; });
+    var likeTotal = deals.reduce(function (a, d) { return a + (Number(d.likes) || 0); }, 0);
+
+    var datasets = [
+      {
+        type: "bar",
+        label: "클릭 수",
+        data: clicks,
+        backgroundColor: "rgba(255,90,60,.85)",
+        borderRadius: 6,
+        maxBarThickness: 20,
+        order: 2
+      },
+      {
+        type: "line",
+        label: "CTR (%)",
+        data: ctr,
+        xAxisID: "x2",
+        borderColor: "#2A6BF2",
+        backgroundColor: "#2A6BF2",
+        borderWidth: 2,
+        tension: 0.3,
+        pointRadius: 4,
+        pointHoverRadius: 6,
+        pointStyle: "circle",
+        order: 1
+      }
+    ];
+
+    /* 좋아요 기록이 있을 때만 막대를 하나 더 보여줍니다. */
+    if (likeTotal > 0) {
+      datasets.splice(1, 0, {
+        type: "bar",
+        label: "❤️ 좋아요",
+        data: likes,
+        backgroundColor: "rgba(229,72,122,.85)",
+        borderRadius: 6,
+        maxBarThickness: 20,
+        order: 2
+      });
+    }
 
     charts.deals = new Chart(ctx, {
-      data: {
-        labels: labels,
-        datasets: [
-          {
-            type: "bar",
-            label: "클릭 수",
-            data: clicks,
-            backgroundColor: "rgba(255,90,60,.85)",
-            borderRadius: 6,
-            maxBarThickness: 20,
-            order: 2
-          },
-          {
-            type: "line",
-            label: "CTR (%)",
-            data: ctr,
-            xAxisID: "x2",
-            borderColor: "#2A6BF2",
-            backgroundColor: "#2A6BF2",
-            borderWidth: 2,
-            tension: 0.3,
-            pointRadius: 4,
-            pointHoverRadius: 6,
-            pointStyle: "circle",
-            order: 1
-          }
-        ]
-      },
+      data: { labels: labels, datasets: datasets },
       options: {
         indexAxis: "y",
         responsive: true,
@@ -623,7 +651,7 @@
             grid: { color: "#F4EDE5" },
             border: { display: false },
             ticks: { font: chartFont(10.5), color: "#A79C94", precision: 0 },
-            title: { display: true, text: "클릭 수", font: chartFont(10.5), color: "#A79C94" }
+            title: { display: true, text: likeTotal > 0 ? "클릭·좋아요 수" : "클릭 수", font: chartFont(10.5), color: "#A79C94" }
           },
           x2: {
             beginAtZero: true,
@@ -644,7 +672,7 @@
 
     /* 순위 표 */
     if (!deals.length) {
-      el.dealTableBody.innerHTML = '<tr><td colspan="4" class="muted" style="padding:16px 8px">아직 상품 클릭이 없어요. 상품 카드를 누르면 여기에 순위가 쌓여요.</td></tr>';
+      el.dealTableBody.innerHTML = '<tr><td colspan="5" class="muted" style="padding:16px 8px">아직 상품 클릭이 없어요. 상품 카드를 누르면 여기에 순위가 쌓여요.</td></tr>';
       return;
     }
     el.dealTableBody.innerHTML = deals.map(function (d, i) {
@@ -654,6 +682,7 @@
         '<td><span class="rank' + (i < 3 ? " top" : "") + '">' + (i + 1) + "</span></td>" +
         '<td><span class="deal-name">' + esc(title) + "</span>" + partner + "</td>" +
         '<td class="num">' + num(d.clicks) + "</td>" +
+        '<td class="num">' + (typeof d.likes === "number" ? num(d.likes) : "–") + "</td>" +
         '<td class="num">' + pct(d.ctr) + "</td>" +
         "</tr>";
     }).join("");
