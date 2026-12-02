@@ -84,7 +84,11 @@
     padding-top:10px;padding-bottom:10px;
   }
 
-  .brand{display:flex;align-items:center;gap:11px;min-width:0}
+  .header-top{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+  }
+
+  .brand{display:flex;align-items:center;gap:11px;min-width:0;flex:1 1 auto}
 
   .brand-mark{
     flex:0 0 auto;
@@ -105,6 +109,26 @@
   .brand-sub{
     font-size:11.5px;font-weight:600;color:var(--ink-3);letter-spacing:-.1px;
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+
+  /* ---------- 공유 버튼 ---------- */
+  .share-site{
+    flex:0 0 auto;
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    height:38px;padding:0 13px;
+    border:1px solid var(--line);border-radius:12px;
+    background:#fff;color:var(--ink-2);
+    font-size:13px;font-weight:800;letter-spacing:-.2px;
+    cursor:pointer;-webkit-tap-highlight-color:transparent;
+    transition:border-color .18s ease,color .18s ease,background .18s ease,transform .16s ease;
+  }
+  .share-site svg{width:16px;height:16px;flex:0 0 auto}
+  .share-site:hover{border-color:#FFD2C5;color:var(--accent-dark);background:#FFFAF7}
+  .share-site:active{transform:scale(.96)}
+
+  @media (max-width:359px){
+    .share-site{padding:0 10px}
+    .share-site .share-site-text{display:none}
   }
 
   .search-wrap{position:relative;width:100%}
@@ -146,10 +170,14 @@
   .search-clear[hidden]{display:none}
 
   @media (min-width:720px){
-    .header-inner{flex-direction:row;align-items:center;justify-content:space-between;gap:28px;padding-top:16px;padding-bottom:16px}
-    .search-wrap{flex:0 1 380px;width:380px}
+    .header-inner{flex-direction:row;align-items:center;justify-content:space-between;gap:20px;padding-top:16px;padding-bottom:16px}
+    .header-top{display:contents}
+    .header-inner .brand{order:1}
+    .header-inner .search-wrap{order:2;flex:0 1 380px;width:380px}
+    .header-inner .share-site{order:3}
     .brand-text strong{font-size:21px}
     .brand-mark{width:40px;height:40px;border-radius:14px}
+    .share-site{height:42px;padding:0 16px;font-size:13.5px}
   }
 
   /* ---------- main ---------- */
@@ -413,6 +441,37 @@
     .like .like-text{display:none}
   }
 
+  /* 카드별 공유 */
+  .share-card{
+    flex:0 0 auto;
+    display:inline-flex;align-items:center;justify-content:center;
+    width:44px;height:44px;padding:0;
+    border:1px solid var(--line);border-radius:14px;
+    background:#fff;color:#B9ACA3;
+    cursor:pointer;
+    transition:border-color .18s ease,color .18s ease,background .18s ease,transform .16s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .share-card svg{width:18px;height:18px;flex:0 0 auto}
+  .share-card:hover{border-color:#FFD2C5;color:#FF7B5C;background:#FFFAF7}
+  .share-card:active{transform:scale(.96)}
+
+  /* ---------- 토스트 ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));
+    z-index:60;
+    display:inline-flex;align-items:center;gap:8px;
+    max-width:min(92vw,420px);
+    padding:11px 16px;border-radius:999px;
+    background:rgba(30,26,23,.94);color:#fff;
+    font-size:13.5px;font-weight:700;letter-spacing:-.2px;line-height:1.4;
+    box-shadow:0 14px 30px -14px rgba(30,26,23,.7);
+    opacity:0;pointer-events:none;
+    transform:translate(-50%,12px);
+    transition:opacity .2s ease,transform .26s cubic-bezier(.22,.8,.3,1);
+  }
+  .toast.is-on{opacity:1;transform:translate(-50%,0)}
+
   .disclosure{
     margin:9px 0 0;
     font-size:10.5px;font-weight:500;line-height:1.5;color:#BCB2AA;letter-spacing:-.1px;
@@ -465,18 +524,27 @@
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="./" aria-label="똑딜 홈으로">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M5.5 8h13l-1.05 10.1a2.2 2.2 0 0 1-2.2 2H8.75a2.2 2.2 0 0 1-2.2-2L5.5 8Z"/>
-          <path d="M9 8V6.6a3 3 0 0 1 6 0V8"/>
+    <div class="header-top">
+      <a class="brand" href="./" aria-label="똑딜 홈으로">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5.5 8h13l-1.05 10.1a2.2 2.2 0 0 1-2.2 2H8.75a2.2 2.2 0 0 1-2.2-2L5.5 8Z"/>
+            <path d="M9 8V6.6a3 3 0 0 1 6 0V8"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong id="siteTitle">똑딜</strong>
+          <span class="brand-sub">직접 골라 담은 생활·먹거리 특가</span>
+        </span>
+      </a>
+
+      <button type="button" class="share-site" id="shareSite" aria-label="똑딜 링크 공유하기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 15V4"/><path d="m8.5 7.5 3.5-3.5 3.5 3.5"/><path d="M5.5 13.5V18a2.5 2.5 0 0 0 2.5 2.5h8a2.5 2.5 0 0 0 2.5-2.5v-4.5"/>
         </svg>
-      </span>
-      <span class="brand-text">
-        <strong id="siteTitle">똑딜</strong>
-        <span class="brand-sub">직접 골라 담은 생활·먹거리 특가</span>
-      </span>
-    </a>
+        <span class="share-site-text">공유</span>
+      </button>
+    </div>
 
     <div class="search-wrap">
       <label class="search" for="search">
@@ -556,6 +624,8 @@
   </div>
 </footer>
 
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 <script>
 (function () {
   "use strict";
@@ -566,6 +636,9 @@
   var BASE_CATEGORIES = ["전체", "영양제", "생활템", "뷰티", "기타"];
   var CATEGORY_EMOJI = { "영양제": "💊", "생활템": "🧺", "먹거리": "🍽️", "뷰티": "✨", "기타": "🛍️" };
   var DISCLOSURE_FULL = "이 포스팅은 토스 쉐어링크 / 쿠팡 파트너스 활동의 일환으로 이에 따른 일정액의 수수료를 제공받습니다.";
+  /* 공유할 때 쓰는 짧은 주소 (GitHub 아이디가 드러나지 않게) */
+  var SHARE_URL = "https://is.gd/ddokdeal";
+  var SHARE_SITE_TEXT = "직접 골라 담은 생활·먹거리 특가, 똑딜";
 
   var state = { deals: [], category: "전체", query: "" };
 
@@ -612,7 +685,9 @@
     noMatchTitle: document.getElementById("noMatchTitle"),
     resetFilter: document.getElementById("resetFilter"),
     errorState: document.getElementById("errorState"),
-    retry: document.getElementById("retry")
+    retry: document.getElementById("retry"),
+    shareSite: document.getElementById("shareSite"),
+    toast: document.getElementById("toast")
   };
 
   /* ---------- helpers ---------- */
@@ -650,6 +725,92 @@
     if (/^https?:\/\//i.test(raw)) return raw;
     if (/^[A-Za-z0-9._\/-]+$/.test(raw) && raw.indexOf("..") === -1 && raw.charAt(0) !== "/") return raw;
     return "";
+  }
+
+  /* ---------- 공유 (모바일은 공유 시트, PC 등은 클립보드 복사) ---------- */
+
+  var toastTimer = null;
+
+  function showToast(message) {
+    if (!el.toast) return;
+    el.toast.textContent = message;
+    el.toast.classList.add("is-on");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      el.toast.classList.remove("is-on");
+    }, 2200);
+  }
+
+  function legacyCopy(str) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = str;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      ta.style.left = "-1000px";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { ta.setSelectionRange(0, str.length); } catch (e) {}
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return !!ok;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function copyText(str) {
+    if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+      return navigator.clipboard.writeText(str).then(function () {
+        return true;
+      }, function () {
+        return legacyCopy(str);
+      });
+    }
+    return Promise.resolve(legacyCopy(str));
+  }
+
+  /* 공유 시트를 열고, 열 수 없으면 클립보드로 대신합니다. */
+  function shareOrCopy(shareData, copyValue, extra) {
+    var logged = false;
+    function logShare() {
+      if (logged) return;
+      logged = true;
+      track("share", extra || null);
+    }
+    function fallback() {
+      copyText(copyValue).then(function (ok) {
+        if (ok) {
+          showToast("링크가 복사됐어요!");
+          logShare();
+        } else {
+          showToast("링크를 복사하지 못했어요. 주소창의 주소를 복사해 주세요.");
+        }
+      });
+    }
+
+    if (navigator.share && typeof navigator.share === "function") {
+      var promise;
+      try {
+        promise = navigator.share(shareData);
+      } catch (e) {
+        promise = null;
+      }
+      if (!promise || typeof promise.then !== "function") {
+        fallback();
+        return;
+      }
+      promise.then(logShare, function (err) {
+        /* 사용자가 공유 시트를 그냥 닫은 경우(AbortError)는 조용히 넘어갑니다. */
+        if (err && err.name === "AbortError") return;
+        fallback();
+      });
+      return;
+    }
+
+    fallback();
   }
 
   function toNumber(value) {
@@ -838,6 +999,13 @@
       '<span class="like-text">좋아요</span>' +
       "</button>";
 
+    var shareBtn = '<button type="button" class="share-card" data-share-deal="' + esc(deal.id) + '"' +
+      ' aria-label="이 상품 공유하기" title="공유">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+        '<path d="M12 15V4"/><path d="m8.5 7.5 3.5-3.5 3.5 3.5"/><path d="M5.5 13.5V18a2.5 2.5 0 0 0 2.5 2.5h8a2.5 2.5 0 0 0 2.5-2.5v-4.5"/>' +
+      "</svg>" +
+      "</button>";
+
     var disclosure = deal.partner.name
       ? deal.partner.name + " 활동의 일환으로 일정액의 수수료를 제공받습니다."
       : "파트너스 활동의 일환으로 일정액의 수수료를 제공받을 수 있습니다.";
@@ -845,6 +1013,8 @@
     return '<article class="card" style="--d:' + Math.min(order, 8) * 45 + 'ms"' +
       ' data-deal-id="' + esc(deal.id) + '"' +
       ' data-deal-title="' + esc(deal.title) + '"' +
+      ' data-deal-price="' + esc(deal.priceLabel) + '"' +
+      ' data-deal-rate="' + esc(deal.rate) + '"' +
       ' data-partner="' + esc(deal.partner.label) + '">' +
       mediaOpen + mediaInner + badge + newChip + mediaClose +
       '<div class="card-body">' +
@@ -857,7 +1027,7 @@
           (deal.hook ? '<p class="hook">' + esc(deal.hook) + "</p>" : "") +
           priceHtml +
         "</div>" +
-        '<div class="cta-row">' + cta + likeBtn + "</div>" +
+        '<div class="cta-row">' + cta + likeBtn + shareBtn + "</div>" +
         '<p class="disclosure">' + esc(disclosure) + "</p>" +
       "</div>" +
     "</article>";
@@ -1082,6 +1252,39 @@
 
   el.chatLink.addEventListener("click", function () { track("openchat_click"); });
   el.emptyChatLink.addEventListener("click", function () { track("openchat_click"); });
+
+  /* 🔗 공유 — 상단 버튼은 사이트 링크, 카드 버튼은 [상품명 현재가 (할인율)] 문구 + 링크 */
+  el.shareSite.addEventListener("click", function () {
+    shareOrCopy(
+      { title: document.title || DEFAULT_TITLE, text: SHARE_SITE_TEXT, url: SHARE_URL },
+      SHARE_SITE_TEXT + "\n" + SHARE_URL,
+      null
+    );
+  });
+
+  el.list.addEventListener("click", function (event) {
+    var btn = event.target.closest ? event.target.closest("[data-share-deal]") : null;
+    if (!btn) return;
+    event.preventDefault();
+
+    var card = btn.closest(".card");
+    if (!card) return;
+
+    var title = card.getAttribute("data-deal-title") || "";
+    var priceLabel = card.getAttribute("data-deal-price") || "";
+    var rate = card.getAttribute("data-deal-rate") || "";
+    var line = title + (priceLabel ? " " + priceLabel : "") + (rate ? " (" + rate + ")" : "");
+
+    shareOrCopy(
+      { title: title || document.title || DEFAULT_TITLE, text: line, url: SHARE_URL },
+      line + "\n" + SHARE_URL,
+      {
+        deal_id: card.getAttribute("data-deal-id") || "",
+        deal_title: title,
+        partner: card.getAttribute("data-partner") || ""
+      }
+    );
+  });
 
   el.chips.addEventListener("click", function (event) {
     var btn = event.target.closest(".chip");

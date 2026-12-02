@@ -2,17 +2,19 @@
  * 똑딜 방문자·클릭 통계 백엔드
  * Google Apps Script + Google Sheets (100% 무료, 추가 과금 없음)
  *
- * GET  ?action=log&type=visit|deal_click|openchat_click|deal_like|deal_unlike&vid=&deal_id=&deal_title=&partner=&ref=
+ * GET  ?action=log&type=visit|deal_click|openchat_click|deal_like|deal_unlike|share&vid=&deal_id=&deal_title=&partner=&ref=
  * GET  ?action=stats&days=7|14|30|all[&callback=jsonpFn]
  *
  * 2026-11-29 — 상품 카드 ❤️ 좋아요 집계 추가 (deal_like / deal_unlike, summary.totalLikes, deals[].likes).
+ * 2026-12-02 — 공유 버튼 집계 추가 (share, summary.totalShares, deals[].shares). type=share 가 없으면
+ *              서버는 {"ok":false,"error":"invalid type"}만 돌려주고 아무것도 기록하지 않습니다(오류 없음).
  * 이 파일을 Apps Script 편집기에 붙여넣고 '배포 > 배포 관리 > 편집 > 새 버전'으로 재배포해야 라이브에 반영됩니다.
  */
 
 var SHEET_NAME = 'events';
 var SPREADSHEET_NAME = '똑딜 방문자 통계';
 var HEADERS = ['timestamp', 'date', 'type', 'vid', 'deal_id', 'deal_title', 'partner', 'ref'];
-var TYPES = ['visit', 'deal_click', 'openchat_click', 'deal_like', 'deal_unlike'];
+var TYPES = ['visit', 'deal_click', 'openchat_click', 'deal_like', 'deal_unlike', 'share'];
 var TZ = 'Asia/Seoul';
 var DATE_FMT = 'yyyy-MM-dd';
 
@@ -165,6 +167,7 @@ function buildStats_(daysRaw) {
   var dealClicks = 0;
   var openchatClicks = 0;
   var likesTotal = 0;
+  var sharesTotal = 0;
   var uniq = {};
   var daily = {};
   var deals = {};
@@ -176,7 +179,7 @@ function buildStats_(daysRaw) {
     if (!r.date || r.date > today) continue;
     if (!all && r.date < start) continue;
     if (r.date < minDate) minDate = r.date;
-    if (!daily[r.date]) daily[r.date] = { visits: 0, uv: {}, dealClicks: 0, openchatClicks: 0 };
+    if (!daily[r.date]) daily[r.date] = { visits: 0, uv: {}, dealClicks: 0, openchatClicks: 0, shares: 0 };
     if (r.vid) uniq[r.vid] = 1;
     if (r.type === 'visit') {
       visits++;
@@ -197,6 +200,19 @@ function buildStats_(daysRaw) {
     } else if (r.type === 'openchat_click') {
       openchatClicks++;
       daily[r.date].openchatClicks++;
+    } else if (r.type === 'share') {
+      sharesTotal++;
+      daily[r.date].shares++;
+      /* 상품 카드 공유만 상품별로 집계합니다(사이트 전체 공유는 합계만). */
+      if (r.deal_id || r.deal_title) {
+        var shkey = r.deal_id || r.deal_title;
+        if (!deals[shkey]) {
+          deals[shkey] = { deal_id: r.deal_id, deal_title: r.deal_title, partner: r.partner, clicks: 0, shares: 0 };
+        }
+        if (!deals[shkey].deal_title && r.deal_title) deals[shkey].deal_title = r.deal_title;
+        if (!deals[shkey].partner && r.partner) deals[shkey].partner = r.partner;
+        deals[shkey].shares = (deals[shkey].shares || 0) + 1;
+      }
     } else if (r.type === 'deal_like' || r.type === 'deal_unlike') {
       var lkey = r.deal_id || r.deal_title || 'unknown';
       if (!deals[lkey]) {
@@ -226,7 +242,8 @@ function buildStats_(daysRaw) {
       visits: day ? day.visits : 0,
       uniqueVisitors: day ? Object.keys(day.uv).length : 0,
       dealClicks: day ? day.dealClicks : 0,
-      openchatClicks: day ? day.openchatClicks : 0
+      openchatClicks: day ? day.openchatClicks : 0,
+      shares: day ? day.shares : 0
     });
     cursor = addDays_(cursor, 1);
     guard++;
@@ -239,6 +256,7 @@ function buildStats_(daysRaw) {
   dealList.sort(function (a, b) { return (b.clicks - a.clicks) || (b.likes - a.likes); });
   for (var j = 0; j < dealList.length; j++) {
     dealList[j].likes = dealList[j].likes > 0 ? dealList[j].likes : 0;
+    dealList[j].shares = dealList[j].shares > 0 ? dealList[j].shares : 0;
     dealList[j].ctr = visits ? round1_(dealList[j].clicks / visits * 100) : 0;
   }
   if (likesTotal < 0) likesTotal = 0;
@@ -259,6 +277,7 @@ function buildStats_(daysRaw) {
       totalDealClicks: dealClicks,
       totalOpenchatClicks: openchatClicks,
       totalLikes: likesTotal,
+      totalShares: sharesTotal,
       dealCtr: visits ? round1_(dealClicks / visits * 100) : 0,
       openchatCtr: visits ? round1_(openchatClicks / visits * 100) : 0
     },
