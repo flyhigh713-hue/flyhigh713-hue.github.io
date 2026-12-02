@@ -4,6 +4,50 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "title": "AHC 바이탈 골든 콜라겐 유스 토탈 케어 5종 세트, 1세트",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 30110,
+      "originalPrice": 119600,
+      "url": "https://link.coupang.com/a/jaoYz1mRC8",
+      "image": "images/ahc-set.jpg",
+      "hook": "74% 할인! 119,600원 → 30,110원, 리뷰 2만 개·한 달에 5,000명 넘게 사는 안티에이징 5종 기초 세트예요.",
+      "dateAdded": "2026-12-03"
+    },
+    {
+      "title": "테팔 인덕션 티타늄 1X 스테인리스 스틸 트렌디쿡 프라이팬, 28cm, 1개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 27900,
+      "originalPrice": 99800,
+      "url": "https://link.coupang.com/a/jaoWWY1l3k",
+      "image": "images/tefal-pan.jpg",
+      "hook": "72% 할인! 99,800원 → 27,900원, 리뷰 2만 7천 개·한 달에 3,000명 넘게 사는 인덕션 겸용 프라이팬이에요.",
+      "dateAdded": "2026-12-03"
+    },
+    {
+      "title": "모던하우스 어반 2인조 식기 홈세트 12p, 아이보리+그레이, 1세트",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 14900,
+      "originalPrice": 49900,
+      "url": "https://link.coupang.com/a/jaoZsKE8zY",
+      "image": "images/modernhouse-dish.jpg",
+      "hook": "70% 할인! 49,900원 → 14,900원, 리뷰 1,285개·한 달에 1,000명 넘게 사는 2인 식기 12p 세트예요.",
+      "dateAdded": "2026-12-03"
+    },
+    {
+      "title": "국내산 강원도 수미 감자 햇감자, 5kg (중), 1개",
+      "category": "먹거리",
+      "partner": "쿠팡",
+      "price": 7400,
+      "originalPrice": 18900,
+      "url": "https://link.coupang.com/a/jao0kzHOeG",
+      "image": "images/potato-sumi.jpg",
+      "hook": "60% 할인! 18,900원 → 7,400원(100g당 148원꼴), 리뷰 1만 6천 개·한 달에 5,000명 넘게 사는 햇감자예요.",
+      "dateAdded": "2026-12-03"
+    },
+    {
       "title": "프로프룻 햇 부사사과, 최대 15brix, 5kg, 1박스",
       "category": "먹거리",
       "partner": "토스쇼핑",
@@ -120,50 +164,6 @@
       "image": "images/egg.jpg",
       "hook": "리뷰 6만 3천개! 30구 7,880원(한 개 263원꼴), 한 달에 20만 명이 사 간 계란이에요. 오늘 밤 8시 전에 주문하면 바로 와요.",
       "dateAdded": "2026-11-29"
-    },
-    {
-      "title": "곰곰 국내산 썰은 배추 김치, 1kg, 1개",
-      "category": "먹거리",
-      "partner": "쿠팡",
-      "price": 7900,
-      "originalPrice": 11990,
-      "url": "https://link.coupang.com/a/i3LjCelhls",
-      "image": "images/kimchi.jpg",
-      "hook": "34% 할인! 국내산 배추로 담근 1kg 7,900원, 리뷰 7만 개 넘은 김치예요.",
-      "dateAdded": "2026-11-29"
-    },
-    {
-      "title": "삼립 호빵 묶음 (단팥 + 꿀고구마 + 야채), 380g, 3봉",
-      "category": "먹거리",
-      "partner": "쿠팡",
-      "price": 13800,
-      "originalPrice": 20600,
-      "url": "https://link.coupang.com/a/i16KFw73ZI",
-      "image": "images/hobbang.jpg",
-      "hook": "33% 할인! 단팥·꿀고구마·야채 3봉 13,800원, 전자레인지에 데우면 바로 먹는 겨울 간식이에요.",
-      "dateAdded": "2026-11-28"
-    },
-    {
-      "title": "햇반 흑미밥 작은공기, 130g, 12개",
-      "category": "먹거리",
-      "partner": "쿠팡",
-      "price": 11220,
-      "originalPrice": 27560,
-      "url": "https://link.coupang.com/a/i0sLqnstjg",
-      "image": "images/haetban.jpg",
-      "hook": "59% 할인! 리뷰 13만 개, 한 달에 8,000명 넘게 산 밥, 12개 11,220원이에요.",
-      "dateAdded": "2026-11-27"
-    },
-    {
-      "title": "퍼실 딥클린 초미세세탁 라벤더젤 겸용 액체세제 리필, 2L, 1개",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 8270,
-      "originalPrice": 22900,
-      "url": "https://link.coupang.com/a/i0sOxscaSO",
-      "image": "images/persil.jpg",
-      "hook": "63% 할인! 2L 8,270원, 밤 9시 전 주문하면 내일 새벽에 도착해요.",
-      "dateAdded": "2026-11-27"
     }
   ]
 }
