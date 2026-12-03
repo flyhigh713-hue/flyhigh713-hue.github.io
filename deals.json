@@ -4,6 +4,50 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "title": "ELLE PARIS EXO 하이드라 수딩크림 [수분장벽 개선 임상], 1개, 100ml",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 6080,
+      "originalPrice": 30000,
+      "url": "https://link.coupang.com/a/jb3DDgGJG0",
+      "image": "images/elle-cream.jpg",
+      "hook": "79% 할인! 30,000원 → 6,080원(10ml당 608원꼴), 평점 4.5·리뷰 404개, 수분장벽 개선 임상 마친 쿠팡수입 수딩크림이에요.",
+      "dateAdded": "2026-12-04"
+    },
+    {
+      "title": "해피콜 체인지 다이아몬드 IH 프라이팬, 28cm, 1개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 11900,
+      "originalPrice": 39800,
+      "url": "https://link.coupang.com/a/jb3CFFuCo8",
+      "image": "images/happycall-pan.jpg",
+      "hook": "70% 할인! 39,800원 → 11,900원, 평점 4.0·리뷰 2,584개, 인덕션 겸용 28cm 프라이팬이에요.",
+      "dateAdded": "2026-12-04"
+    },
+    {
+      "title": "맛선생 멸치 디포리 국물내기 한알 40개입, 160g, 2개",
+      "category": "먹거리",
+      "partner": "쿠팡",
+      "price": 9730,
+      "originalPrice": 31360,
+      "url": "https://link.coupang.com/a/jb3xaaSqqa",
+      "image": "images/myeolchi.jpg",
+      "hook": "68% 할인! 31,360원 → 9,730원(160g 2봉·100g당 3,041원꼴), 평점 5.0·리뷰 4만 1천 개, 끓는 물에 한 알 넣는 국물용 멸치예요.",
+      "dateAdded": "2026-12-04"
+    },
+    {
+      "title": "키루에 폴딩 수납장 리빙박스, 4단, 투명",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 29900,
+      "originalPrice": 70000,
+      "url": "https://link.coupang.com/a/jb3EFUpdbU",
+      "image": "images/kirue-box.jpg",
+      "hook": "57% 할인! 70,000원 → 29,900원(40,100원 할인), 평점 4.5·리뷰 2,127개, 바퀴 달린 투명 4단 수납장이에요.",
+      "dateAdded": "2026-12-04"
+    },
+    {
       "title": "AHC 바이탈 골든 콜라겐 유스 토탈 케어 5종 세트, 1세트",
       "category": "생활템",
       "partner": "쿠팡",
@@ -123,47 +167,6 @@
       "image": "images/water.jpg",
       "hook": "국산생수 1위! 42% 특가 40병 6,890원(한 병 172원꼴), 평점 4.8(리뷰 14,727개) 오늘 출발하는 생수예요.",
       "dateAdded": "2026-12-01"
-    },
-    {
-      "title": "해피데이 포켓형 핫팩, 100g, 30개",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 11380,
-      "originalPrice": 21000,
-      "url": "https://link.coupang.com/a/i5qbkh9L9E",
-      "image": "images/hotpack.jpg",
-      "hook": "45% 할인! 21,000원 → 11,380원(한 개 379원꼴), 리뷰 8만 7천 개·한 달에 1만 명 넘게 산 겨울 필수템이에요.",
-      "dateAdded": "2026-11-30"
-    },
-    {
-      "title": "백년건강 두번 구운 파래김, 40매, 65g, 1봉",
-      "category": "먹거리",
-      "partner": "토스쇼핑",
-      "price": 5990,
-      "url": "https://toss.shopping/_m/VKHuegb4",
-      "image": "images/seaweed.jpg",
-      "hook": "생김·김밥용김 3위! 리뷰 7,511개·평점 4.5, 두 번 구워 더 바삭한 파래김 40매 5,990원이에요.",
-      "dateAdded": "2026-11-30"
-    },
-    {
-      "title": "일화 초정 탄산수 플레인, 250ml, 30개",
-      "category": "먹거리",
-      "partner": "토스쇼핑",
-      "price": 10900,
-      "url": "https://toss.shopping/_m/LTtbDJtf",
-      "image": "images/soda.jpg",
-      "hook": "국산탄산수 2위! 리뷰 9,718개·평점 4.7, 250ml 30캔 10,900원(한 캔 363원꼴)이에요.",
-      "dateAdded": "2026-11-30"
-    },
-    {
-      "title": "신선한 대란, 30구, 1박스",
-      "category": "먹거리",
-      "partner": "쿠팡",
-      "price": 7880,
-      "url": "https://link.coupang.com/a/i3Le82ty5k",
-      "image": "images/egg.jpg",
-      "hook": "리뷰 6만 3천개! 30구 7,880원(한 개 263원꼴), 한 달에 20만 명이 사 간 계란이에요. 오늘 밤 8시 전에 주문하면 바로 와요.",
-      "dateAdded": "2026-11-29"
     }
   ]
 }
