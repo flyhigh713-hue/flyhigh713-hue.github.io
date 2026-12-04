@@ -4,6 +4,50 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "title": "헤어센틱 짱짱한 무매듭 여성 머리끈 500개+파우치 5개",
+      "category": "기타",
+      "partner": "쿠팡",
+      "price": 8900,
+      "originalPrice": 50000,
+      "url": "https://link.coupang.com/a/jdIvYzAGho",
+      "image": "images/hairtie.png",
+      "hook": "82% 할인! 50,000원 → 8,900원(41,100원 할인·한 개 18원꼴), 500개 대용량에 지퍼 파우치 5개까지 딸려 오는 무매듭 머리끈이에요.",
+      "dateAdded": "2026-12-05"
+    },
+    {
+      "title": "프로그 레인보우 극세사 행주, 4세트",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 9990,
+      "originalPrice": 32900,
+      "url": "https://link.coupang.com/a/jdImWGYubc",
+      "image": "images/dishcloth.jpg",
+      "hook": "69% 할인! 32,900원 → 9,990원(22,910원 할인), 5매입 4세트 무지개 극세사 행주예요.",
+      "dateAdded": "2026-12-05"
+    },
+    {
+      "title": "[용인] 한국민속촌 자유이용권 소인 종일권 (~12/31, 당일 사용 가능)",
+      "category": "기타",
+      "partner": "쿠팡",
+      "price": 10000,
+      "originalPrice": 32000,
+      "url": "https://link.coupang.com/a/jdIp3kCKCi",
+      "image": "images/folksvillage.jpg",
+      "hook": "69% 할인! 32,000원 → 10,000원(22,000원 할인), 12월 31일까지 주중·주말 모두 당일 발권해 쓸 수 있는 한국민속촌 소인 종일권이에요.",
+      "dateAdded": "2026-12-05"
+    },
+    {
+      "title": "아로셀 시카 리페어 판테놀 마스크, 7개입, 1개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 12410,
+      "originalPrice": 28000,
+      "url": "https://link.coupang.com/a/jdIsGDEwjA",
+      "image": "images/arocell-mask.jpg",
+      "hook": "55% 할인! 28,000원 → 12,410원(15,590원 할인·한 장 1,773원꼴), 병풀·판테놀 담은 진정 겔 마스크 7매입이에요.",
+      "dateAdded": "2026-12-05"
+    },
+    {
       "title": "ELLE PARIS EXO 하이드라 수딩크림 [수분장벽 개선 임상], 1개, 100ml",
       "category": "뷰티",
       "partner": "쿠팡",
@@ -92,17 +136,6 @@
       "dateAdded": "2026-12-03"
     },
     {
-      "title": "프로프룻 햇 부사사과, 최대 15brix, 5kg, 1박스",
-      "category": "먹거리",
-      "partner": "토스쇼핑",
-      "price": 12030,
-      "discount": "84%",
-      "url": "https://toss.shopping/_m/hvXZk5Zr",
-      "image": "images/apple-busa.jpg",
-      "hook": "84% 특가! 5kg 12,030원(1kg 2,406원꼴), 평점 4.3(리뷰 2,755개) 12월 5일 도착하는 햇 부사사과예요.",
-      "dateAdded": "2026-12-02"
-    },
-    {
       "title": "청우 오즈랜드 쫀득감자떡쿠키, 860g, 1박스",
       "category": "먹거리",
       "partner": "토스쇼핑",
@@ -134,39 +167,6 @@
       "image": "images/sleep-pants.jpg",
       "hook": "51% 할인! 38,610원 → 18,890원(한 장 9,445원꼴), 한 달에 100명 넘게 사는 양털 수면바지예요.",
       "dateAdded": "2026-12-02"
-    },
-    {
-      "title": "서귀포 조생 감귤, 최고 15Brix, 10kg, 1박스",
-      "category": "먹거리",
-      "partner": "토스쇼핑",
-      "price": 11800,
-      "discount": "70%",
-      "url": "https://toss.shopping/_m/LxvQlN9",
-      "image": "images/tangerine.jpg",
-      "hook": "귤 1위! 70% 특가 10kg 11,800원(1kg 1,180원꼴), 평점 4.3(리뷰 2,819개) 제철 제주 감귤이에요.",
-      "dateAdded": "2026-12-01"
-    },
-    {
-      "title": "일리윤 울트라 리페어 바디로션, 528ml, 1개",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 14900,
-      "originalPrice": 24900,
-      "url": "https://link.coupang.com/a/i65jt0czy8",
-      "image": "images/lotion.jpg",
-      "hook": "40% 할인! 24,900원 → 14,900원, 리뷰 5만 2천 개·한 달에 2만 명 넘게 사는 건성 피부용 로션이에요.",
-      "dateAdded": "2026-12-01"
-    },
-    {
-      "title": "스파클 생수 무라벨, 500ml, 40병",
-      "category": "생활템",
-      "partner": "토스쇼핑",
-      "price": 6890,
-      "discount": "42%",
-      "url": "https://toss.shopping/_m/15kUjIUx",
-      "image": "images/water.jpg",
-      "hook": "국산생수 1위! 42% 특가 40병 6,890원(한 병 172원꼴), 평점 4.8(리뷰 14,727개) 오늘 출발하는 생수예요.",
-      "dateAdded": "2026-12-01"
     }
   ]
 }
