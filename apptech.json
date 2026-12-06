@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T21:49:54+09:00",
-  "updated_label": "2026-12-06 21:52",
+  "updated": "2026-12-06T23:05:00+09:00",
+  "updated_label": "2026-12-06 23:05",
   "next_update_note": "매일 밤 11시에 업데이트",
   "today_krw": 4012,
   "total_krw": 4012,
   "pending_krw": 23,
-  "pending_note": "두잇서베이 제휴 설문 적립 확인 중",
-  "summary_note": "설문 패널 9곳 · 체험단 6곳",
+  "pending_note": "두잇서베이 GMOR 제휴 설문 23P 적립 확인 중",
+  "summary_note": "설문 패널 8곳 + 체험단 5건 신청 완료",
   "panels": [
     {
       "name": "스마트패널",
@@ -100,27 +100,33 @@
       },
       {
         "name": "레뷰",
-        "status": "본인인증 필요",
+        "status": "인증 완료",
         "tone": "warn",
-        "note": "휴대폰 본인인증만 되면 후보 5건 신청 가능"
+        "note": "휴대폰 본인인증 완료 · 인스타 재연결 진행 중"
       },
       {
         "name": "디너의여왕",
-        "status": "막힘",
-        "tone": "bad",
-        "note": "블로그 연동 필요"
+        "status": "신청 완료",
+        "tone": "good",
+        "note": "인스타 연동 완료 · 2건 신청"
       },
       {
-        "name": "클라우드리뷰",
-        "status": "막힘",
-        "tone": "bad",
-        "note": "네이버 로그인만 지원"
+        "name": "택배의여왕",
+        "status": "신청 가능",
+        "tone": "good",
+        "note": "디너의여왕과 통합 계정 · 무료 배송형 다수"
       },
       {
         "name": "스타일씨",
-        "status": "막힘",
-        "tone": "bad",
-        "note": "본인인증 필요 · 리뷰는 블로그 기준"
+        "status": "세팅 완료",
+        "tone": "good",
+        "note": "본인인증·인스타 연결 완료"
+      },
+      {
+        "name": "클라우드리뷰",
+        "status": "세팅 완료",
+        "tone": "good",
+        "note": "가입·프로필·인스타 연결 완료"
       },
       {
         "name": "태그바이",
@@ -133,7 +139,7 @@
       {
         "platform": "포포몬",
         "name": "프로즌",
-        "offer": "1만원 상당 밀키트 (화덕브레드 파누오쪼 토마토치즈 3개입)",
+        "offer": "1만원 상당 밀키트",
         "deadline": "2026-12-13",
         "competition": "20 / 10명",
         "status": "신청 완료"
@@ -141,29 +147,37 @@
       {
         "platform": "포포몬",
         "name": "꼼꼼푸드",
-        "offer": "꼼꼼왕갈비탕 1kg 1팩 + 참소스 1개",
+        "offer": "꼼꼼왕갈비탕 1kg",
         "deadline": "2026-12-11",
         "competition": "22 / 10명",
         "status": "신청 완료"
-      }
-    ],
-    "blocked": [
-      {
-        "platform": "레뷰",
-        "reason": "휴대폰 본인인증 미완료"
       },
       {
         "platform": "디너의여왕",
-        "reason": "네이버 블로그 연동 필요"
+        "name": "계명춘천닭갈비 (동해)",
+        "offer": "닭갈비 2인분",
+        "deadline": "2026-12-10",
+        "competition": "6 / 1명",
+        "status": "신청 완료 · 발표 12.11"
       },
       {
-        "platform": "클라우드리뷰",
-        "reason": "네이버 로그인만 지원해 로그인 불가"
+        "platform": "디너의여왕",
+        "name": "삼척대왕횟집",
+        "offer": "4만원 포장 체험",
+        "deadline": "2026-12-09",
+        "competition": "3 / 3명",
+        "status": "신청 완료 · 발표 12.10"
       },
       {
-        "platform": "스타일씨",
-        "reason": "본인인증 미완료"
-      },
+        "platform": "레뷰",
+        "name": "동해제빵소 (천곡점)",
+        "offer": "3만원 이용권 (2인)",
+        "deadline": "2026-12-10",
+        "competition": "4 / 6명",
+        "status": "신청 완료 · 발표 12.11"
+      }
+    ],
+    "blocked": [
       {
         "platform": "태그바이",
         "reason": "인플루언서 가입·신청은 모바일 앱 전용"
