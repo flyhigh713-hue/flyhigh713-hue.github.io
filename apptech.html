@@ -467,7 +467,10 @@
     var panels = Array.isArray(data.panels) ? data.panels : [];
     var camps = data.campaigns || {};
     var applied = Array.isArray(camps.applied) ? camps.applied : [];
-    var platforms = Array.isArray(camps.platforms) ? camps.platforms : [];
+    var platforms = Array.isArray(camps.platforms) ? camps.platforms
+      : (Array.isArray(camps.blocked) ? camps.blocked.map(function (b) {
+          return { name: b.platform, status: b.status || "막힘", tone: b.tone || "bad", note: b.reason };
+        }) : []);
 
     el.updated.textContent = data.updated_label || data.updated || "";
     el.totalNum.textContent = num(data.total_krw);
