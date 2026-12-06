@@ -4,6 +4,28 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "title": "테팔 셰프드 프랑스 궁중팬, 28cm, 1개",
+      "category": "생활템",
+      "partner": "토스쇼핑",
+      "price": 19990,
+      "originalPrice": 199000,
+      "url": "https://toss.shopping/_m/376YhKkl",
+      "image": "images/tefal-wok.jpg",
+      "hook": "89% 할인! 199,000원 → 19,990원(179,010원 할인), 평점 4.6·리뷰 2,099개, 토스쇼핑 선착순특가로 풀린 테팔 프랑스 궁중팬이에요.",
+      "dateAdded": "2026-12-07"
+    },
+    {
+      "title": "서귀포 조생 감귤, 최고 15Brix, 10kg, 1개",
+      "category": "먹거리",
+      "partner": "토스쇼핑",
+      "price": 11800,
+      "originalPrice": 40000,
+      "url": "https://toss.shopping/_m/LxvQlN9",
+      "image": "images/tangerine.jpg",
+      "hook": "70% 할인! 40,000원 → 11,800원(28,200원 할인·100g당 118원꼴), 평점 4.3·리뷰 4,917개, 토스쇼핑 귤 판매 1위 서귀포 조생 감귤 10kg이에요.",
+      "dateAdded": "2026-12-07"
+    },
+    {
       "title": "키루에 2단 철제 스탠드 옷걸이 행거, 120*200*50cm, 화이트, 1개",
       "category": "생활템",
       "partner": "쿠팡",
@@ -23,28 +45,6 @@
       "url": "https://link.coupang.com/a/jg2doCfKlU",
       "image": "images/kleenex-kitchen-towel.jpg",
       "hook": "57% 할인! 14,900원 → 6,280원(8,620원 할인·10매당 112원꼴), 상품평 6만 5천 개·한 달에 1만 명 넘게 사는 3겹 키친타월이에요.",
-      "dateAdded": "2026-12-07"
-    },
-    {
-      "title": "알텐바흐 헥사 통5중 스텐 궁중팬, 30cm, 1개",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 36900,
-      "originalPrice": 84390,
-      "url": "https://link.coupang.com/a/jg2lA0OFqK",
-      "image": "images/altenbach-wok.jpg",
-      "hook": "56% 할인! 84,390원 → 36,900원(47,490원 할인), 상품평 3,244개·한 달에 400명 넘게 사는 인덕션 겸용 궁중팬이에요.",
-      "dateAdded": "2026-12-07"
-    },
-    {
-      "title": "오뚜기 진짬뽕 130g, 12개",
-      "category": "먹거리",
-      "partner": "쿠팡",
-      "price": 11180,
-      "originalPrice": 17940,
-      "url": "https://link.coupang.com/a/jg2nxIU3zg",
-      "image": "images/ottogi-jinjjambbong.jpg",
-      "hook": "37% 할인! 17,940원 → 11,180원(6,760원 할인·100g당 717원꼴), 상품평 6만 5천 개·한 달에 2,000명 넘게 사는 얼큰한 진짬뽕이에요.",
       "dateAdded": "2026-12-07"
     },
     {
