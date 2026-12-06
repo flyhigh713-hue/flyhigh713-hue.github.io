@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T23:12:00+09:00",
-  "updated_label": "2026-12-06 23:12",
+  "updated": "2026-12-06T23:40:00+09:00",
+  "updated_label": "2026-12-06 23:40",
   "next_update_note": "매일 밤 11시에 업데이트",
   "today_krw": 4012,
   "total_krw": 4012,
@@ -158,22 +158,12 @@
       },
       {
         "platform": "디너의여왕",
-        "name": "계명춘천닭갈비 (동해)",
-        "category": "맛집",
-        "region": "동해",
-        "offer": "닭갈비 2인분",
-        "deadline": "2026-12-10",
-        "competition": "6 / 1명",
-        "status": "신청 완료 · 발표 12.11"
-      },
-      {
-        "platform": "디너의여왕",
         "name": "삼척대왕횟집",
         "category": "맛집",
         "region": "삼척",
         "offer": "4만원 포장 체험",
         "deadline": "2026-12-09",
-        "competition": "3 / 3명",
+        "competition": "4 / 3명",
         "status": "신청 완료 · 발표 12.10"
       },
       {
@@ -183,7 +173,7 @@
         "region": "동해",
         "offer": "3만원 이용권 (2인)",
         "deadline": "2026-12-10",
-        "competition": "4 / 6명",
+        "competition": "3 / 6명",
         "status": "신청 완료 · 발표 12.11"
       }
     ],
