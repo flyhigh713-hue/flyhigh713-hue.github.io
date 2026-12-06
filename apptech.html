@@ -500,7 +500,7 @@
     return '' +
       '<article class="camp">' +
         '<div class="camp-top">' +
-          '<span class="plat" title="출처">' + esc(c.platform || "출처 미상") + '</span>' +
+          '<span class="plat" aria-label="출처 ' + esc(c.platform || "미상") + '">' + esc(c.platform || "출처 미상") + '</span>' +
           '<span class="badge badge--' + catKey(c.category) + '">' + esc(catName(c.category)) + '</span>' +
           (c.region ? '<span class="region">📍 ' + esc(c.region) + '</span>' : '') +
         '</div>' +
