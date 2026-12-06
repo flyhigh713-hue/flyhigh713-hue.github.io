@@ -465,7 +465,7 @@
     el.totalNum.textContent = num(data.total_krw);
     el.todayNum.textContent = signed(data.today_krw) + "원";
     el.pendingNum.textContent = num(data.pending_krw) + "P";
-    el.siteNum.textContent = panels.length + " · " + (platforms.length || applied.length) + "";
+    el.siteNum.textContent = panels.length + "곳 · " + (platforms.length || applied.length) + "곳";
 
     var noteParts = [];
     if (data.summary_note) noteParts.push(data.summary_note);
