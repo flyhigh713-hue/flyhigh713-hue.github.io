@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>앱테크 현황</title>
+<meta name="description" content="설문 패널·체험단 진행 상황을 매일 기록하는 개인용 페이지입니다.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FBF6F0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FF5A3C'/%3E%3Cpath d='M18 40h6V26h-6v14Zm11 0h6V20h-6v20Zm11 0h6V32h-6v8Z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --bg:#FBF6F0;
+    --card:#FFFFFF;
+    --ink:#1E1A17;
+    --ink-2:#6A605A;
+    --ink-3:#A79C94;
+    --line:#EFE5DB;
+    --line-soft:#F4EDE5;
+    --accent:#FF5A3C;
+    --accent-dark:#E8442A;
+    --accent-soft:#FFECE5;
+    --good:#1E7F4F;
+    --good-soft:#E9F6EE;
+    --warn:#A86A12;
+    --warn-soft:#FFF4E2;
+    --bad:#C0392B;
+    --bad-soft:#FCEDEA;
+    --radius:22px;
+    --shadow:0 1px 2px rgba(30,26,23,.05), 0 14px 30px -20px rgba(30,26,23,.45);
+    --pad:16px;
+  }
+
+  *,*::before,*::after{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{-webkit-text-size-adjust:100%}
+
+  body{
+    margin:0;
+    background:
+      radial-gradient(1200px 600px at 50% -260px, #FFEFE4 0%, rgba(255,239,228,0) 70%),
+      var(--bg);
+    color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+    font-size:16px;
+    line-height:1.5;
+    word-break:keep-all;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+
+  a{color:inherit;text-decoration:none}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+
+  .wrap{width:100%;max-width:880px;margin:0 auto;padding:0 var(--pad)}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:30;
+    background:rgba(251,246,240,.86);
+    -webkit-backdrop-filter:blur(16px) saturate(1.3);
+    backdrop-filter:blur(16px) saturate(1.3);
+    border-bottom:1px solid rgba(239,229,219,.85);
+    padding-top:env(safe-area-inset-top);
+  }
+  .header-inner{padding-top:10px;padding-bottom:10px}
+  .header-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .brand{display:flex;align-items:center;gap:11px;min-width:0;flex:1 1 auto}
+  .brand-mark{
+    flex:0 0 auto;width:36px;height:36px;border-radius:12px;
+    display:grid;place-items:center;color:#fff;
+    background:linear-gradient(145deg,#FF7A56,#FF4A2C);
+    box-shadow:0 8px 18px -10px rgba(255,74,44,.95);
+  }
+  .brand-text{display:flex;flex-direction:column;min-width:0}
+  .brand-text strong{font-size:17.5px;font-weight:800;letter-spacing:-.5px;line-height:1.25}
+  .brand-sub{font-size:11.5px;font-weight:600;color:var(--ink-3);letter-spacing:-.1px}
+  .back{
+    flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;
+    height:36px;padding:0 12px;border:1px solid var(--line);border-radius:12px;
+    background:#fff;color:var(--ink-2);
+    font-size:12.5px;font-weight:800;letter-spacing:-.2px;
+    transition:border-color .18s ease,color .18s ease,background .18s ease;
+  }
+  .back:hover{border-color:#FFD2C5;color:var(--accent-dark);background:#FFFAF7}
+
+  /* ---------- summary ---------- */
+  .summary{
+    position:relative;
+    margin-top:18px;
+    padding:20px 18px 18px;
+    border:1px solid #FFE0D3;
+    border-radius:var(--radius);
+    background:linear-gradient(160deg,#FFF8F3 0%,#FFFFFF 62%);
+    box-shadow:var(--shadow);
+    overflow:hidden;
+  }
+  .summary::after{
+    content:"";position:absolute;right:-50px;top:-60px;width:180px;height:180px;
+    border-radius:50%;background:radial-gradient(circle,rgba(255,90,60,.14),rgba(255,90,60,0) 70%);
+    pointer-events:none;
+  }
+  .summary-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .summary-label{font-size:12px;font-weight:800;color:var(--ink-3);letter-spacing:-.1px}
+  .updated{
+    display:inline-flex;align-items:center;gap:5px;
+    font-size:11.5px;font-weight:700;color:var(--ink-2);
+    padding:5px 9px;border-radius:999px;background:#fff;border:1px solid var(--line);
+    font-variant-numeric:tabular-nums;
+  }
+  .updated i{width:6px;height:6px;border-radius:50%;background:#3FC07A;display:inline-block}
+  .total-row{display:flex;align-items:flex-end;gap:8px;margin-top:14px;flex-wrap:wrap}
+  .total-row .num{
+    font-size:40px;font-weight:900;letter-spacing:-1.6px;line-height:1;
+    font-variant-numeric:tabular-nums;
+  }
+  .total-row .unit{font-size:16px;font-weight:800;color:var(--ink-2);padding-bottom:4px}
+  .stat-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:16px}
+  .stat{
+    padding:11px 12px;border-radius:14px;background:#fff;border:1px solid var(--line-soft);
+  }
+  .stat dt{font-size:11px;font-weight:700;color:var(--ink-3);letter-spacing:-.1px}
+  .stat dd{margin:4px 0 0;font-size:17px;font-weight:900;letter-spacing:-.5px;font-variant-numeric:tabular-nums}
+  .stat dd.plus{color:var(--accent-dark)}
+  .stat dd.muted{color:var(--ink-2)}
+  .summary-note{margin:12px 0 0;font-size:11.5px;font-weight:600;color:var(--ink-3);letter-spacing:-.1px}
+
+  /* ---------- section head ---------- */
+  .sec{margin-top:26px}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:11px}
+  .sec-head h2{margin:0;font-size:16px;font-weight:800;letter-spacing:-.4px}
+  .sec-head .count{font-size:12px;font-weight:700;color:var(--ink-3);font-variant-numeric:tabular-nums}
+
+  /* ---------- panel cards ---------- */
+  .panel-grid{display:grid;grid-template-columns:1fr;gap:10px}
+  @media (min-width:640px){.panel-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+
+  .panel{
+    display:flex;flex-direction:column;gap:7px;
+    padding:14px 15px;border-radius:18px;
+    background:var(--card);border:1px solid var(--line-soft);
+    box-shadow:0 1px 2px rgba(30,26,23,.04), 0 12px 24px -22px rgba(30,26,23,.5);
+  }
+  .panel-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .panel-name{font-size:14.5px;font-weight:800;letter-spacing:-.3px;min-width:0}
+  .chip{
+    flex:0 0 auto;
+    display:inline-flex;align-items:center;gap:4px;
+    padding:3px 8px;border-radius:999px;
+    font-size:10.5px;font-weight:800;letter-spacing:-.1px;white-space:nowrap;
+  }
+  .chip::before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor}
+  .chip--good{color:var(--good);background:var(--good-soft)}
+  .chip--warn{color:var(--warn);background:var(--warn-soft)}
+  .chip--bad{color:var(--bad);background:var(--bad-soft)}
+  .panel-balance{display:flex;align-items:baseline;gap:6px;font-variant-numeric:tabular-nums}
+  .panel-balance strong{font-size:24px;font-weight:900;letter-spacing:-.9px;line-height:1.1}
+  .panel-balance .unit{font-size:12.5px;font-weight:800;color:var(--ink-3)}
+  .delta{margin-left:auto;font-size:11.5px;font-weight:800;font-variant-numeric:tabular-nums}
+  .delta.up{color:var(--accent-dark)}
+  .delta.flat{color:#C3B8B0}
+  .panel-note{margin:0;font-size:12px;font-weight:500;line-height:1.55;color:var(--ink-2);letter-spacing:-.15px}
+
+  /* ---------- campaign cards ---------- */
+  .camp-grid{display:grid;grid-template-columns:1fr;gap:12px}
+  @media (min-width:640px){.camp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+  .camp{
+    padding:15px 16px 16px;border-radius:var(--radius);
+    background:var(--card);border:1px solid var(--line-soft);
+    box-shadow:var(--shadow);
+  }
+  .camp-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+  .plat{
+    padding:3px 8px;border-radius:7px;background:var(--accent-soft);color:var(--accent-dark);
+    font-size:11px;font-weight:800;letter-spacing:-.1px;
+  }
+  .camp h3{margin:10px 0 0;font-size:16px;font-weight:800;letter-spacing:-.4px;line-height:1.4}
+  .camp-offer{margin:6px 0 0;font-size:13px;font-weight:500;line-height:1.55;color:var(--ink-2);letter-spacing:-.15px}
+  .camp-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .tag{
+    padding:5px 9px;border-radius:9px;background:#F8F3ED;color:#7E7168;
+    font-size:11px;font-weight:800;letter-spacing:-.1px;font-variant-numeric:tabular-nums;
+  }
+  .tag.dday{background:var(--accent-soft);color:var(--accent-dark)}
+
+  /* ---------- platform list ---------- */
+  .list{display:flex;flex-direction:column;gap:1px;background:var(--line-soft);border:1px solid var(--line-soft);border-radius:18px;overflow:hidden}
+  .row{display:flex;align-items:center;gap:10px;padding:12px 14px;background:#fff}
+  .row-main{min-width:0;flex:1 1 auto}
+  .row-name{font-size:13.5px;font-weight:800;letter-spacing:-.25px}
+  .row-note{margin:2px 0 0;font-size:11.5px;font-weight:500;color:var(--ink-3);letter-spacing:-.1px;line-height:1.45}
+
+  /* ---------- states ---------- */
+  .state{
+    margin-top:18px;padding:44px 22px;border:1px dashed #E9DCCE;border-radius:24px;
+    background:linear-gradient(180deg,#FFFDFB,#FFF8F2);text-align:center;
+  }
+  .state-emoji{font-size:36px;line-height:1;display:block;margin-bottom:12px}
+  .state strong{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.4px}
+  .state p{margin:7px auto 0;max-width:330px;font-size:12.5px;font-weight:500;line-height:1.6;color:var(--ink-2)}
+  .state-btn{
+    margin-top:16px;height:40px;padding:0 18px;border:0;border-radius:12px;cursor:pointer;
+    background:#1E1A17;color:#fff;font-size:13px;font-weight:700;
+  }
+
+  /* ---------- footnote / footer ---------- */
+  .footnote{
+    margin:26px 0 0;padding:14px 15px;border-radius:16px;
+    background:#FFFDFA;border:1px solid var(--line-soft);
+    font-size:11.5px;font-weight:500;line-height:1.7;color:#A1968E;letter-spacing:-.1px;
+  }
+  .site-footer{
+    margin-top:32px;border-top:1px solid var(--line);
+    background:rgba(255,253,251,.6);
+    padding:22px 0 calc(32px + env(safe-area-inset-bottom));
+    text-align:center;
+  }
+  .footer-meta{margin:0 auto;max-width:640px;font-size:11px;font-weight:600;color:#BDB2AA;letter-spacing:-.1px}
+  .footer-meta span + span::before{content:"·";margin:0 7px;color:#DED3C9}
+
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="header-top">
+      <a class="brand" href="./" aria-label="똑딜 홈으로">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 20h16"/><path d="M7 20v-6"/><path d="M12 20V9"/><path d="M17 20v-9"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>앱테크 현황</strong>
+          <span class="brand-sub">설문 패널 · 체험단 기록</span>
+        </span>
+      </a>
+      <a class="back" href="./">
+        똑딜
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9 6 6 6-6 6"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div id="loading" class="state">
+    <span class="state-emoji" aria-hidden="true">📊</span>
+    <strong>현황을 불러오는 중이에요</strong>
+    <p>잠시만 기다려 주세요.</p>
+  </div>
+
+  <div id="errorState" class="state" hidden>
+    <span class="state-emoji" aria-hidden="true">🛠️</span>
+    <strong>현황을 불러오지 못했어요</strong>
+    <p>잠깐 뒤에 다시 시도해 주세요.</p>
+    <button type="button" class="state-btn" id="retry">다시 불러오기</button>
+  </div>
+
+  <div id="content" hidden>
+
+    <section class="summary" aria-label="적립 요약">
+      <div class="summary-top">
+        <span class="summary-label">누적 적립</span>
+        <span class="updated"><i aria-hidden="true"></i><span id="updated">-</span></span>
+      </div>
+      <div class="total-row">
+        <span class="num" id="totalNum">0</span>
+        <span class="unit">원</span>
+      </div>
+      <dl class="stat-row">
+        <div class="stat">
+          <dt>오늘 적립</dt>
+          <dd class="plus" id="todayNum">0</dd>
+        </div>
+        <div class="stat">
+          <dt>적립 대기</dt>
+          <dd class="muted" id="pendingNum">0</dd>
+        </div>
+        <div class="stat">
+          <dt>패널 · 체험단</dt>
+          <dd class="muted" id="siteNum">-</dd>
+        </div>
+      </dl>
+      <p class="summary-note" id="summaryNote"></p>
+    </section>
+
+    <section class="sec" aria-labelledby="panelsTitle">
+      <div class="sec-head">
+        <h2 id="panelsTitle">설문 패널</h2>
+        <span class="count" id="panelsCount"></span>
+      </div>
+      <div class="panel-grid" id="panels"></div>
+    </section>
+
+    <section class="sec" aria-labelledby="campTitle">
+      <div class="sec-head">
+        <h2 id="campTitle">신청한 체험단</h2>
+        <span class="count" id="campCount"></span>
+      </div>
+      <div class="camp-grid" id="campaigns"></div>
+    </section>
+
+    <section class="sec" aria-labelledby="platTitle">
+      <div class="sec-head">
+        <h2 id="platTitle">체험단 플랫폼</h2>
+        <span class="count" id="platCount"></span>
+      </div>
+      <div class="list" id="platforms"></div>
+    </section>
+
+    <p class="footnote" id="footnote"></p>
+
+  </div>
+
+  <noscript>
+    <div class="state">
+      <span class="state-emoji" aria-hidden="true">📊</span>
+      <strong>현황을 보려면 자바스크립트를 켜 주세요</strong>
+      <p>브라우저 설정에서 자바스크립트를 허용하면 내용이 보여요.</p>
+    </div>
+  </noscript>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-meta">
+      <span>앱테크 현황</span>
+      <span>개인 기록용 페이지</span>
+      <span>© <span id="year">2026</span></span>
+    </p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var el = {
+    loading: document.getElementById("loading"),
+    error: document.getElementById("errorState"),
+    content: document.getElementById("content"),
+    retry: document.getElementById("retry"),
+    updated: document.getElementById("updated"),
+    totalNum: document.getElementById("totalNum"),
+    todayNum: document.getElementById("todayNum"),
+    pendingNum: document.getElementById("pendingNum"),
+    siteNum: document.getElementById("siteNum"),
+    summaryNote: document.getElementById("summaryNote"),
+    panels: document.getElementById("panels"),
+    panelsCount: document.getElementById("panelsCount"),
+    campaigns: document.getElementById("campaigns"),
+    campCount: document.getElementById("campCount"),
+    platforms: document.getElementById("platforms"),
+    platCount: document.getElementById("platCount"),
+    footnote: document.getElementById("footnote"),
+    year: document.getElementById("year")
+  };
+
+  var DATA_URL = "apptech.json";
+
+  function esc(v) {
+    return String(v == null ? "" : v).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function num(v) {
+    var n = Number(v);
+    if (!isFinite(n)) n = 0;
+    return n.toLocaleString("ko-KR");
+  }
+
+  function signed(v) {
+    var n = Number(v) || 0;
+    if (n > 0) return "+" + num(n);
+    if (n < 0) return "-" + num(Math.abs(n));
+    return "0";
+  }
+
+  function tone(t) {
+    return t === "good" || t === "warn" || t === "bad" ? t : "warn";
+  }
+
+  function fmtDate(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || ""));
+    if (!m) return String(iso || "");
+    return Number(m[2]) + "." + m[3];
+  }
+
+  function dday(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || ""));
+    if (!m) return "";
+    var end = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    var now = new Date();
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    var d = Math.round((end - today) / 86400000);
+    if (d === 0) return "D-DAY";
+    if (d > 0) return "D-" + d;
+    return "마감";
+  }
+
+  function panelCard(p) {
+    var d = Number(p.delta_today) || 0;
+    var cls = d > 0 ? "up" : (d < 0 ? "up" : "flat");
+    var sign = d > 0 ? "+" : (d < 0 ? "-" : "");
+    var deltaTxt = d === 0 ? "오늘 변동 없음" : "오늘 " + sign + num(Math.abs(d)) + (p.unit || "P");
+    return '' +
+      '<article class="panel">' +
+        '<div class="panel-top">' +
+          '<span class="panel-name">' + esc(p.name) + '</span>' +
+          '<span class="chip chip--' + tone(p.tone) + '">' + esc(p.status) + '</span>' +
+        '</div>' +
+        '<div class="panel-balance">' +
+          '<strong>' + num(p.balance) + '</strong>' +
+          '<span class="unit">' + esc(p.unit || "P") + '</span>' +
+          '<span class="delta ' + cls + '">' + esc(deltaTxt) + '</span>' +
+        '</div>' +
+        (p.note ? '<p class="panel-note">' + esc(p.note) + '</p>' : '') +
+      '</article>';
+  }
+
+  function campaignCard(c) {
+    var tags = [];
+    if (c.deadline) tags.push('<span class="tag dday">' + esc(fmtDate(c.deadline)) + ' 마감 · ' + esc(dday(c.deadline)) + '</span>');
+    if (c.competition) tags.push('<span class="tag">경쟁 ' + esc(c.competition) + '</span>');
+    if (c.status) tags.push('<span class="tag">' + esc(c.status) + '</span>');
+    return '' +
+      '<article class="camp">' +
+        '<div class="camp-top"><span class="plat">' + esc(c.platform) + '</span></div>' +
+        '<h3>' + esc(c.name) + '</h3>' +
+        (c.offer ? '<p class="camp-offer">' + esc(c.offer) + '</p>' : '') +
+        (tags.length ? '<div class="camp-meta">' + tags.join("") + '</div>' : '') +
+      '</article>';
+  }
+
+  function platformRow(p) {
+    return '' +
+      '<div class="row">' +
+        '<div class="row-main">' +
+          '<div class="row-name">' + esc(p.name) + '</div>' +
+          (p.note ? '<p class="row-note">' + esc(p.note) + '</p>' : '') +
+        '</div>' +
+        '<span class="chip chip--' + tone(p.tone) + '">' + esc(p.status) + '</span>' +
+      '</div>';
+  }
+
+  function render(data) {
+    var panels = Array.isArray(data.panels) ? data.panels : [];
+    var camps = data.campaigns || {};
+    var applied = Array.isArray(camps.applied) ? camps.applied : [];
+    var platforms = Array.isArray(camps.platforms) ? camps.platforms : [];
+
+    el.updated.textContent = data.updated_label || data.updated || "";
+    el.totalNum.textContent = num(data.total_krw);
+    el.todayNum.textContent = signed(data.today_krw) + "원";
+    el.pendingNum.textContent = num(data.pending_krw) + "P";
+    el.siteNum.textContent = panels.length + " · " + (platforms.length || applied.length) + "";
+
+    var noteParts = [];
+    if (data.summary_note) noteParts.push(data.summary_note);
+    if (data.pending_krw && data.pending_note) noteParts.push(data.pending_note);
+    if (data.next_update_note) noteParts.push(data.next_update_note);
+    el.summaryNote.textContent = noteParts.join(" · ");
+
+    el.panelsCount.textContent = panels.length + "곳";
+    el.panels.innerHTML = panels.map(panelCard).join("");
+    el.panels.hidden = panels.length === 0;
+
+    el.campCount.textContent = applied.length ? applied.length + "건 신청" : "신청 없음";
+    el.campaigns.innerHTML = applied.map(campaignCard).join("");
+    el.campaigns.hidden = applied.length === 0;
+
+    el.platCount.textContent = platforms.length ? platforms.length + "곳" : "";
+    el.platforms.innerHTML = platforms.map(platformRow).join("");
+    el.platforms.hidden = platforms.length === 0;
+
+    el.footnote.textContent = data.footnote || "";
+    el.footnote.hidden = !data.footnote;
+
+    el.loading.hidden = true;
+    el.error.hidden = true;
+    el.content.hidden = false;
+  }
+
+  function fail() {
+    el.loading.hidden = true;
+    el.content.hidden = true;
+    el.error.hidden = false;
+  }
+
+  function load() {
+    el.loading.hidden = false;
+    el.error.hidden = true;
+    el.content.hidden = true;
+
+    fetch(DATA_URL + "?v=" + Date.now(), { cache: "no-store" })
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(render)
+      .catch(fail);
+  }
+
+  el.retry.addEventListener("click", load);
+  el.year.textContent = new Date().getFullYear();
+  load();
+})();
+</script>
+</body>
+</html>

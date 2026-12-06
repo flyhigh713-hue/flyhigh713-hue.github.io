@@ -1,0 +1,174 @@
+{
+  "updated": "2026-12-06T21:50:00+09:00",
+  "updated_label": "2026-12-06 21:50",
+  "next_update_note": "매일 밤 11시에 업데이트",
+  "today_krw": 3512,
+  "total_krw": 3512,
+  "pending_krw": 23,
+  "pending_note": "두잇서베이 제휴 설문 적립 확인 중",
+  "summary_note": "설문 패널 9곳 · 체험단 6곳",
+  "panels": [
+    {
+      "name": "스마트패널",
+      "balance": 1460,
+      "unit": "P",
+      "delta_today": 1460,
+      "status": "가입 완료",
+      "tone": "good",
+      "note": "웰컴미션 1~3단계 완료 (720P → 1,460P)"
+    },
+    {
+      "name": "패널퀸",
+      "balance": 711,
+      "unit": "P",
+      "delta_today": 711,
+      "status": "가입 완료",
+      "tone": "good",
+      "note": "기본속성조사 완료 · 출석은 로그인 시 자동"
+    },
+    {
+      "name": "키위서베이",
+      "balance": 510,
+      "unit": "P",
+      "delta_today": 510,
+      "status": "가입 완료",
+      "tone": "good",
+      "note": "12월 출석 + 프로필 조사 완료"
+    },
+    {
+      "name": "패널나우",
+      "balance": 355,
+      "unit": "P",
+      "delta_today": 355,
+      "status": "가입 완료",
+      "tone": "good",
+      "note": "밤 사이 334P → 355P · 퀵폴 5건·출석체크"
+    },
+    {
+      "name": "한국갤럽패널",
+      "balance": 200,
+      "unit": "P",
+      "delta_today": 200,
+      "status": "가입 완료",
+      "tone": "good",
+      "note": "신규패널 안내 200P 적립 · 프로파일 조사 진행 중"
+    },
+    {
+      "name": "헤이폴",
+      "balance": 176,
+      "unit": "P",
+      "delta_today": 176,
+      "status": "가입 완료",
+      "tone": "good",
+      "note": "가입 축하 100P + 라이프스타일 50P + 출석·투표 26P"
+    },
+    {
+      "name": "두잇서베이",
+      "balance": 100,
+      "unit": "P",
+      "delta_today": 100,
+      "status": "가입 완료",
+      "tone": "good",
+      "note": "설문 2건 완료 · 제휴 23P는 적립 확인 중"
+    },
+    {
+      "name": "나우앤서베이",
+      "balance": 0,
+      "unit": "P",
+      "delta_today": 0,
+      "status": "가입 완료",
+      "tone": "warn",
+      "note": "지금 참여 가능한 설문 없음 (연령 조건 미해당)"
+    },
+    {
+      "name": "서베이링크",
+      "balance": 0,
+      "unit": "P",
+      "delta_today": 0,
+      "status": "접속 차단",
+      "tone": "bad",
+      "note": "사이트 접속 오류로 가입 진행 불가"
+    }
+  ],
+  "campaigns": {
+    "platforms": [
+      {
+        "name": "포포몬",
+        "status": "신청 완료",
+        "tone": "good",
+        "note": "무료 배송형 2건 신청 유지"
+      },
+      {
+        "name": "레뷰",
+        "status": "본인인증 필요",
+        "tone": "warn",
+        "note": "휴대폰 본인인증만 되면 후보 5건 신청 가능"
+      },
+      {
+        "name": "디너의여왕",
+        "status": "막힘",
+        "tone": "bad",
+        "note": "블로그 연동 필요"
+      },
+      {
+        "name": "클라우드리뷰",
+        "status": "막힘",
+        "tone": "bad",
+        "note": "네이버 로그인만 지원"
+      },
+      {
+        "name": "스타일씨",
+        "status": "막힘",
+        "tone": "bad",
+        "note": "본인인증 필요 · 리뷰는 블로그 기준"
+      },
+      {
+        "name": "태그바이",
+        "status": "대기",
+        "tone": "warn",
+        "note": "인플루언서는 모바일 앱 전용"
+      }
+    ],
+    "applied": [
+      {
+        "platform": "포포몬",
+        "name": "프로즌",
+        "offer": "1만원 상당 밀키트 (화덕브레드 파누오쪼 토마토치즈 3개입)",
+        "deadline": "2026-12-13",
+        "competition": "20 / 10명",
+        "status": "신청 완료"
+      },
+      {
+        "platform": "포포몬",
+        "name": "꼼꼼푸드",
+        "offer": "꼼꼼왕갈비탕 1kg 1팩 + 참소스 1개",
+        "deadline": "2026-12-11",
+        "competition": "22 / 10명",
+        "status": "신청 완료"
+      }
+    ],
+    "blocked": [
+      {
+        "platform": "레뷰",
+        "reason": "휴대폰 본인인증 미완료"
+      },
+      {
+        "platform": "디너의여왕",
+        "reason": "네이버 블로그 연동 필요"
+      },
+      {
+        "platform": "클라우드리뷰",
+        "reason": "네이버 로그인만 지원해 로그인 불가"
+      },
+      {
+        "platform": "스타일씨",
+        "reason": "본인인증 미완료"
+      },
+      {
+        "platform": "태그바이",
+        "reason": "인플루언서 가입·신청은 모바일 앱 전용"
+      }
+    ]
+  },
+  "footnote": "금액은 각 사이트에 표시된 포인트를 1P=1원으로 계산한 개인 기록입니다. 사이트 정책에 따라 현금 전환 조건과 시점이 다를 수 있어요."
+}
