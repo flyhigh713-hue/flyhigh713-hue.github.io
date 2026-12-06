@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T23:05:00+09:00",
-  "updated_label": "2026-12-06 23:05",
+  "updated": "2026-12-06T23:12:00+09:00",
+  "updated_label": "2026-12-06 23:12",
   "next_update_note": "매일 밤 11시에 업데이트",
   "today_krw": 4012,
   "total_krw": 4012,
@@ -139,6 +139,8 @@
       {
         "platform": "포포몬",
         "name": "프로즌",
+        "category": "식품",
+        "region": "전국",
         "offer": "1만원 상당 밀키트",
         "deadline": "2026-12-13",
         "competition": "20 / 10명",
@@ -147,6 +149,8 @@
       {
         "platform": "포포몬",
         "name": "꼼꼼푸드",
+        "category": "식품",
+        "region": "전국",
         "offer": "꼼꼼왕갈비탕 1kg",
         "deadline": "2026-12-11",
         "competition": "22 / 10명",
@@ -155,6 +159,8 @@
       {
         "platform": "디너의여왕",
         "name": "계명춘천닭갈비 (동해)",
+        "category": "맛집",
+        "region": "동해",
         "offer": "닭갈비 2인분",
         "deadline": "2026-12-10",
         "competition": "6 / 1명",
@@ -163,6 +169,8 @@
       {
         "platform": "디너의여왕",
         "name": "삼척대왕횟집",
+        "category": "맛집",
+        "region": "삼척",
         "offer": "4만원 포장 체험",
         "deadline": "2026-12-09",
         "competition": "3 / 3명",
@@ -171,6 +179,8 @@
       {
         "platform": "레뷰",
         "name": "동해제빵소 (천곡점)",
+        "category": "카페",
+        "region": "동해",
         "offer": "3만원 이용권 (2인)",
         "deadline": "2026-12-10",
         "competition": "4 / 6명",

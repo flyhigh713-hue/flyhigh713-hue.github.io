@@ -185,6 +185,25 @@
   }
   .tag.dday{background:var(--accent-soft);color:var(--accent-dark)}
 
+  /* category badges (분류) — tone chips과 별개로 작게 */
+  .cat-bar{display:flex;flex-wrap:wrap;gap:6px;margin:-2px 0 12px}
+  .badge{
+    display:inline-flex;align-items:center;gap:4px;
+    padding:3px 8px;border-radius:7px;
+    font-size:11px;font-weight:800;letter-spacing:-.1px;white-space:nowrap;
+  }
+  .badge b{font-weight:900;font-variant-numeric:tabular-nums;font-size:12px}
+  .badge--taste{background:#FFF0E4;color:#C2410C}
+  .badge--cafe{background:#F6EADF;color:#8A4B23}
+  .badge--food{background:#E9F6EE;color:#1E7F4F}
+  .badge--life{background:#E8F0FC;color:#1D4ED8}
+  .badge--etc{background:#F3EEE9;color:#7E7168}
+  .region{
+    margin-left:auto;flex:0 0 auto;
+    display:inline-flex;align-items:center;gap:3px;
+    font-size:11px;font-weight:800;color:var(--ink-3);letter-spacing:-.1px;
+  }
+
   /* ---------- platform list ---------- */
   .list{display:flex;flex-direction:column;gap:1px;background:var(--line-soft);border:1px solid var(--line-soft);border-radius:18px;overflow:hidden}
   .row{display:flex;align-items:center;gap:10px;padding:12px 14px;background:#fff}
@@ -315,6 +334,7 @@
         <h2 id="campTitle">신청한 체험단</h2>
         <span class="count" id="campCount"></span>
       </div>
+      <div class="cat-bar" id="catBar" aria-label="분류별 신청 현황"></div>
       <div class="camp-grid" id="campaigns"></div>
     </section>
 
@@ -369,6 +389,7 @@
     panelsCount: document.getElementById("panelsCount"),
     campaigns: document.getElementById("campaigns"),
     campCount: document.getElementById("campCount"),
+    catBar: document.getElementById("catBar"),
     platforms: document.getElementById("platforms"),
     platCount: document.getElementById("platCount"),
     footnote: document.getElementById("footnote"),
@@ -404,6 +425,39 @@
     var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || ""));
     if (!m) return String(iso || "");
     return Number(m[2]) + "." + m[3];
+  }
+
+  var CAT_CLASS = { "맛집": "taste", "카페": "cafe", "식품": "food", "생활": "life" };
+
+  function catKey(c) {
+    var k = String(c == null ? "" : c).trim();
+    return CAT_CLASS[k] || "etc";
+  }
+
+  function catName(c) {
+    var k = String(c == null ? "" : c).trim();
+    return k || "기타";
+  }
+
+  function catSummary(applied) {
+    var order = ["맛집", "카페", "식품", "생활"];
+    var counts = {};
+    var etc = 0;
+    applied.forEach(function (c) {
+      var k = String(c.category == null ? "" : c.category).trim();
+      if (!k) { etc++; return; }
+      counts[k] = (counts[k] || 0) + 1;
+    });
+    var parts = [];
+    order.forEach(function (k) { if (counts[k]) parts.push({ name: k }); });
+    Object.keys(counts).forEach(function (k) {
+      if (order.indexOf(k) === -1) parts.push({ name: k });
+    });
+    if (etc) parts.push({ name: "기타", n: etc });
+    return parts.map(function (p) {
+      var n = p.n || counts[p.name];
+      return '<span class="badge badge--' + catKey(p.name) + '">' + esc(p.name) + ' <b>' + n + '</b></span>';
+    }).join("");
   }
 
   function dday(iso) {
@@ -445,7 +499,11 @@
     if (c.status) tags.push('<span class="tag">' + esc(c.status) + '</span>');
     return '' +
       '<article class="camp">' +
-        '<div class="camp-top"><span class="plat">' + esc(c.platform) + '</span></div>' +
+        '<div class="camp-top">' +
+          '<span class="plat" title="출처">' + esc(c.platform || "출처 미상") + '</span>' +
+          '<span class="badge badge--' + catKey(c.category) + '">' + esc(catName(c.category)) + '</span>' +
+          (c.region ? '<span class="region">📍 ' + esc(c.region) + '</span>' : '') +
+        '</div>' +
         '<h3>' + esc(c.name) + '</h3>' +
         (c.offer ? '<p class="camp-offer">' + esc(c.offer) + '</p>' : '') +
         (tags.length ? '<div class="camp-meta">' + tags.join("") + '</div>' : '') +
@@ -489,6 +547,8 @@
     el.panels.hidden = panels.length === 0;
 
     el.campCount.textContent = applied.length ? applied.length + "건 신청" : "신청 없음";
+    el.catBar.innerHTML = catSummary(applied);
+    el.catBar.hidden = applied.length === 0;
     el.campaigns.innerHTML = applied.map(campaignCard).join("");
     el.campaigns.hidden = applied.length === 0;
 
