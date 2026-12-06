@@ -4,6 +4,50 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "title": "키루에 2단 철제 스탠드 옷걸이 행거, 120*200*50cm, 화이트, 1개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 15200,
+      "originalPrice": 51000,
+      "url": "https://link.coupang.com/a/jg2gmDEXsa",
+      "image": "images/kiwoo-hanger.jpg",
+      "hook": "70% 할인! 51,000원 → 15,200원(35,800원 할인), 상품평 157개·한 달에 300명 넘게 사는 2단 철제 행거예요.",
+      "dateAdded": "2026-12-07"
+    },
+    {
+      "title": "크리넥스 안심 3겹 뽑아쓰는 천연펄프 키친타월, 140매, 4개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 6280,
+      "originalPrice": 14900,
+      "url": "https://link.coupang.com/a/jg2doCfKlU",
+      "image": "images/kleenex-kitchen-towel.jpg",
+      "hook": "57% 할인! 14,900원 → 6,280원(8,620원 할인·10매당 112원꼴), 상품평 6만 5천 개·한 달에 1만 명 넘게 사는 3겹 키친타월이에요.",
+      "dateAdded": "2026-12-07"
+    },
+    {
+      "title": "알텐바흐 헥사 통5중 스텐 궁중팬, 30cm, 1개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 36900,
+      "originalPrice": 84390,
+      "url": "https://link.coupang.com/a/jg2lA0OFqK",
+      "image": "images/altenbach-wok.jpg",
+      "hook": "56% 할인! 84,390원 → 36,900원(47,490원 할인), 상품평 3,244개·한 달에 400명 넘게 사는 인덕션 겸용 궁중팬이에요.",
+      "dateAdded": "2026-12-07"
+    },
+    {
+      "title": "오뚜기 진짬뽕 130g, 12개",
+      "category": "먹거리",
+      "partner": "쿠팡",
+      "price": 11180,
+      "originalPrice": 17940,
+      "url": "https://link.coupang.com/a/jg2nxIU3zg",
+      "image": "images/ottogi-jinjjambbong.jpg",
+      "hook": "37% 할인! 17,940원 → 11,180원(6,760원 할인·100g당 717원꼴), 상품평 6만 5천 개·한 달에 2,000명 넘게 사는 얼큰한 진짬뽕이에요.",
+      "dateAdded": "2026-12-07"
+    },
+    {
       "title": "AHC 온리 포 맨 올인원 에센스, 200ml, 1개",
       "category": "뷰티",
       "partner": "쿠팡",
@@ -123,50 +167,6 @@
       "image": "images/myeolchi.jpg",
       "hook": "68% 할인! 31,360원 → 9,730원(160g 2봉·100g당 3,041원꼴), 평점 5.0·리뷰 4만 1천 개, 끓는 물에 한 알 넣는 국물용 멸치예요.",
       "dateAdded": "2026-12-04"
-    },
-    {
-      "title": "AHC 바이탈 골든 콜라겐 유스 토탈 케어 5종 세트, 1세트",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 30110,
-      "originalPrice": 119600,
-      "url": "https://link.coupang.com/a/jaoYz1mRC8",
-      "image": "images/ahc-set.jpg",
-      "hook": "74% 할인! 119,600원 → 30,110원, 리뷰 2만 개·한 달에 5,000명 넘게 사는 안티에이징 5종 기초 세트예요.",
-      "dateAdded": "2026-12-03"
-    },
-    {
-      "title": "모던하우스 어반 2인조 식기 홈세트 12p, 아이보리+그레이, 1세트",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 14900,
-      "originalPrice": 49900,
-      "url": "https://link.coupang.com/a/jaoZsKE8zY",
-      "image": "images/modernhouse-dish.jpg",
-      "hook": "70% 할인! 49,900원 → 14,900원, 리뷰 1,285개·한 달에 1,000명 넘게 사는 2인 식기 12p 세트예요.",
-      "dateAdded": "2026-12-03"
-    },
-    {
-      "title": "국내산 강원도 수미 감자 햇감자, 5kg (중), 1개",
-      "category": "먹거리",
-      "partner": "쿠팡",
-      "price": 7400,
-      "originalPrice": 18900,
-      "url": "https://link.coupang.com/a/jao0kzHOeG",
-      "image": "images/potato-sumi.jpg",
-      "hook": "60% 할인! 18,900원 → 7,400원(100g당 148원꼴), 리뷰 1만 6천 개·한 달에 5,000명 넘게 사는 햇감자예요.",
-      "dateAdded": "2026-12-03"
-    },
-    {
-      "title": "청우 오즈랜드 쫀득감자떡쿠키, 860g, 1박스",
-      "category": "먹거리",
-      "partner": "토스쇼핑",
-      "price": 6900,
-      "discount": "69%",
-      "url": "https://toss.shopping/_m/3BgSxCf9",
-      "image": "images/potatocookie.jpg",
-      "hook": "69% 특가! 860g 6,900원, 평점 4.2(리뷰 1,353개) 커피랑 먹기 좋은 쫀득한 감자떡쿠키예요.",
-      "dateAdded": "2026-12-02"
     }
   ]
 }
