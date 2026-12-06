@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-06T21:50:00+09:00",
-  "updated_label": "2026-12-06 21:50",
+  "updated": "2026-12-06T21:49:54+09:00",
+  "updated_label": "2026-12-06 21:52",
   "next_update_note": "매일 밤 11시에 업데이트",
-  "today_krw": 3512,
-  "total_krw": 3512,
+  "today_krw": 4012,
+  "total_krw": 4012,
   "pending_krw": 23,
   "pending_note": "두잇서베이 제휴 설문 적립 확인 중",
   "summary_note": "설문 패널 9곳 · 체험단 6곳",
@@ -46,12 +46,12 @@
     },
     {
       "name": "한국갤럽패널",
-      "balance": 200,
+      "balance": 700,
       "unit": "P",
-      "delta_today": 200,
+      "delta_today": 700,
       "status": "가입 완료",
       "tone": "good",
-      "note": "신규패널 안내 200P 적립 · 프로파일 조사 진행 중"
+      "note": "프로파일 조사 500P 포함 (신규패널 200P + 프로파일 500P)"
     },
     {
       "name": "헤이폴",
