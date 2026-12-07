@@ -4,15 +4,48 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
-      "title": "동원 옛날 삼겹살 (냉동), 1kg, 1개",
+      "title": "리큐 진한겔 꿉꿉한 냄새 원인물질 싹 일반드럼겸용 프레쉬 런드리향 액상세제 리필, 2.1L, 6개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 19360,
+      "originalPrice": 76800,
+      "url": "https://link.coupang.com/a/jiHjCpm0jY",
+      "image": "images/riqiu-detergent.jpg",
+      "hook": "74% 할인! 76,800원 → 19,360원(57,440원 할인·2.1L 한 통 3,227원꼴), 상품평 2만 6,444개·한 달에 3,000명 넘게 사는 리큐 진한겔 액상세제 리필 6통이에요. 꿉꿉한 냄새 원인물질까지 잡아 주는 프레시 런드리향이에요.",
+      "dateAdded": "2026-12-08"
+    },
+    {
+      "title": "가그린 제로 구강청결제, 1.2L, 2개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 8990,
+      "originalPrice": 23800,
+      "url": "https://link.coupang.com/a/jiHk342OAK",
+      "image": "images/gagrin-zero.png",
+      "hook": "62% 할인! 23,800원 → 8,990원(14,810원 할인·100ml당 375원꼴), 상품평 16만 4,950개·한 달에 3만 명 넘게 사는 가그린 제로 구강청결제 1.2L 2개예요. 알코올 없는 제로라 아침저녁 부담 없어요.",
+      "dateAdded": "2026-12-08"
+    },
+    {
+      "title": "깨끗한나라 촉앤감 시그니처 쉬폰 천연펄프 3겹 고급롤화장지, 27m, 30개입, 1개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 13960,
+      "originalPrice": 29900,
+      "url": "https://link.coupang.com/a/jiHvIqx8Ee",
+      "image": "images/kkfnara-tissue.png",
+      "hook": "53% 할인! 29,900원 → 13,960원(15,940원 할인·10m당 172원꼴), 상품평 6,206개·한 달에 6,000명 넘게 사는 촉앤감 시그니처 3겹 화장지 30롤이에요. 쉬폰처럼 부드럽고 먼지 날림이 적어요.",
+      "dateAdded": "2026-12-08"
+    },
+    {
+      "title": "초록매실 스파클링 제로, 350ml, 20개",
       "category": "먹거리",
       "partner": "쿠팡",
-      "price": 7590,
-      "originalPrice": 11890,
-      "url": "https://link.coupang.com/a/jhlCr9UiT6",
-      "image": "images/dongwon-samgyeop.jpg",
-      "hook": "36% 할인! 11,890원 → 7,590원(4,300원 할인·100g당 759원꼴), 평점 4.5·리뷰 1만 8천 개·한 달에 1만 명 넘게 사는 동원 옛날 삼겹살 1kg이에요. 3,000원 와우쿠폰이 붙은 6일 한정 가격이고, 2개 이상 묶으면 100g당 가격이 오히려 올라 1개가 제일 싸요.",
-      "dateAdded": "2026-12-07"
+      "price": 9980,
+      "originalPrice": 18000,
+      "url": "https://link.coupang.com/a/jiHulbD2hU",
+      "image": "images/chorokmaesil.jpg",
+      "hook": "44% 할인! 18,000원 → 9,980원(8,020원 할인·100ml당 143원꼴), 상품평 2만 3,906개·한 달에 1만 명 넘게 사는 초록매실 스파클링 제로 350ml 20개예요. 제로인데 매실 맛 살아 있어서 식후 입가심에 딱이에요.",
+      "dateAdded": "2026-12-08"
     },
     {
       "title": "테팔 셰프드 프랑스 궁중팬, 28cm, 1개",
@@ -145,39 +178,6 @@
       "image": "images/arocell-mask.jpg",
       "hook": "55% 할인! 28,000원 → 12,410원(15,590원 할인·한 장 1,773원꼴), 병풀·판테놀 담은 진정 겔 마스크 7매입이에요.",
       "dateAdded": "2026-12-05"
-    },
-    {
-      "title": "ELLE PARIS EXO 하이드라 수딩크림 [수분장벽 개선 임상], 1개, 100ml",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 6080,
-      "originalPrice": 30000,
-      "url": "https://link.coupang.com/a/jb3DDgGJG0",
-      "image": "images/elle-cream.jpg",
-      "hook": "79% 할인! 30,000원 → 6,080원(10ml당 608원꼴), 평점 4.5·리뷰 404개, 수분장벽 개선 임상 마친 쿠팡수입 수딩크림이에요.",
-      "dateAdded": "2026-12-04"
-    },
-    {
-      "title": "해피콜 체인지 다이아몬드 IH 프라이팬, 28cm, 1개",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 11900,
-      "originalPrice": 39800,
-      "url": "https://link.coupang.com/a/jb3CFFuCo8",
-      "image": "images/happycall-pan.jpg",
-      "hook": "70% 할인! 39,800원 → 11,900원, 평점 4.0·리뷰 2,584개, 인덕션 겸용 28cm 프라이팬이에요.",
-      "dateAdded": "2026-12-04"
-    },
-    {
-      "title": "맛선생 멸치 디포리 국물내기 한알 40개입, 160g, 2개",
-      "category": "먹거리",
-      "partner": "쿠팡",
-      "price": 9730,
-      "originalPrice": 31360,
-      "url": "https://link.coupang.com/a/jb3xaaSqqa",
-      "image": "images/myeolchi.jpg",
-      "hook": "68% 할인! 31,360원 → 9,730원(160g 2봉·100g당 3,041원꼴), 평점 5.0·리뷰 4만 1천 개, 끓는 물에 한 알 넣는 국물용 멸치예요.",
-      "dateAdded": "2026-12-04"
     }
   ]
 }
