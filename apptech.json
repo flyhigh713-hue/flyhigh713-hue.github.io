@@ -1,75 +1,75 @@
 {
-  "updated": "2026-12-07T17:48:00+09:00",
-  "updated_label": "2026-12-07 17:48",
+  "updated": "2026-12-07T23:05:00+09:00",
+  "updated_label": "2026-12-07 23:05",
   "next_update_note": "매일 밤 11시에 업데이트",
-  "today_krw": 4012,
-  "total_krw": 4012,
-  "pending_krw": 23,
-  "pending_note": "두잇서베이 GMOR 제휴 설문 23P 적립 확인 중",
+  "today_krw": 892,
+  "total_krw": 4904,
+  "pending_krw": 700,
+  "pending_note": "스마트패널 대중교통 설문 700P 승인 대기",
   "summary_note": "설문 패널 8곳 + 체험단 4건 신청 완료",
   "panels": [
     {
       "name": "스마트패널",
-      "balance": 1460,
+      "balance": 2010,
       "unit": "P",
-      "delta_today": 1460,
+      "delta_today": 550,
       "status": "가입 완료",
       "tone": "good",
-      "note": "웰컴미션 1~3단계 완료 (720P → 1,460P)"
+      "note": "웰컴미션 5/10단계 완료(+500P) · 제휴 쿼터아웃 +50P · 700P 승인 대기"
     },
     {
       "name": "패널퀸",
-      "balance": 711,
+      "balance": 713,
       "unit": "P",
-      "delta_today": 711,
+      "delta_today": 2,
       "status": "가입 완료",
       "tone": "good",
-      "note": "기본속성조사 완료 · 출석은 로그인 시 자동"
+      "note": "오늘 출석 +2P · 900P 조사(12/10 마감) 폰 참여 필요"
     },
     {
       "name": "키위서베이",
-      "balance": 510,
+      "balance": 520,
       "unit": "P",
-      "delta_today": 510,
+      "delta_today": 10,
       "status": "가입 완료",
       "tone": "good",
-      "note": "12월 출석 + 프로필 조사 완료"
+      "note": "12/7 출석 +10P 완료"
     },
     {
       "name": "패널나우",
-      "balance": 355,
+      "balance": 661,
       "unit": "P",
-      "delta_today": 355,
+      "delta_today": 306,
       "status": "가입 완료",
       "tone": "good",
-      "note": "밤 사이 334P → 355P · 퀵폴 5건·출석체크"
+      "note": "보너스 3건(+300P) + 퀵폴(+6P) · 1,100P 조사 대기"
     },
     {
       "name": "한국갤럽패널",
       "balance": 700,
       "unit": "P",
-      "delta_today": 700,
+      "delta_today": 0,
       "status": "가입 완료",
       "tone": "good",
-      "note": "프로파일 조사 500P 포함 (신규패널 200P + 프로파일 500P)"
+      "note": "새 조사 2건(900P ~12/10, 700P ~12/13) 열림"
     },
     {
       "name": "헤이폴",
       "balance": 176,
       "unit": "P",
-      "delta_today": 176,
+      "delta_today": 0,
       "status": "가입 완료",
       "tone": "good",
       "note": "가입 축하 100P + 라이프스타일 50P + 출석·투표 26P"
     },
     {
       "name": "두잇서베이",
-      "balance": 100,
+      "balance": 124,
       "unit": "P",
-      "delta_today": 100,
+      "delta_today": 24,
       "status": "가입 완료",
       "tone": "good",
-      "note": "설문 2건 완료 · 제휴 23P는 적립 확인 중"
+      "note": "GMOR 23P 정산 + 오늘 출첵 1P"
     },
     {
       "name": "나우앤서베이",
