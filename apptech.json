@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T17:15:00+09:00",
-  "updated_label": "2026-12-07 17:15",
+  "updated": "2026-12-07T17:48:00+09:00",
+  "updated_label": "2026-12-07 17:48",
   "next_update_note": "매일 밤 11시에 업데이트",
   "today_krw": 4012,
   "total_krw": 4012,
   "pending_krw": 23,
   "pending_note": "두잇서베이 GMOR 제휴 설문 23P 적립 확인 중",
-  "summary_note": "설문 패널 8곳 + 체험단 6건 신청 완료",
+  "summary_note": "설문 패널 8곳 + 체험단 4건 신청 완료",
   "panels": [
     {
       "name": "스마트패널",
@@ -94,9 +94,9 @@
     "platforms": [
       {
         "name": "포포몬",
-        "status": "신청 완료",
+        "status": "세팅 완료",
         "tone": "good",
-        "note": "무료 배송형 2건 신청 유지"
+        "note": "인스타 nana127753 연결 · 신청 0건"
       },
       {
         "name": "레뷰",
@@ -148,26 +148,6 @@
       }
     ],
     "applied": [
-      {
-        "platform": "포포몬",
-        "name": "프로즌",
-        "category": "식품",
-        "region": "전국",
-        "offer": "1만원 상당 밀키트",
-        "deadline": "2026-12-13",
-        "competition": "28 / 10명",
-        "status": "신청 완료"
-      },
-      {
-        "platform": "포포몬",
-        "name": "꼼꼼푸드",
-        "category": "식품",
-        "region": "전국",
-        "offer": "꼼꼼왕갈비탕 1kg",
-        "deadline": "2026-12-11",
-        "competition": "36 / 10명",
-        "status": "신청 완료"
-      },
       {
         "platform": "디너의여왕",
         "name": "삼척대왕횟집",
