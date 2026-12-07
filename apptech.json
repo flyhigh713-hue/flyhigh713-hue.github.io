@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T16:35:00+09:00",
-  "updated_label": "2026-12-07 16:35",
+  "updated": "2026-12-07T17:15:00+09:00",
+  "updated_label": "2026-12-07 17:15",
   "next_update_note": "매일 밤 11시에 업데이트",
   "today_krw": 4012,
   "total_krw": 4012,
   "pending_krw": 23,
   "pending_note": "두잇서베이 GMOR 제휴 설문 23P 적립 확인 중",
-  "summary_note": "설문 패널 8곳 + 체험단 5건 신청 완료",
+  "summary_note": "설문 패널 8곳 + 체험단 6건 신청 완료",
   "panels": [
     {
       "name": "스마트패널",
@@ -100,9 +100,9 @@
       },
       {
         "name": "레뷰",
-        "status": "인증 완료",
-        "tone": "warn",
-        "note": "휴대폰 본인인증 완료 · 인스타 재연결 진행 중"
+        "status": "세팅 완료",
+        "tone": "good",
+        "note": "본인인증 완료 · 인스타 nana127753 연결 · 2건 신청(천곡점·묵호점)"
       },
       {
         "name": "디너의여왕",
@@ -129,10 +129,22 @@
         "note": "가입·프로필·인스타 연결 완료"
       },
       {
+        "name": "아싸뷰",
+        "status": "세팅 완료",
+        "tone": "good",
+        "note": "네이버 간편가입 · 인스타 nana127753 연결 · 신청 0건"
+      },
+      {
         "name": "태그바이",
         "status": "대기",
         "tone": "warn",
         "note": "인플루언서는 모바일 앱 전용"
+      },
+      {
+        "name": "파블로체험단",
+        "status": "세팅 완료",
+        "tone": "good",
+        "note": "네이버 간편가입 · 인스타 nana127753 연결 · 송파 배송지 등록 · 신청 0건"
       }
     ],
     "applied": [
@@ -143,7 +155,7 @@
         "region": "전국",
         "offer": "1만원 상당 밀키트",
         "deadline": "2026-12-13",
-        "competition": "20 / 10명",
+        "competition": "28 / 10명",
         "status": "신청 완료"
       },
       {
@@ -153,7 +165,7 @@
         "region": "전국",
         "offer": "꼼꼼왕갈비탕 1kg",
         "deadline": "2026-12-11",
-        "competition": "22 / 10명",
+        "competition": "36 / 10명",
         "status": "신청 완료"
       },
       {
@@ -185,6 +197,16 @@
         "deadline": "2026-12-10",
         "competition": "3 / 6명",
         "status": "신청 완료 · 발표 12.11"
+      },
+      {
+        "platform": "레뷰",
+        "name": "동해제빵소 (묵호점)",
+        "category": "카페",
+        "region": "동해",
+        "offer": "3만원 이용권 (2인 · 소금땅콩라떼+감자빵 필수)",
+        "deadline": "2026-12-09",
+        "competition": "3 / 10명",
+        "status": "신청 완료 · 발표 12.10"
       }
     ],
     "blocked": [
