@@ -440,6 +440,116 @@
   .card-media.is-placeholder{display:grid;place-items:center}
   .ph-emoji{font-size:44px;line-height:1;opacity:.9}
 
+  /* 이미지 링크는 배지·영상 버튼 아래에 깔리도록 */
+  .card-media .media-link{position:absolute;inset:0;z-index:0;display:block}
+
+  /* 상품번호 배지 — 이미지 왼쪽 아래(등급 배지·NEW 배지와 겹치지 않게) */
+  .num-badge{
+    position:absolute;left:10px;bottom:10px;z-index:2;
+    display:inline-flex;align-items:center;
+    padding:3px 7px;border-radius:6px;
+    background:rgba(255,255,255,.94);
+    border:1px solid rgba(31,27,24,.07);
+    color:var(--ink-2);
+    font-size:10.5px;font-weight:800;letter-spacing:-.02em;line-height:1.3;
+    font-variant-numeric:tabular-nums;
+    box-shadow:0 1px 4px rgba(31,27,24,.12);
+    -webkit-backdrop-filter:blur(4px);
+    backdrop-filter:blur(4px);
+    pointer-events:none;
+  }
+
+  /* 영상 보기 — video 값이 있는 상품에만 나옵니다(이미지 오른쪽 아래) */
+  .video-btn{
+    position:absolute;right:10px;bottom:10px;z-index:3;
+    display:inline-flex;align-items:center;gap:4px;
+    height:27px;padding:0 9px;
+    border:0;border-radius:999px;
+    background:rgba(31,27,24,.82);color:#fff;
+    font-size:10.5px;font-weight:800;letter-spacing:-.02em;
+    -webkit-tap-highlight-color:transparent;
+    -webkit-backdrop-filter:blur(6px);
+    backdrop-filter:blur(6px);
+    box-shadow:0 2px 8px -2px rgba(31,27,24,.45);
+    transition:background .18s ease,transform .16s ease;
+  }
+  .video-btn svg{width:10px;height:10px;flex:0 0 auto}
+  .video-btn:hover{background:rgba(31,27,24,.93)}
+  .video-btn:active{transform:scale(.96)}
+
+  @media (max-width:719px){
+    .video-btn{height:30px;padding:0 10px;font-size:11px}
+    .video-btn svg{width:11px;height:11px}
+  }
+
+  /* ---------- 영상 모달 ---------- */
+  .vmodal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:16px}
+  .vmodal[hidden]{display:none}
+  .vmodal-backdrop{
+    position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;
+    background:rgba(20,17,15,.62);
+    -webkit-backdrop-filter:blur(3px);
+    backdrop-filter:blur(3px);
+  }
+  .vmodal-box{
+    position:relative;z-index:1;
+    display:flex;flex-direction:column;
+    width:min(560px,100%);
+    max-height:calc(100dvh - 32px);
+    border-radius:16px;overflow:hidden;
+    background:var(--surface);
+    box-shadow:0 30px 70px -30px rgba(20,17,15,.7);
+    animation:vpop .22s cubic-bezier(.2,.7,.3,1) both;
+  }
+  @keyframes vpop{from{opacity:0;transform:translateY(8px) scale(.99)}to{opacity:1;transform:none}}
+  .vmodal-head{
+    display:flex;align-items:center;gap:8px;
+    padding:11px 12px 11px 14px;
+    border-bottom:1px solid var(--line-soft);
+  }
+  .vmodal-num{
+    flex:0 0 auto;padding:2px 7px;border-radius:6px;
+    background:#F7F2EC;color:var(--ink-2);
+    font-size:10.5px;font-weight:800;font-variant-numeric:tabular-nums;
+  }
+  .vmodal-num[hidden]{display:none}
+  .vmodal-title{
+    flex:1 1 auto;min-width:0;
+    font-size:13px;font-weight:700;letter-spacing:-.025em;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .vmodal-close{
+    flex:0 0 auto;width:32px;height:32px;
+    display:grid;place-items:center;
+    border:1px solid var(--line);border-radius:10px;
+    background:var(--surface);color:var(--ink-2);
+    font-size:12px;font-weight:700;line-height:1;
+    -webkit-tap-highlight-color:transparent;
+    transition:background .16s ease,color .16s ease;
+  }
+  .vmodal-close:hover{background:#FDFBF8;color:var(--ink)}
+  .vmodal-stage{
+    display:grid;place-items:center;
+    min-height:200px;
+    background:#141110;
+  }
+  .vmodal-stage video{
+    display:block;width:auto;height:auto;
+    max-width:100%;max-height:calc(100dvh - 140px);
+    background:#000;
+  }
+  .vmodal-fallback{padding:32px 24px;text-align:center;color:#EDE5DC}
+  .vmodal-fallback p{margin:0;font-size:13px;line-height:1.6}
+  .vmodal-fallback a{
+    display:inline-flex;align-items:center;margin-top:14px;height:38px;padding:0 16px;
+    border-radius:10px;background:rgba(255,255,255,.12);color:#fff;
+    font-size:12.5px;font-weight:700;
+  }
+  @media (min-width:720px){
+    .vmodal-box{width:min(720px,100%)}
+    .vmodal-title{font-size:13.5px}
+  }
+
   /* 등급 마크 — 등급색은 여기(배지)에서만 */
   .gmark{
     position:absolute;top:12px;left:12px;z-index:2;
@@ -704,7 +814,7 @@
         <svg class="search-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
           <circle cx="11" cy="11" r="6.4"/><path d="M15.8 15.8 20 20"/>
         </svg>
-        <input id="search" type="search" inputmode="search" autocomplete="off" spellcheck="false" placeholder="상품명·키워드로 검색" aria-label="핫딜 검색">
+        <input id="search" type="search" inputmode="search" autocomplete="off" spellcheck="false" placeholder="상품명·번호로 검색" aria-label="상품명 또는 상품번호로 검색">
       </label>
       <button type="button" id="clearSearch" class="search-clear" hidden aria-label="검색어 지우기">✕</button>
     </div>
@@ -795,6 +905,18 @@
   </div>
 </footer>
 
+<div class="vmodal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle" hidden>
+  <button type="button" class="vmodal-backdrop" data-vmodal-close aria-label="영상 닫기" tabindex="-1"></button>
+  <div class="vmodal-box">
+    <div class="vmodal-head">
+      <span class="vmodal-num" id="videoModalNum" hidden></span>
+      <strong class="vmodal-title" id="videoModalTitle">상품 영상</strong>
+      <button type="button" class="vmodal-close" id="videoModalClose" data-vmodal-close aria-label="영상 닫기">✕</button>
+    </div>
+    <div class="vmodal-stage" id="videoStage"></div>
+  </div>
+</div>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -870,7 +992,12 @@
     errorState: document.getElementById("errorState"),
     retry: document.getElementById("retry"),
     shareSite: document.getElementById("shareSite"),
-    toast: document.getElementById("toast")
+    toast: document.getElementById("toast"),
+    videoModal: document.getElementById("videoModal"),
+    videoStage: document.getElementById("videoStage"),
+    videoModalNum: document.getElementById("videoModalNum"),
+    videoModalTitle: document.getElementById("videoModalTitle"),
+    videoModalClose: document.getElementById("videoModalClose")
   };
 
   /* ---------- helpers ---------- */
@@ -908,6 +1035,28 @@
     if (/^https?:\/\//i.test(raw)) return raw;
     if (/^[A-Za-z0-9._\/-]+$/.test(raw) && raw.indexOf("..") === -1 && raw.charAt(0) !== "/") return raw;
     return "";
+  }
+
+  /* 상품번호: deals.json의 id(정수)를 그대로 씁니다. 숫자가 아니면 비웁니다. */
+  function toSeq(value) {
+    if (typeof value === "number" && isFinite(value) && value > 0) return Math.floor(value);
+    if (typeof value === "string" && /^\d{1,6}$/.test(value.trim())) return Number(value.trim());
+    return null;
+  }
+
+  /* video: 사이트 안의 mp4 경로(videos/1.mp4) 또는 바깥 URL 둘 다 허용합니다.
+     mp4면 모달에서 재생(kind: "file"), 그 밖의 URL(유튜브·인스타 등)은 새 탭(kind: "link"). */
+  function videoInfo(value) {
+    var raw = text(value);
+    if (!raw) return null;
+    if (/^https?:\/\//i.test(raw)) {
+      if (/\.mp4(?:[?#].*)?$/i.test(raw)) return { kind: "file", src: raw };
+      return { kind: "link", src: raw };
+    }
+    if (/^[A-Za-z0-9._\/-]+$/.test(raw) && raw.indexOf("..") === -1 && raw.charAt(0) !== "/") {
+      return { kind: "file", src: raw };
+    }
+    return null;
   }
 
   /* ---------- 공유 (모바일은 공유 시트, PC 등은 클립보드 복사) ---------- */
@@ -1116,6 +1265,7 @@
     return {
       index: index,
       id: hashKey(title),
+      num: toSeq(raw.id != null ? raw.id : (raw.num != null ? raw.num : raw.no)),
       title: title,
       category: category,
       partner: partner,
@@ -1130,6 +1280,7 @@
       dateRaw: text(dateRaw),
       ts: ts,
       image: safeImageUrl(raw.image || raw.imageUrl || raw.thumbnail || raw.photo),
+      video: videoInfo(raw.video || raw.videoUrl || raw.clip),
       emoji: CATEGORY_EMOJI[category] || "🛍️"
     };
   }
@@ -1291,16 +1442,31 @@
     var newChip = isNew ? '<span class="new-chip">NEW</span>' : "";
 
     var mediaInner = deal.image
-      ? '<img src="' + esc(deal.image) + '" alt="" loading="lazy" decoding="async">'
+      ? (deal.url
+          ? '<a class="media-link" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener" tabindex="-1" aria-hidden="true">' +
+              '<img src="' + esc(deal.image) + '" alt="" loading="lazy" decoding="async"></a>'
+          : '<img src="' + esc(deal.image) + '" alt="" loading="lazy" decoding="async">')
       : '<span class="ph-emoji" aria-hidden="true">' + esc(deal.emoji) + "</span>";
 
     var mediaClass = "card-media" + (deal.image ? " has-photo" : " is-placeholder");
-    var mediaAttrs = ' target="_blank" rel="sponsored nofollow noopener" tabindex="-1" aria-hidden="true"';
 
-    var mediaOpen = deal.url
-      ? '<a class="' + mediaClass + '" href="' + esc(deal.url) + '"' + mediaAttrs + ">"
-      : '<div class="' + mediaClass + '">';
-    var mediaClose = deal.url ? "</a>" : "</div>";
+    var numBadge = deal.num
+      ? '<span class="num-badge">' + deal.num + "번</span>"
+      : "";
+
+    var videoBtn = "";
+    if (deal.video) {
+      var vLabel = (deal.num ? deal.num + "번 " : "") + "상품 영상 보기";
+      var vInner = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg><span>영상 보기</span>';
+      videoBtn = deal.video.kind === "link"
+        ? '<a class="video-btn" href="' + esc(deal.video.src) + '" target="_blank" rel="noopener" aria-label="' + esc(vLabel) + '">' + vInner + "</a>"
+        : '<button type="button" class="video-btn" data-video="' + esc(deal.video.src) + '"' +
+            ' data-video-num="' + esc(deal.num ? deal.num + "번" : "") + '"' +
+            ' data-video-title="' + esc(deal.title) + '"' +
+            ' aria-label="' + esc(vLabel) + '">' + vInner + "</button>";
+    }
+
+    var mediaBlock = '<div class="' + mediaClass + '">' + mediaInner + gradeMark + newChip + numBadge + videoBtn + "</div>";
 
     var dateTxt = dateLabel(deal.ts);
 
@@ -1348,12 +1514,13 @@
 
     return '<article class="' + cardCls + '" style="--d:' + Math.min(order, 8) * 45 + 'ms"' +
       ' data-deal-id="' + esc(deal.id) + '"' +
+      ' data-deal-num="' + esc(deal.num || "") + '"' +
       ' data-deal-title="' + esc(deal.title) + '"' +
       ' data-deal-price="' + esc(deal.priceLabel) + '"' +
       ' data-deal-rate="' + esc(deal.rate) + '"' +
       ' data-deal-grade="' + esc(deal.grade) + '"' +
       ' data-partner="' + esc(deal.partner.label) + '">' +
-      mediaOpen + mediaInner + gradeMark + newChip + mediaClose +
+      mediaBlock +
       '<div class="card-body">' +
         '<div class="card-main">' +
           '<div class="meta">' +
@@ -1392,6 +1559,18 @@
     var deals = state.deals;
     var category = state.category;
     var q = state.query.trim().toLowerCase();
+    /* 숫자만 입력하면(예: "651", "651번") 상품번호로도 찾습니다. 번호가 있으면 그 상품만 보여 줍니다. */
+    var qNum = null;
+    if (q) {
+      var qDigits = q.replace(/\s+/g, "").replace(/번$/, "");
+      if (/^\d{1,6}$/.test(qDigits)) qNum = Number(qDigits);
+    }
+    var numHit = null;
+    if (qNum !== null) {
+      for (var ni = 0; ni < deals.length; ni++) {
+        if (deals[ni].num === qNum) { numHit = deals[ni]; break; }
+      }
+    }
 
     if (deals.length === 0) {
       el.list.innerHTML = "";
@@ -1402,18 +1581,22 @@
     }
 
     var filtered = deals.filter(function (deal) {
+      if (numHit) return deal === numHit;
       if (category !== "전체" && deal.category !== category) return false;
       if (state.partner && deal.partner.label !== state.partner) return false;
       if (state.grade && deal.grade !== state.grade) return false;
       if (q) {
         var haystack = (deal.title + " " + deal.hook + " " + deal.category + " " + deal.partner.label).toLowerCase();
-        if (haystack.indexOf(q) === -1) return false;
+        var hit = haystack.indexOf(q) !== -1 || (qNum !== null && deal.num === qNum);
+        if (!hit) return false;
       }
       return true;
     });
 
     var parts = activeFilterParts();
-    el.listTitle.textContent = (parts.length ? parts.join(" · ") : "전체") + " 핫딜";
+    el.listTitle.textContent = numHit
+      ? numHit.num + "번 상품"
+      : (parts.length ? parts.join(" · ") : "전체") + " 핫딜";
     el.count.textContent = filtered.length + "개";
 
     if (filtered.length === 0) {
@@ -1560,6 +1743,82 @@
 
   /* ---------- events ---------- */
 
+  /* ---------- 영상 모달 ---------- */
+
+  var vState = { open: false, lastFocus: null };
+
+  function closeVideo() {
+    if (!vState.open) return;
+    vState.open = false;
+    el.videoStage.innerHTML = "";
+    el.videoModal.hidden = true;
+    document.body.style.overflow = "";
+    var back = vState.lastFocus;
+    vState.lastFocus = null;
+    if (back && back.focus) { try { back.focus(); } catch (e) {} }
+  }
+
+  function openVideo(btn) {
+    var src = btn.getAttribute("data-video") || "";
+    if (!src) return;
+
+    var numTxt = btn.getAttribute("data-video-num") || "";
+    el.videoModalNum.textContent = numTxt;
+    el.videoModalNum.hidden = !numTxt;
+    el.videoModalTitle.textContent = btn.getAttribute("data-video-title") || "상품 영상";
+
+    el.videoStage.innerHTML = "";
+    var video = document.createElement("video");
+    video.controls = true;
+    video.preload = "metadata";
+    video.setAttribute("playsinline", "");
+    video.setAttribute("webkit-playsinline", "");
+    video.src = src;
+    video.addEventListener("error", function () {
+      if (!vState.open) return;
+      el.videoStage.innerHTML = "";
+      var box = document.createElement("div");
+      box.className = "vmodal-fallback";
+      var p = document.createElement("p");
+      p.textContent = "영상을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.";
+      var a = document.createElement("a");
+      a.href = src;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.textContent = "새 탭에서 열기";
+      box.appendChild(p);
+      box.appendChild(a);
+      el.videoStage.appendChild(box);
+    });
+    el.videoStage.appendChild(video);
+
+    el.videoModal.hidden = false;
+    vState.open = true;
+    vState.lastFocus = btn;
+    document.body.style.overflow = "hidden";
+    if (el.videoModalClose && el.videoModalClose.focus) {
+      try { el.videoModalClose.focus(); } catch (e) {}
+    }
+  }
+
+  el.list.addEventListener("click", function (event) {
+    var btn = event.target.closest ? event.target.closest(".video-btn[data-video]") : null;
+    if (!btn) return;
+    event.preventDefault();
+    event.stopPropagation();
+    openVideo(btn);
+  });
+
+  if (el.videoModal) {
+    el.videoModal.addEventListener("click", function (event) {
+      if (event.target.closest("[data-vmodal-close]")) closeVideo();
+    });
+  }
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" || event.keyCode === 27) closeVideo();
+  });
+
   /* ❤️ 좋아요 토글 — 상태는 localStorage, 반응은 통계(deal_like / deal_unlike)로 전송 */
   el.list.addEventListener("click", function (event) {
     var btn = event.target.closest ? event.target.closest(".like") : null;
@@ -1598,6 +1857,7 @@
   el.list.addEventListener("click", function (event) {
     var card = event.target.closest ? event.target.closest(".card") : null;
     if (!card) return;
+    if (event.target.closest(".video-btn")) return;   /* 영상 보기는 구매 클릭으로 세지 않습니다 */
     if (!event.target.closest("a")) return;
     track("deal_click", {
       deal_id: card.getAttribute("data-deal-id") || "",

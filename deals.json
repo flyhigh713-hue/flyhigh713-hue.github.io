@@ -4,6 +4,7 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "id": 1,
       "title": "AHC 온리포맨 스킨케어 2종 + 쇼핑백 세트, 1세트",
       "category": "뷰티",
       "partner": "쿠팡",
@@ -13,9 +14,11 @@
       "url": "https://link.coupang.com/a/jk233YxicC",
       "image": "images/ahc-men-skinset.png",
       "hook": "64% 할인! 49,000원 → 17,300원(31,700원 할인), 상품평 3만 1,325개·한 달에 4,000명 넘게 사는 AHC 온리포맨 스킨케어 2종 세트예요. 스킨·로션에 쇼핑백까지 붙어 있어서 아버지나 남편 선물로도 좋아요.",
-      "dateAdded": "2026-12-09"
+      "dateAdded": "2026-12-09",
+      "video": null
     },
     {
+      "id": 2,
       "title": "퀘이커 마시는 오트밀 단백질, 80g, 16개",
       "category": "먹거리",
       "partner": "쿠팡",
@@ -25,9 +28,11 @@
       "url": "https://link.coupang.com/a/jk3aiBkQAS",
       "image": "images/quaker-oatmeal.jpg",
       "hook": "52% 할인! 28,770원 → 13,800원(14,970원 할인·1개당 863원꼴), 상품평 3,369개·한 달에 1,000명 넘게 사는 퀘이커 마시는 오트밀 단백질 16개입이에요. 아침에 물이나 우유에 타서 한 끼 대용으로 마시기 좋아요.",
-      "dateAdded": "2026-12-09"
+      "dateAdded": "2026-12-09",
+      "video": null
     },
     {
+      "id": 3,
       "title": "피죤 강력탈취 섬유유연제 핑크로즈 본품, 3.1L, 4개",
       "category": "생활템",
       "partner": "쿠팡",
@@ -37,9 +42,11 @@
       "url": "https://link.coupang.com/a/jk26KDyeXc",
       "image": "images/pijon-softener.jpg",
       "hook": "51% 할인! 28,200원 → 13,600원(14,600원 할인·100ml당 110원꼴), 상품평 33만 개·한 달에 2만 명 넘게 사는 피죤 강력탈취 섬유유연제 3.1L 4통이에요. 핑크로즈 향이 은은하게 오래 남고 꿉꿉한 냄새를 잡아 줘요.",
-      "dateAdded": "2026-12-09"
+      "dateAdded": "2026-12-09",
+      "video": null
     },
     {
+      "id": 4,
       "title": "고로고로 초강력 테이프클리너 리필, 6개",
       "category": "생활템",
       "partner": "쿠팡",
@@ -49,9 +56,11 @@
       "url": "https://link.coupang.com/a/jk3cAYMAqi",
       "image": "images/gorogoro-tape.jpg",
       "hook": "49% 할인! 19,300원 → 9,730원(9,570원 할인·1개당 1,622원꼴), 상품평 2만 7,127개·한 달에 9,000명 넘게 사는 고로고로 초강력 테이프클리너 리필 6개예요. 침구·소파에 붙은 머리카락과 반려동물 털 잡을 때 좋아요.",
-      "dateAdded": "2026-12-09"
+      "dateAdded": "2026-12-09",
+      "video": null
     },
     {
+      "id": 5,
       "title": "순샘 구연산 자몽 주방세제 리필, 1.6L, 3개",
       "category": "생활템",
       "partner": "쿠팡",
@@ -61,9 +70,11 @@
       "url": "https://link.coupang.com/a/jkl8mHikHk",
       "image": "images/sunsaem-dishsoap.png",
       "hook": "74% 할인! 39,000원 → 9,990원(29,010원 할인·100ml당 208원), 상품평 9만 3,918개·한 달에 2,000명 넘게 사는 순샘 구연산 자몽 주방세제 리필 3통이에요. 구연산이 기름때를 풀어 주고 자몽향이라 설거지 후에도 개운해요.",
-      "dateAdded": "2026-12-09"
+      "dateAdded": "2026-12-09",
+      "video": null
     },
     {
+      "id": 6,
       "title": "서귀포 조생 감귤, 최고 15Brix, 10kg, 1개",
       "category": "먹거리",
       "partner": "토스쇼핑",
@@ -73,9 +84,11 @@
       "url": "https://toss.shopping/_m/LxvQlN9",
       "image": "images/tangerine.jpg",
       "hook": "70% 할인! 40,000원 → 11,800원(28,200원 할인·100g당 118원꼴), 평점 4.3·리뷰 4,917개, 토스쇼핑 귤 판매 1위 서귀포 조생 감귤 10kg이에요.",
-      "dateAdded": "2026-12-07"
+      "dateAdded": "2026-12-07",
+      "video": null
     },
     {
+      "id": 7,
       "title": "키루에 투명창 서랍 다용도 펜트리 수납 정리함 리빙박스, 투명, 중형 4칸, 1개",
       "category": "생활템",
       "partner": "쿠팡",
@@ -85,9 +98,11 @@
       "url": "https://link.coupang.com/a/jjokTUbnzg",
       "image": "images/kirue-storage-box.jpg",
       "hook": "68% 할인! 30,000원 → 9,400원(20,600원 할인), 상품평 724개·한 달에 1,000명 넘게 사는 투명 서랍형 수납함이에요. 팬트리나 화장대 서랍에 넣으면 속이 훤히 보여서 물건 찾기 쉬워요.",
-      "dateAdded": "2026-12-08"
+      "dateAdded": "2026-12-08",
+      "video": null
     },
     {
+      "id": 8,
       "title": "코멧 뽑아쓰는 분리수거 배접 비닐봉투, 60L, 200개",
       "category": "생활템",
       "partner": "쿠팡",
@@ -97,9 +112,11 @@
       "url": "https://link.coupang.com/a/jjojQp4yom",
       "image": "images/comet-trash-bag.jpg",
       "hook": "68% 할인! 26,560원 → 8,490원(18,070원 할인·1매당 42원꼴), 상품평 5만 7,282개·한 달에 1만 명 넘게 사는 60L 분리수거 봉투 200매예요. 뽑아쓰는 배접형이라 한 장씩 깔끔하게 꺼내져요.",
-      "dateAdded": "2026-12-08"
+      "dateAdded": "2026-12-08",
+      "video": null
     },
     {
+      "id": 9,
       "title": "케라시스 진저 오일 가려운 두피 쿨링 비듬완화 샴푸 진저플라워향, 1L, 1개",
       "category": "뷰티",
       "partner": "쿠팡",
@@ -109,9 +126,11 @@
       "url": "https://link.coupang.com/a/jkmaSEcDIa",
       "image": "images/kera-ginger-shampoo.png",
       "hook": "65% 할인! 23,400원 → 8,130원(15,270원 할인·100ml당 813원), 상품평 1,447개·한 달에 500명 넘게 사는 진저플라워향 쿨링 샴푸예요. 진저 오일·멘톨 성분이 가려운 두피를 시원하게 진정시켜 줘요.",
-      "dateAdded": "2026-12-09"
+      "dateAdded": "2026-12-09",
+      "video": null
     },
     {
+      "id": 10,
       "title": "가그린 제로 구강청결제, 1.2L, 2개",
       "category": "생활템",
       "partner": "쿠팡",
@@ -121,9 +140,11 @@
       "url": "https://link.coupang.com/a/jiHk342OAK",
       "image": "images/gagrin-zero.png",
       "hook": "62% 할인! 23,800원 → 8,990원(14,810원 할인·100ml당 375원꼴), 상품평 16만 4,950개·한 달에 3만 명 넘게 사는 가그린 제로 구강청결제 1.2L 2개예요. 알코올 없는 제로라 아침저녁 부담 없어요.",
-      "dateAdded": "2026-12-08"
+      "dateAdded": "2026-12-08",
+      "video": null
     },
     {
+      "id": 11,
       "title": "코멧 깨끗한 천연펄프 2겹 키친타월 150매, 8롤, 2개",
       "category": "생활템",
       "partner": "쿠팡",
@@ -133,9 +154,11 @@
       "url": "https://link.coupang.com/a/jjon1Bsvuu",
       "image": "images/comet-kitchen-towel.jpg",
       "hook": "60% 할인! 23,000원 → 9,200원(13,800원 할인·1m당 18원꼴), 상품평 24만 7,857개·한 달에 8,000명 넘게 사는 2겹 키친타월 8롤 두 팩이에요. 기름기 많은 요리도 한 장으로 넉넉해요.",
-      "dateAdded": "2026-12-08"
+      "dateAdded": "2026-12-08",
+      "video": null
     },
     {
+      "id": 12,
       "title": "3대째 달인 광천김, 4g, 40봉",
       "category": "먹거리",
       "partner": "토스쇼핑",
@@ -145,9 +168,11 @@
       "url": "https://toss.shopping/_m/DZBOiDUs",
       "image": "images/gwangcheon-gim-40.jpg",
       "hook": "58% 할인! 23,900원 → 9,900원(14,000원 할인·1봉당 248원꼴), 평점 4.8·리뷰 4,814개, 조미김 판매 1위 3대째 달인 광천김이에요. 오늘만 이 가격인 토스 하루특가라 40봉 쟁여 두기 좋아요.",
-      "dateAdded": "2026-12-09"
+      "dateAdded": "2026-12-09",
+      "video": null
     },
     {
+      "id": 13,
       "title": "연세두유 뼈를 생각한 고칼슘 두유 검은콩, 190ml, 24개",
       "category": "먹거리",
       "partner": "쿠팡",
@@ -157,9 +182,11 @@
       "url": "https://link.coupang.com/a/jjooQ4T1t6",
       "image": "images/yonsei-soymilk.jpg",
       "hook": "57% 할인! 22,050원 → 9,400원(12,650원 할인·100ml당 206원꼴), 상품평 14만 7,369개·한 달에 2만 명 넘게 사는 고칼슘 검은콩 두유 24팩이에요. 칼슘·마그네슘·비타민D까지 담겨 아침 대용으로 좋아요.",
-      "dateAdded": "2026-12-08"
+      "dateAdded": "2026-12-08",
+      "video": null
     },
     {
+      "id": 14,
       "title": "깨끗한나라 촉앤감 시그니처 쉬폰 천연펄프 3겹 고급롤화장지, 27m, 30개입, 1개",
       "category": "생활템",
       "partner": "쿠팡",
@@ -169,9 +196,11 @@
       "url": "https://link.coupang.com/a/jiHvIqx8Ee",
       "image": "images/kkfnara-tissue.png",
       "hook": "53% 할인! 29,900원 → 13,960원(15,940원 할인·10m당 172원꼴), 상품평 6,206개·한 달에 6,000명 넘게 사는 촉앤감 시그니처 3겹 화장지 30롤이에요. 쉬폰처럼 부드럽고 먼지 날림이 적어요.",
-      "dateAdded": "2026-12-08"
+      "dateAdded": "2026-12-08",
+      "video": null
     },
     {
+      "id": 15,
       "title": "스파클 생수, 무라벨, 500ml, 60병",
       "category": "먹거리",
       "partner": "토스쇼핑",
@@ -181,9 +210,11 @@
       "url": "https://toss.shopping/_m/JGv5A6QB",
       "image": "images/sparkle-water-500.jpg",
       "hook": "47% 할인! 18,000원 → 9,520원(8,480원 할인·100ml당 32원꼴), 평점 4.9·리뷰 2만 9,800개, 토스 판매 상위 무라벨 생수 60병이에요. 라벨 없는 무라벨이라 분리배출도 간단해요.",
-      "dateAdded": "2026-12-09"
+      "dateAdded": "2026-12-09",
+      "video": null
     },
     {
+      "id": 16,
       "title": "초록매실 스파클링 제로, 350ml, 20개",
       "category": "먹거리",
       "partner": "쿠팡",
@@ -193,7 +224,8 @@
       "url": "https://link.coupang.com/a/jiHulbD2hU",
       "image": "images/chorokmaesil.jpg",
       "hook": "44% 할인! 18,000원 → 9,980원(8,020원 할인·100ml당 143원꼴), 상품평 2만 3,906개·한 달에 1만 명 넘게 사는 초록매실 스파클링 제로 350ml 20개예요. 제로인데 매실 맛 살아 있어서 식후 입가심에 딱이에요.",
-      "dateAdded": "2026-12-08"
+      "dateAdded": "2026-12-08",
+      "video": null
     }
   ]
 }
