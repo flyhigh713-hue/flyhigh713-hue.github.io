@@ -509,7 +509,7 @@
   }
   .discount{font-size:15px;font-weight:800;color:var(--accent-ink);letter-spacing:-.03em}
   .price{font-size:21px;font-weight:800;letter-spacing:-.035em;color:var(--ink)}
-  .was{font-size:12px;font-weight:500;color:#A99E96;text-decoration:line-through}
+  .was{font-size:12px;font-weight:500;color:#8F857D;text-decoration:line-through}
 
   /* 절약 금액 — 한 줄, 조용하게 */
   .save-pill{
@@ -639,7 +639,19 @@
 
   /* ---------- 모바일 미세 조정 ---------- */
   @media (max-width:719px){
-    .hero{padding:18px;gap:16px;border-radius:20px}
+    /* 한 줄 앱바: 로고 · 검색 · 공유 */
+    .header-inner{flex-direction:row;align-items:center;gap:8px;padding-top:8px;padding-bottom:8px}
+    .header-top{display:contents}
+    .header-inner .brand{order:1;flex:0 0 auto;gap:7px}
+    .brand-mark{width:30px;height:30px;border-radius:9px}
+    .brand-text strong{font-size:15.5px;letter-spacing:-.04em}
+    .brand-sub{display:none}
+    .header-inner .search-wrap{order:2;flex:1 1 auto;width:auto;min-width:0}
+    .search{height:44px;border-radius:12px}
+    .header-inner .share-site{order:3;width:44px;height:44px;padding:0;border-radius:12px}
+    .share-site-text{display:none}
+
+    .hero{padding:18px;gap:16px;border-radius:20px;margin-top:16px}
     .hero-title{margin-top:7px;font-size:15px}
     .hero-title b{font-size:34px;vertical-align:-2px}
     .hero-sub{margin-top:9px}
