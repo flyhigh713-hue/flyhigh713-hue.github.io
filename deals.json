@@ -4,6 +4,54 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "title": "AHC 온리포맨 스킨케어 2종 + 쇼핑백 세트, 1세트",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 17300,
+      "originalPrice": 49000,
+      "grade": "초특가",
+      "url": "https://link.coupang.com/a/jk233YxicC",
+      "image": "images/ahc-men-skinset.png",
+      "hook": "64% 할인! 49,000원 → 17,300원(31,700원 할인), 상품평 3만 1,325개·한 달에 4,000명 넘게 사는 AHC 온리포맨 스킨케어 2종 세트예요. 스킨·로션에 쇼핑백까지 붙어 있어서 아버지나 남편 선물로도 좋아요.",
+      "dateAdded": "2026-12-09"
+    },
+    {
+      "title": "퀘이커 마시는 오트밀 단백질, 80g, 16개",
+      "category": "먹거리",
+      "partner": "쿠팡",
+      "price": 13800,
+      "originalPrice": 28770,
+      "grade": "특가",
+      "url": "https://link.coupang.com/a/jk3aiBkQAS",
+      "image": "images/quaker-oatmeal.jpg",
+      "hook": "52% 할인! 28,770원 → 13,800원(14,970원 할인·1개당 863원꼴), 상품평 3,369개·한 달에 1,000명 넘게 사는 퀘이커 마시는 오트밀 단백질 16개입이에요. 아침에 물이나 우유에 타서 한 끼 대용으로 마시기 좋아요.",
+      "dateAdded": "2026-12-09"
+    },
+    {
+      "title": "피죤 강력탈취 섬유유연제 핑크로즈 본품, 3.1L, 4개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 13600,
+      "originalPrice": 28200,
+      "grade": "특가",
+      "url": "https://link.coupang.com/a/jk26KDyeXc",
+      "image": "images/pijon-softener.jpg",
+      "hook": "51% 할인! 28,200원 → 13,600원(14,600원 할인·100ml당 110원꼴), 상품평 33만 개·한 달에 2만 명 넘게 사는 피죤 강력탈취 섬유유연제 3.1L 4통이에요. 핑크로즈 향이 은은하게 오래 남고 꿉꿉한 냄새를 잡아 줘요.",
+      "dateAdded": "2026-12-09"
+    },
+    {
+      "title": "고로고로 초강력 테이프클리너 리필, 6개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 9730,
+      "originalPrice": 19300,
+      "grade": "특가",
+      "url": "https://link.coupang.com/a/jk3cAYMAqi",
+      "image": "images/gorogoro-tape.jpg",
+      "hook": "49% 할인! 19,300원 → 9,730원(9,570원 할인·1개당 1,622원꼴), 상품평 2만 7,127개·한 달에 9,000명 넘게 사는 고로고로 초강력 테이프클리너 리필 6개예요. 침구·소파에 붙은 머리카락과 반려동물 털 잡을 때 좋아요.",
+      "dateAdded": "2026-12-09"
+    },
+    {
       "title": "순샘 구연산 자몽 주방세제 리필, 1.6L, 3개",
       "category": "생활템",
       "partner": "쿠팡",
@@ -14,18 +62,6 @@
       "image": "images/sunsaem-dishsoap.png",
       "hook": "74% 할인! 39,000원 → 9,990원(29,010원 할인·100ml당 208원), 상품평 9만 3,918개·한 달에 2,000명 넘게 사는 순샘 구연산 자몽 주방세제 리필 3통이에요. 구연산이 기름때를 풀어 주고 자몽향이라 설거지 후에도 개운해요.",
       "dateAdded": "2026-12-09"
-    },
-    {
-      "title": "리큐 진한겔 꿉꿉한 냄새 원인물질 싹 일반드럼겸용 프레쉬 런드리향 액상세제 리필, 2.1L, 6개",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 19360,
-      "originalPrice": 76800,
-      "grade": "초특가",
-      "url": "https://link.coupang.com/a/jiHjCpm0jY",
-      "image": "images/riqiu-detergent.jpg",
-      "hook": "74% 할인! 76,800원 → 19,360원(57,440원 할인·2.1L 한 통 3,227원꼴), 상품평 2만 6,444개·한 달에 3,000명 넘게 사는 리큐 진한겔 액상세제 리필 6통이에요. 꿉꿉한 냄새 원인물질까지 잡아 주는 프레시 런드리향이에요.",
-      "dateAdded": "2026-12-08"
     },
     {
       "title": "서귀포 조생 감귤, 최고 15Brix, 10kg, 1개",
