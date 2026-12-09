@@ -628,6 +628,20 @@
   .footer-link a{color:#8C8179;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .18s ease,border-color .18s ease}
   .footer-link a:hover{color:var(--accent-ink);border-color:#F3C0B3}
 
+  /* ---------- 모바일 미세 조정 ---------- */
+  @media (max-width:719px){
+    .hero{padding:18px;gap:16px;border-radius:20px}
+    .hero-title{margin-top:7px;font-size:15px}
+    .hero-title b{font-size:34px;vertical-align:-2px}
+    .hero-sub{margin-top:9px}
+    .gtile{padding:9px 11px}
+    .chat-banner{padding:12px 14px;gap:10px}
+    .chat-btn{height:42px}
+    .list-head{margin:22px 0 12px}
+    .grid{gap:14px}
+    .card-body{padding:14px 14px 16px}
+  }
+
   @media (prefers-reduced-motion:reduce){
     *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
   }
