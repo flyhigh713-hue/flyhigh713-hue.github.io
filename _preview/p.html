@@ -13,6 +13,6 @@ var f=document.getElementById('frame');
 f.width=w; f.height=h;
 document.getElementById('lbl').textContent=w+' x '+h+(y?' @'+y:'');
 f.addEventListener('load', function(){ var n=0; var t=setInterval(function(){ try{ f.contentWindow.scrollTo(0,y); }catch(e){} if(++n>25) clearInterval(t); }, 80); });
-f.src='../index.html';
+f.src='../index.html?v='+Date.now();
 </script>
 </body></html>
