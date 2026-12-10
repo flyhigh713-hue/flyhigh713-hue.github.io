@@ -238,7 +238,7 @@
   }
   .chip[aria-pressed="true"] .chip-count{opacity:.7}
 
-  /* ---------- 큐레이션 탭 (전체 · 인기픽 · 30대·주부픽 · 자취·살림픽) ---------- */
+  /* ---------- 큐레이션 탭 (전체 · 인기픽 · 4050·주부픽 · 자취·살림픽) ---------- */
   .pickbar{
     display:flex;gap:6px;
     overflow-x:auto;
@@ -1002,8 +1002,8 @@
   var STATS_ENDPOINT = "https://script.google.com/macros/s/AKfycbx-kvWBYWPyHEHl73Bc2xxVtOnX8r8i7_2hpX9rqpsKb-UPTpSdbEaNL8UBrugbK-uY9Q/exec";
   var BASE_CATEGORIES = ["전체", "생활템", "먹거리", "뷰티", "영양제", "기타"];
   /* 큐레이션 탭: deals.json의 picks 값과 같은 이름을 씁니다. */
-  var PICK_ORDER = ["인기픽", "30대·주부픽", "자취·살림픽"];
-  var PICK_EMOJI = { "인기픽": "🔥", "30대·주부픽": "👩", "자취·살림픽": "🏠" };
+  var PICK_ORDER = ["인기픽", "4050·주부픽", "자취·살림픽"];
+  var PICK_EMOJI = { "인기픽": "🔥", "4050·주부픽": "👩", "자취·살림픽": "🏠" };
   var CATEGORY_EMOJI = { "영양제": "💊", "생활템": "🧺", "먹거리": "🍽️", "뷰티": "✨", "기타": "🛍️" };
   /* 등급: 초특가(할인 65%↑) · 특가(45~64%) · 알뜰딜(그 외) */
   var GRADE_ORDER = ["초특가", "특가", "알뜰딜"];
