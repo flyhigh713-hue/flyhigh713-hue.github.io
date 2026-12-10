@@ -238,6 +238,43 @@
   }
   .chip[aria-pressed="true"] .chip-count{opacity:.7}
 
+  /* ---------- 큐레이션 탭 (전체 · 인기픽 · 30대·주부픽 · 자취·살림픽) ---------- */
+  .pickbar{
+    display:flex;gap:6px;
+    overflow-x:auto;
+    padding:8px 0 1px;
+    scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;
+  }
+  .pickbar::-webkit-scrollbar{display:none}
+
+  .picktab{
+    flex:0 0 auto;
+    display:inline-flex;align-items:center;gap:4px;
+    height:38px;padding:0 12px;
+    border:1px solid var(--line);
+    border-radius:11px;
+    background:var(--surface);
+    color:var(--ink-2);
+    font-size:12.5px;font-weight:700;letter-spacing:-.03em;
+    -webkit-tap-highlight-color:transparent;
+    transition:background .16s ease,color .16s ease,border-color .16s ease,box-shadow .16s ease,transform .16s ease;
+  }
+  .picktab:hover{border-color:#E2D6C9;color:var(--ink)}
+  .picktab:active{transform:scale(.975)}
+  .picktab .picktab-emoji{font-size:13px;line-height:1;margin-top:-1px}
+  .picktab-n{
+    font-size:10.5px;font-weight:800;opacity:.5;
+    font-variant-numeric:tabular-nums;
+  }
+  .picktab[aria-pressed="true"]{
+    background:var(--accent-soft);
+    border-color:#F3C7BA;
+    color:var(--accent-ink);
+    box-shadow:0 1px 3px rgba(232,69,43,.10);
+  }
+  .picktab[aria-pressed="true"] .picktab-n{opacity:.75}
+
   /* ---------- 판매처 필터 ---------- */
   .partner-nav{
     display:flex;align-items:center;gap:14px;
@@ -384,6 +421,7 @@
     transition:background .16s ease,color .16s ease,box-shadow .16s ease;
   }
   .sort-btn[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(31,27,24,.14)}
+  .sort--pop .sort-btn{padding:0 9px;font-size:11.5px}
 
   /* ---------- cards ---------- */
   .grid{display:grid;grid-template-columns:1fr;gap:16px}
@@ -621,6 +659,21 @@
   .price{font-size:21px;font-weight:800;letter-spacing:-.035em;color:var(--ink)}
   .was{font-size:12px;font-weight:500;color:#8F857D;text-decoration:line-through}
 
+  /* 픽 태그 — 등급·판매처 배지와 겹치지 않게 본문에 작게 */
+  .picks{
+    display:flex;flex-wrap:wrap;gap:5px;
+    margin-top:9px;
+  }
+  .pick{
+    display:inline-flex;align-items:center;gap:3px;
+    height:21px;padding:0 7px;border-radius:6px;
+    background:#F5F0EA;color:var(--ink-2);
+    font-size:10.5px;font-weight:700;letter-spacing:-.02em;line-height:1;
+    white-space:nowrap;
+  }
+  .pick .pick-emoji{font-size:11px;line-height:1}
+  .pick.is-on{background:var(--ink);color:#fff}
+
   /* 절약 금액 — 한 줄, 조용하게 */
   .save-pill{
     display:inline-flex;align-items:center;align-self:flex-start;
@@ -762,6 +815,8 @@
     .share-site-text{display:none}
 
     .chip{height:38px;padding:0 15px;font-size:13.5px}
+    .pickbar{gap:6px;padding:7px 0 0}
+    .picktab{height:40px;padding:0 11px;font-size:12.5px}
     .pchip{padding:6px 0;height:auto}
 
     .hero{padding:18px;gap:16px;border-radius:20px;margin-top:16px}
@@ -832,6 +887,7 @@
   </section>
 
   <div class="filterbar" id="filterbar">
+    <nav class="pickbar" id="pickbar" aria-label="큐레이션 탭"></nav>
     <nav class="chips" id="chips" aria-label="카테고리 필터"></nav>
     <nav class="partner-nav" id="partnerNav" aria-label="판매처 필터" hidden></nav>
   </div>
@@ -857,6 +913,7 @@
       <span class="count" id="count"></span>
     </div>
     <div class="sort" id="sort" role="group" aria-label="정렬 방식">
+      <button type="button" class="sort-btn" data-sort="pop" id="sortPop" aria-pressed="false" hidden>인기순</button>
       <button type="button" class="sort-btn" data-sort="rate" aria-pressed="true">파격할인순</button>
       <button type="button" class="sort-btn" data-sort="new" aria-pressed="false">최신순</button>
     </div>
@@ -927,6 +984,9 @@
   /* 방문자·클릭 통계 (Apps Script 웹 앱). 값이 비어 있으면 추적하지 않습니다. */
   var STATS_ENDPOINT = "https://script.google.com/macros/s/AKfycbx-kvWBYWPyHEHl73Bc2xxVtOnX8r8i7_2hpX9rqpsKb-UPTpSdbEaNL8UBrugbK-uY9Q/exec";
   var BASE_CATEGORIES = ["전체", "생활템", "먹거리", "뷰티", "영양제", "기타"];
+  /* 큐레이션 탭: deals.json의 picks 값과 같은 이름을 씁니다. */
+  var PICK_ORDER = ["인기픽", "30대·주부픽", "자취·살림픽"];
+  var PICK_EMOJI = { "인기픽": "🔥", "30대·주부픽": "👩", "자취·살림픽": "🏠" };
   var CATEGORY_EMOJI = { "영양제": "💊", "생활템": "🧺", "먹거리": "🍽️", "뷰티": "✨", "기타": "🛍️" };
   /* 등급: 초특가(할인 65%↑) · 특가(45~64%) · 알뜰딜(그 외) */
   var GRADE_ORDER = ["초특가", "특가", "알뜰딜"];
@@ -939,7 +999,9 @@
   var SHARE_URL = "https://is.gd/ddokdeal";
   var SHARE_SITE_TEXT = "직접 골라 담은 생활·먹거리 특가, 똑딜";
 
-  var state = { deals: [], category: "전체", partner: "", grade: "", query: "", sort: "rate" };
+  var state = { deals: [], pick: "", category: "전체", partner: "", grade: "", query: "", sort: "rate" };
+  /* 인기픽 탭에서 인기순 정렬로 들어가기 전에 쓰던 정렬을 기억해 둡니다. */
+  var sortBeforePop = "rate";
 
   /* 좋아요는 이 브라우저에만 저장합니다(localStorage). */
   var LIKES_KEY = "dd_likes";
@@ -972,6 +1034,7 @@
     year: document.getElementById("year"),
     search: document.getElementById("search"),
     clearSearch: document.getElementById("clearSearch"),
+    pickbar: document.getElementById("pickbar"),
     chips: document.getElementById("chips"),
     chatBanner: document.getElementById("chatBanner"),
     chatLink: document.getElementById("chatLink"),
@@ -982,6 +1045,7 @@
     gradeTiles: document.getElementById("gradeTiles"),
     partnerNav: document.getElementById("partnerNav"),
     sort: document.getElementById("sort"),
+    sortPop: document.getElementById("sortPop"),
     listTitle: document.getElementById("listTitle"),
     count: document.getElementById("count"),
     list: document.getElementById("list"),
@@ -1259,6 +1323,15 @@
     var gradeRaw = text(raw.grade || raw.gradeLabel || raw.tier);
     var grade = GRADE_ORDER.indexOf(gradeRaw) !== -1 ? gradeRaw : gradeFromPct(pct);
 
+    /* picks: 큐레이션 탭 이름만 받습니다(없거나 모르는 값은 버림). */
+    var rawPicks = Array.isArray(raw.picks) ? raw.picks : (text(raw.picks) ? [text(raw.picks)] : []);
+    var picks = [];
+    rawPicks.forEach(function (p) {
+      var name = text(p);
+      if (PICK_ORDER.indexOf(name) !== -1 && picks.indexOf(name) === -1) picks.push(name);
+    });
+    picks.sort(function (a, b) { return PICK_ORDER.indexOf(a) - PICK_ORDER.indexOf(b); });
+
     var dateRaw = raw.dateAdded || raw.addedAt || raw.date || raw.createdAt || "";
     var ts = toTimestamp(dateRaw);
 
@@ -1276,6 +1349,7 @@
       pct: pct,
       savings: savings,
       grade: grade,
+      picks: picks,
       hook: text(raw.hook || raw.review || raw.summary || raw.description || raw.memo),
       dateRaw: text(dateRaw),
       ts: ts,
@@ -1285,26 +1359,99 @@
     };
   }
 
+  /* ---------- 인기순 (사이트 안에서의 클릭·좋아요 수) ---------- */
+
+  var hotStats = {};
+  var hotState = { loaded: false, loading: false };
+
+  /* 클릭 1점 + 좋아요 3점 — 좋아요가 더 드물고 뜻이 분명해서 조금 더 무겁게 봅니다. */
+  function hotScore(deal) {
+    var s = hotStats[deal.id];
+    if (!s) return 0;
+    return (s.clicks || 0) + (s.likes || 0) * 3;
+  }
+
+  /* 인기픽 탭을 처음 열 때 한 번만 불러옵니다. 실패해도 화면은 그대로(할인율 순) 돕니다. */
+  function loadHotStats() {
+    if (hotState.loaded || hotState.loading) return;
+    if (!STATS_ENDPOINT || STATS_ENDPOINT.indexOf("http") !== 0) return;
+    hotState.loading = true;
+    fetch(STATS_ENDPOINT + "?action=stats&days=30&_=" + Date.now(), { cache: "no-store", redirect: "follow" })
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var rows = (data && data.deals) || [];
+        rows.forEach(function (row) {
+          var id = text(row && row.deal_id);
+          if (!id) return;
+          hotStats[id] = { clicks: Number(row.clicks) || 0, likes: Number(row.likes) || 0 };
+        });
+        hotState.loaded = true;
+        hotState.loading = false;
+        if (state.pick === "인기픽" && state.sort === "pop") render();
+      })
+      ['catch'](function () {
+        hotState.loading = false;
+      });
+  }
+
   /* ---------- rendering ---------- */
 
+  function pickScopedDeals() {
+    if (!state.pick) return state.deals;
+    return state.deals.filter(function (deal) {
+      return deal.picks.indexOf(state.pick) !== -1;
+    });
+  }
+
   function categoriesInUse() {
+    var scope = pickScopedDeals();
     var used = [];
     BASE_CATEGORIES.slice(1).forEach(function (cat) {
-      var has = state.deals.some(function (deal) { return deal.category === cat; });
+      var has = scope.some(function (deal) { return deal.category === cat; });
       if (has) used.push(cat);
     });
-    state.deals.forEach(function (deal) {
+    scope.forEach(function (deal) {
       if (deal.category && used.indexOf(deal.category) === -1) used.push(deal.category);
     });
     return BASE_CATEGORIES.slice(0, 1).concat(used);
   }
 
+  function pickCounts() {
+    var counts = { "전체": state.deals.length };
+    PICK_ORDER.forEach(function (pick) { counts[pick] = 0; });
+    state.deals.forEach(function (deal) {
+      (deal.picks || []).forEach(function (pick) {
+        if (counts[pick] != null) counts[pick] += 1;
+      });
+    });
+    return counts;
+  }
+
+  function renderPickTabs() {
+    var counts = pickCounts();
+    var tabs = [""].concat(PICK_ORDER);
+    el.pickbar.innerHTML = tabs.map(function (pick) {
+      var name = pick || "전체";
+      var emoji = PICK_EMOJI[name]
+        ? '<span class="picktab-emoji" aria-hidden="true">' + PICK_EMOJI[name] + "</span>"
+        : "";
+      return '<button type="button" class="picktab" data-pick="' + esc(pick) + '"' +
+        ' aria-pressed="' + (state.pick === pick ? "true" : "false") + '">' +
+        emoji + esc(name) +
+        '<span class="picktab-n">' + (counts[name] || 0) + "</span></button>";
+    }).join("");
+  }
+
   function renderChips() {
     var cats = categoriesInUse();
+    var scope = pickScopedDeals();
     var html = cats.map(function (cat) {
       var n = cat === "전체"
-        ? state.deals.length
-        : state.deals.filter(function (d) { return d.category === cat; }).length;
+        ? scope.length
+        : scope.filter(function (d) { return d.category === cat; }).length;
       var pressed = state.category === cat ? "true" : "false";
       return '<button type="button" class="chip" data-cat="' + esc(cat) + '" aria-pressed="' + pressed + '">' +
         esc(cat) + (n > 0 ? '<span class="chip-count">' + n + "</span>" : "") +
@@ -1316,7 +1463,7 @@
   /* 판매처 필터 — 데이터에 있는 판매처가 2곳 이상일 때만 보입니다. */
   function partnerCounts() {
     var counts = {};
-    state.deals.forEach(function (deal) {
+    pickScopedDeals().forEach(function (deal) {
       var label = deal.partner.label;
       if (label) counts[label] = (counts[label] || 0) + 1;
     });
@@ -1396,6 +1543,15 @@
   }
 
   function renderSort() {
+    var popMode = state.pick === "인기픽";
+    if (el.sortPop) {
+      el.sortPop.hidden = !popMode;
+      if (!popMode && state.sort === "pop") state.sort = sortBeforePop || "rate";
+    }
+    if (el.sort) {
+      if (popMode) el.sort.classList.add("sort--pop");
+      else el.sort.classList.remove("sort--pop");
+    }
     var buttons = el.sort ? el.sort.querySelectorAll(".sort-btn") : [];
     Array.prototype.forEach.call(buttons, function (btn) {
       btn.setAttribute("aria-pressed", btn.getAttribute("data-sort") === state.sort ? "true" : "false");
@@ -1403,6 +1559,7 @@
   }
 
   function renderFilters() {
+    renderPickTabs();
     renderChips();
     renderPartnerNav();
     renderHero();
@@ -1411,6 +1568,19 @@
 
   function sortDeals(list) {
     var arr = list.slice();
+    if (state.sort === "pop") {
+      arr.sort(function (a, b) {
+        var sa = hotScore(a);
+        var sb = hotScore(b);
+        if (sb !== sa) return sb - sa;
+        var pa = a.pct == null ? -1 : a.pct;
+        var pb = b.pct == null ? -1 : b.pct;
+        if (pb !== pa) return pb - pa;
+        if (b.ts !== a.ts) return b.ts - a.ts;
+        return a.index - b.index;
+      });
+      return arr;
+    }
     if (state.sort === "new") {
       arr.sort(function (a, b) {
         if (b.ts !== a.ts) return b.ts - a.ts;
@@ -1483,6 +1653,14 @@
       ? '<span class="save-pill">' + formatPrice(deal.savings) + " 할인!</span>"
       : "";
 
+    var picksHtml = (deal.picks && deal.picks.length)
+      ? '<div class="picks">' + deal.picks.map(function (pick) {
+          return '<span class="pick' + (state.pick === pick ? " is-on" : "") + '">' +
+            '<span class="pick-emoji" aria-hidden="true">' + PICK_EMOJI[pick] + "</span>" +
+            esc(pick) + "</span>";
+        }).join("") + "</div>"
+      : "";
+
     var cta = deal.url
       ? '<a class="cta" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">특가 보러가기 <span class="arrow" aria-hidden="true">→</span></a>'
       : '<span class="cta is-disabled" role="link" aria-disabled="true" title="링크 준비 중이에요">특가 보러가기 <span class="arrow" aria-hidden="true">→</span></span>';
@@ -1530,6 +1708,7 @@
           "</div>" +
           '<h3 class="card-title">' + esc(deal.title) + "</h3>" +
           (deal.hook ? '<p class="hook">' + esc(deal.hook) + "</p>" : "") +
+          picksHtml +
           priceHtml +
           savePill +
         "</div>" +
@@ -1547,6 +1726,7 @@
 
   function activeFilterParts() {
     var parts = [];
+    if (state.pick) parts.push(PICK_EMOJI[state.pick] + " " + state.pick);
     if (state.grade) parts.push(state.grade);
     if (state.category !== "전체") parts.push(state.category);
     if (state.partner) parts.push(state.partner);
@@ -1582,6 +1762,7 @@
 
     var filtered = deals.filter(function (deal) {
       if (numHit) return deal === numHit;
+      if (state.pick && deal.picks.indexOf(state.pick) === -1) return false;
       if (category !== "전체" && deal.category !== category) return false;
       if (state.partner && deal.partner.label !== state.partner) return false;
       if (state.grade && deal.grade !== state.grade) return false;
@@ -1659,6 +1840,10 @@
         state.deals = deals;
 
         /* 새로 불러온 데이터에 없는 필터가 남아 있으면 전체로 돌립니다. */
+        if (state.pick && !deals.some(function (deal) { return deal.picks.indexOf(state.pick) !== -1; })) {
+          state.pick = "";
+          if (state.sort === "pop") state.sort = sortBeforePop || "rate";
+        }
         if (state.category !== "전체" && categoriesInUse().indexOf(state.category) === -1) {
           state.category = "전체";
         }
@@ -1902,6 +2087,29 @@
     );
   });
 
+  el.pickbar.addEventListener("click", function (event) {
+    var btn = event.target.closest ? event.target.closest(".picktab") : null;
+    if (!btn) return;
+    var pick = btn.getAttribute("data-pick") || "";
+    if (pick === state.pick) return;
+
+    state.pick = pick;
+    if (pick === "인기픽") {
+      if (state.sort !== "pop") sortBeforePop = state.sort;
+      state.sort = "pop";
+      loadHotStats();
+    } else if (state.sort === "pop") {
+      state.sort = sortBeforePop || "rate";
+    }
+
+    renderFilters();
+    render();
+    var active = el.pickbar.querySelector('.picktab[aria-pressed="true"]');
+    if (active && active.scrollIntoView) {
+      active.scrollIntoView({ block: "nearest", inline: "nearest", behavior: "smooth" });
+    }
+  });
+
   el.chips.addEventListener("click", function (event) {
     var btn = event.target.closest(".chip");
     if (!btn) return;
@@ -1934,7 +2142,9 @@
   el.sort.addEventListener("click", function (event) {
     var btn = event.target.closest ? event.target.closest(".sort-btn") : null;
     if (!btn) return;
-    state.sort = btn.getAttribute("data-sort") === "new" ? "new" : "rate";
+    var next = btn.getAttribute("data-sort");
+    state.sort = (next === "new" || next === "pop") ? next : "rate";
+    if (state.sort !== "pop") sortBeforePop = state.sort;
     renderSort();
     render();
   });
@@ -1954,10 +2164,12 @@
   });
 
   el.resetFilter.addEventListener("click", function () {
+    state.pick = "";
     state.category = "전체";
     state.partner = "";
     state.grade = "";
     state.query = "";
+    if (state.sort === "pop") state.sort = sortBeforePop || "rate";
     el.search.value = "";
     el.clearSearch.hidden = true;
     renderFilters();
