@@ -263,6 +263,7 @@
   .picktab:hover{border-color:#E2D6C9;color:var(--ink)}
   .picktab:active{transform:scale(.975)}
   .picktab .picktab-emoji{font-size:13px;line-height:1;margin-top:-1px}
+  .picktab-label{line-height:1.25}
   .picktab-n{
     font-size:10.5px;font-weight:800;opacity:.5;
     font-variant-numeric:tabular-nums;
@@ -815,8 +816,24 @@
     .share-site-text{display:none}
 
     .chip{height:38px;padding:0 15px;font-size:13.5px}
-    .pickbar{gap:6px;padding:7px 0 0}
-    .picktab{height:40px;padding:0 11px;font-size:12.5px}
+    /* 모바일은 4칸 그리드로 한 항목도 잘리지 않게: 위 줄에 이모지·개수, 아래 줄에 이름 */
+    .pickbar{
+      display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+      gap:6px;padding:7px 0 0;overflow:visible;
+    }
+    .picktab{
+      display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto;
+      justify-content:center;justify-items:center;align-content:center;
+      column-gap:3px;row-gap:1px;
+      height:50px;padding:0 3px;border-radius:12px;
+      font-size:11.5px;letter-spacing:-.045em;
+    }
+    .picktab .picktab-emoji{grid-area:1 / 1;font-size:12px;margin:0}
+    .picktab .picktab-n{grid-area:1 / 2;font-size:9.5px;align-self:center}
+    .picktab .picktab-label{
+      grid-area:2 / 1 / auto / span 2;
+      max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+    }
     .pchip{padding:6px 0;height:auto}
 
     .hero{padding:18px;gap:16px;border-radius:20px;margin-top:16px}
@@ -1440,7 +1457,7 @@
         : "";
       return '<button type="button" class="picktab" data-pick="' + esc(pick) + '"' +
         ' aria-pressed="' + (state.pick === pick ? "true" : "false") + '">' +
-        emoji + esc(name) +
+        emoji + '<span class="picktab-label">' + esc(name) + "</span>" +
         '<span class="picktab-n">' + (counts[name] || 0) + "</span></button>";
     }).join("");
   }
