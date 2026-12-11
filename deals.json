@@ -4,6 +4,77 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "id": 29,
+      "title": "피지 모락셀라 냄새제거 세탁세제 코튼향, 2.1L, 1개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 12300,
+      "originalPrice": 30900,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "자취·살림픽"
+      ],
+      "url": "https://link.coupang.com/a/jomOx5MAq4",
+      "image": "images/fiji-laundry-detergent.jpg",
+      "hook": "60% 할인! 30,900원 → 12,300원(18,600원 할인·100ml당 586원꼴), 수건·운동복에서 올라오는 꿉꿉한 쉰내(모락셀라균)를 잡는 피지 세탁세제 2.1L예요. 리뷰 3만 8,000개가 넘고 평점 5.0이라 실내건조가 많은 겨울에 쟁여두기 좋아요. (쿠팡 와우회원가 기준)",
+      "dateAdded": "2026-12-11",
+      "video": null
+    },
+    {
+      "id": 30,
+      "title": "깨끗한나라 톡톡 뽑아쓰는 무표백 천연펄프 키친타올, 100매, 6개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 6880,
+      "originalPrice": 14900,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "자취·살림픽"
+      ],
+      "url": "https://link.coupang.com/a/jomRIFguom",
+      "image": "images/kleenex-kitchen-towel.jpg",
+      "hook": "54% 할인! 14,900원 → 6,880원(8,020원 할인·100매당 1,147원꼴), 무표백 천연펄프 키친타올 100매 6개예요. 리뷰 1만 1,900개·한 달에 9,000명 넘게 사는 스테디셀러라 싱크대·주방 닦는 데 부담 없이 쓰기 좋아요. (쿠팡 와우회원가 기준)",
+      "dateAdded": "2026-12-11",
+      "video": null
+    },
+    {
+      "id": 31,
+      "title": "대천김 재래김, 22g, 10개",
+      "category": "먹거리",
+      "partner": "쿠팡",
+      "price": 13900,
+      "originalPrice": 29000,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jomTa1FqDI",
+      "image": "images/daecheon-gim-10.jpg",
+      "hook": "52% 할인! 29,000원 → 13,900원(15,100원 할인·1봉당 1,390원꼴), 대천김 재래김 22g 열 봉이에요. 리뷰 6만 9,000개가 넘고, 한 봉씩 뜯어 밥반찬으로 올리기 좋아 반찬 걱정 많은 집에 딱이에요. (쿠팡 와우회원가 기준)",
+      "dateAdded": "2026-12-11",
+      "video": null
+    },
+    {
+      "id": 32,
+      "title": "디누스 밤하늘고래 1인용 양면 전기방석 JH1018A, 네이비, 1인용(44 x 44 cm)",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 16900,
+      "originalPrice": 26900,
+      "grade": "알뜰딜",
+      "picks": [
+        "4050·주부픽"
+      ],
+      "url": "https://link.coupang.com/a/jomVvWccyy",
+      "image": "images/dinos-electric-cushion.jpg",
+      "hook": "37% 할인! 26,900원 → 16,900원(10,000원 할인), 밤하늘고래 양면 전기방석 1인용(44×44cm)이에요. 리뷰 6,200개·평점 4.5, 고온·저온 2단에 과열 방지까지 있어 소파나 식탁 의자에 깔아 두면 겨울 저녁이 훈훈해져요. (쿠팡 와우회원가 기준)",
+      "dateAdded": "2026-12-11",
+      "video": null
+    },
+    {
       "id": 25,
       "title": "스카트 유리 거울 세정 청소티슈, 4개",
       "category": "생활템",
