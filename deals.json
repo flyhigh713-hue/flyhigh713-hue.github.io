@@ -4,6 +4,77 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "id": 41,
+      "title": "센텔리안24 마데카 크림 에이징 포커스 2p + 리프팅 아이크림 세트, 1세트",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 22320,
+      "originalPrice": 108000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽"
+      ],
+      "url": "https://link.coupang.com/a/jqZZIuanBc",
+      "image": "images/centellian24-madeca-set.jpg",
+      "hook": "79% 할인! 108,000원 → 22,320원(85,680원 할인), 마데카 크림 에이징 포커스 2개에 리프팅 아이크림 15ml까지 붙은 세트예요. 겨울철 건조해진 얼굴·눈가를 한 번에 챙기는 구성이고, 골드박스 리뷰 394개에 오늘(일) 도착이에요. (쿠팡 와우회원가 기준)",
+      "dateAdded": "2026-12-13",
+      "video": null
+    },
+    {
+      "id": 42,
+      "title": "구스페리 릴렉스 복부 허리 온열찜질기, 화이트, MC_MHB-001",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 12990,
+      "originalPrice": 61330,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽"
+      ],
+      "url": "https://link.coupang.com/a/jqZ1kPI5aC",
+      "image": "images/gusperi-heating-belt.jpg",
+      "hook": "78% 할인! 61,330원 → 12,990원(48,340원 할인), 배에 차고 다니면서 온도 조절하는 복부·허리 온열찜질기예요. 겨울만 되면 아랫배·허리가 시린 분, 집에서 따뜻하게 챙기고 싶은 분께 좋고 오늘(일) 도착이에요. (쿠팡 와우회원가 기준)",
+      "dateAdded": "2026-12-13",
+      "video": null
+    },
+    {
+      "id": 43,
+      "title": "스카치브라이트 제로 스크래치 스펀지 수세미, 10개입, 1개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 8590,
+      "originalPrice": 32250,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "자취·살림픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jqZU9GPGEK",
+      "image": "images/scotchbrite-zero-scratch-sponge.jpg",
+      "hook": "73% 할인! 32,250원 → 8,590원(23,660원 할인·1개당 859원꼴), 3M 스카치브라이트 제로 스크래치 수세미 10개입이에요. 리뷰 9,999개가 넘는 스테디셀러라 코팅팬·냄비 안 긁고 설거지하기 좋아요. (쿠팡 와우회원가 기준)",
+      "dateAdded": "2026-12-13",
+      "video": null
+    },
+    {
+      "id": 44,
+      "title": "깨끗한나라 순수 시그니처 천연펄프 3겹 롤화장지, 27m, 30개입, 1개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 13100,
+      "originalPrice": 27900,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jqZ2tWqblY",
+      "image": "images/clean-nara-tissue-30roll.jpg",
+      "hook": "53% 할인! 27,900원 → 13,100원(14,800원 할인·10m당 162원꼴), 깨끗한나라 순수 시그니처 3겹 롤화장지 27m 30롤이에요. 리뷰 9,999개가 넘는 기본템이라 겨울 장보기할 때 한 팩 쟁여두기 좋고 오늘(일) 도착이에요. (쿠팡 와우회원가 기준)",
+      "dateAdded": "2026-12-13",
+      "video": null
+    },
+    {
       "id": 37,
       "title": "인라이프 포켓형 국내생산 마이 프렌즈 핫팩 100g, 30개",
       "category": "생활템",
