@@ -31,6 +31,7 @@
     --coupang:#C9411D;
     --toss:#2A6BF2;
     --naver:#03A94C;
+    --kakao:#9A6B00;
     /* grade tints — badges only */
     --grade-hot-bg:#FFEDE6;
     --grade-hot-fg:#BF3418;
@@ -303,6 +304,7 @@
   .pchip--coupang .pdot{background:var(--coupang)}
   .pchip--toss .pdot{background:var(--toss)}
   .pchip--naver .pdot{background:var(--naver)}
+  .pchip--kakao .pdot{background:var(--kakao)}
   .pchip-n{font-size:10.5px;font-weight:700;opacity:.6;font-variant-numeric:tabular-nums}
   .pchip[aria-pressed="true"] .pchip-n{opacity:.9}
 
@@ -634,6 +636,7 @@
   .ppill--coupang::before{background:var(--coupang)}
   .ppill--toss::before{background:var(--toss)}
   .ppill--naver::before{background:var(--naver)}
+  .ppill--kakao::before{background:var(--kakao)}
 
   .meta .dot{color:#D8CDC3}
 
@@ -1010,8 +1013,8 @@
   var GRADE_EMOJI = { "초특가": "🔥", "특가": "👍", "알뜰딜": "✨" };
   var GRADE_CLS = { "초특가": "hot", "특가": "deal", "알뜰딜": "steady" };
   /* 판매처: 데이터에 있는 곳만 자연스럽게 노출하고, 네이버쇼핑(커넥트)은 상품이 들어오면 자동으로 나타납니다. */
-  var PARTNER_ORDER = ["쿠팡", "토스쇼핑", "네이버쇼핑"];
-  var DISCLOSURE_FULL = "이 페이지는 토스 쉐어링크 / 쿠팡 파트너스 / 네이버 쇼핑 커넥트 활동의 일환으로 이에 따른 일정액의 수수료를 제공받습니다.";
+  var PARTNER_ORDER = ["쿠팡", "토스쇼핑", "네이버쇼핑", "카카오선물"];
+  var DISCLOSURE_FULL = "이 페이지는 토스 쉐어링크 / 쿠팡 파트너스 / 네이버 쇼핑 커넥트 / 카카오톡 선물하기 큐레이터 활동의 일환으로 이에 따른 일정액의 수수료를 제공받습니다.";
   /* 공유할 때 쓰는 짧은 주소 (GitHub 아이디가 드러나지 않게) */
   var SHARE_URL = "https://is.gd/ddokdeal";
   var SHARE_SITE_TEXT = "직접 골라 담은 생활·먹거리 특가, 똑딜";
@@ -1290,6 +1293,7 @@
     if (/네이버|naver/i.test(value)) return { label: "네이버쇼핑", cls: "naver", name: "네이버 쇼핑 커넥트" };
     if (/토스|toss/i.test(value)) return { label: "토스쇼핑", cls: "toss", name: "토스 쉐어링크" };
     if (/쿠팡|coupang/i.test(value)) return { label: "쿠팡", cls: "coupang", name: "쿠팡 파트너스" };
+    if (/카카오|kakao/i.test(value)) return { label: "카카오선물", cls: "kakao", name: "카카오톡 선물하기 큐레이터" };
     return { label: value, cls: "other", name: value };
   }
 
@@ -1500,6 +1504,7 @@
     if (label === "쿠팡") return "coupang";
     if (label === "토스쇼핑") return "toss";
     if (label === "네이버쇼핑") return "naver";
+    if (label === "카카오선물") return "kakao";
     return "other";
   }
 
