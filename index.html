@@ -362,6 +362,71 @@
     .gtile{padding:11px 14px}
   }
 
+  /* ---------- 🎬 방금 영상에서 본 그 아이템 (최상단 고정) ---------- */
+  .vpin{margin-top:16px}
+  .vpin[hidden]{display:none}
+  .vpin-link{
+    display:flex;align-items:center;gap:12px;
+    padding:11px 12px;
+    border:1px solid #F2C3B2;border-radius:18px;
+    background:linear-gradient(135deg,#FFF3EC 0%,#FFFCFA 62%);
+    box-shadow:0 1px 2px rgba(31,27,24,.04),0 14px 28px -26px rgba(232,69,43,.9);
+    transition:transform .16s ease,box-shadow .2s ease;
+  }
+  .vpin-link:hover{box-shadow:0 1px 2px rgba(31,27,24,.05),0 18px 34px -26px rgba(232,69,43,1)}
+  .vpin-link:active{transform:scale(.992)}
+  .vpin-thumb{
+    position:relative;flex:0 0 auto;
+    width:74px;height:74px;border-radius:13px;overflow:hidden;
+    background:#F1EAE2;
+    box-shadow:0 3px 10px -6px rgba(31,27,24,.55);
+  }
+  .vpin-link.is-noimg .vpin-thumb{display:none}
+  .vpin-thumb img{width:100%;height:100%;object-fit:cover}
+  .vpin-play{
+    position:absolute;left:5px;bottom:5px;
+    width:21px;height:21px;border-radius:50%;
+    display:grid;place-items:center;
+    background:rgba(232,69,43,.95);color:#fff;
+    font-size:8px;line-height:1;padding-left:1px;
+    box-shadow:0 2px 6px -2px rgba(0,0,0,.45);
+  }
+  .vpin-body{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+  .vpin-kicker{font-size:10.5px;font-weight:800;letter-spacing:-.01em;color:var(--accent-ink)}
+  .vpin-title{
+    font-size:13.5px;font-weight:800;line-height:1.3;letter-spacing:-.035em;color:var(--ink);
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  }
+  .vpin-meta{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;margin-top:2px}
+  .vpin-rate{font-size:12.5px;font-weight:800;color:var(--accent-ink);font-variant-numeric:tabular-nums}
+  .vpin-now{font-size:15px;font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+  .vpin-was{font-size:11px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+  .vpin-note{font-size:10.5px;font-weight:600;color:var(--ink-3);letter-spacing:-.02em}
+  .vpin-cta{
+    flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:5px;
+    height:34px;padding:0 12px;border-radius:999px;
+    background:var(--accent);color:#fff;
+    font-size:12px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;
+    box-shadow:0 8px 18px -12px rgba(232,69,43,.95);
+  }
+  .vpin-cta svg{width:13px;height:13px}
+
+  @media (min-width:720px){
+    .vpin{margin-top:20px}
+    .vpin-link{padding:12px 16px;gap:16px}
+    .vpin-thumb{width:84px;height:84px}
+    .vpin-title{font-size:15px}
+    .vpin-kicker{font-size:11.5px}
+    .vpin-now{font-size:17px}
+    .vpin-cta{height:38px;padding:0 16px;font-size:13px}
+  }
+
+  @media (max-width:520px){
+    .vpin-thumb{width:66px;height:66px;border-radius:12px}
+    .vpin-cta{width:34px;height:34px;padding:0}
+    .vpin-cta-text{display:none}
+  }
+
   /* ---------- open chat banner ---------- */
   .chat-banner{
     margin-top:16px;padding:14px 16px;
@@ -897,6 +962,29 @@
 </header>
 
 <main class="wrap">
+  <section class="vpin" id="videoPin" aria-label="방금 영상에서 본 그 아이템" hidden>
+    <a class="vpin-link" id="videoPinLink" href="#" target="_blank" rel="sponsored nofollow noopener">
+      <span class="vpin-thumb">
+        <img id="videoPinImg" alt="" decoding="async" hidden>
+        <span class="vpin-play" aria-hidden="true">▶</span>
+      </span>
+      <span class="vpin-body">
+        <span class="vpin-kicker">🎬 방금 영상에서 본 그 아이템!</span>
+        <strong class="vpin-title" id="videoPinTitle"></strong>
+        <span class="vpin-meta">
+          <span class="vpin-rate" id="videoPinRate" hidden></span>
+          <b class="vpin-now" id="videoPinNow"></b>
+          <s class="vpin-was" id="videoPinWas" hidden></s>
+        </span>
+        <span class="vpin-note" id="videoPinNote" hidden></span>
+      </span>
+      <span class="vpin-cta">
+        <span class="vpin-cta-text">특가 보러가기</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+      </span>
+    </a>
+  </section>
+
   <section class="hero" id="hero" aria-label="오늘의 할인 요약" hidden>
     <div class="hero-lead">
       <span class="hero-kicker">오늘의 최대</span>
@@ -1081,7 +1169,15 @@
     videoStage: document.getElementById("videoStage"),
     videoModalNum: document.getElementById("videoModalNum"),
     videoModalTitle: document.getElementById("videoModalTitle"),
-    videoModalClose: document.getElementById("videoModalClose")
+    videoModalClose: document.getElementById("videoModalClose"),
+    videoPin: document.getElementById("videoPin"),
+    videoPinLink: document.getElementById("videoPinLink"),
+    videoPinImg: document.getElementById("videoPinImg"),
+    videoPinTitle: document.getElementById("videoPinTitle"),
+    videoPinRate: document.getElementById("videoPinRate"),
+    videoPinNow: document.getElementById("videoPinNow"),
+    videoPinWas: document.getElementById("videoPinWas"),
+    videoPinNote: document.getElementById("videoPinNote")
   };
 
   /* ---------- helpers ---------- */
@@ -1376,6 +1472,9 @@
       ts: ts,
       image: safeImageUrl(raw.image || raw.imageUrl || raw.thumbnail || raw.photo),
       video: videoInfo(raw.video || raw.videoUrl || raw.clip),
+      /* 최상단 '영상 속 제품' 고정 카드로 올릴 상품 (deals.json의 videoPinned) */
+      pinned: raw.videoPinned === true || raw.videoPinned === 1 || raw.videoPinned === "true",
+      pinNote: text(raw.videoPinNote || raw.videoNote || ""),
       emoji: CATEGORY_EMOJI[category] || "🛍️"
     };
   }
@@ -1740,6 +1839,52 @@
     "</article>";
   }
 
+  /* ---------- 🎬 최상단 고정 카드: 방금 영상에서 본 그 아이템 ---------- */
+
+  function renderVideoPin() {
+    var pinned = null;
+    for (var i = 0; i < state.deals.length; i++) {
+      if (state.deals[i].pinned) { pinned = state.deals[i]; break; }
+    }
+    if (!pinned || !pinned.url) {
+      el.videoPin.hidden = true;
+      return;
+    }
+
+    el.videoPinLink.href = pinned.url;
+    el.videoPinLink.setAttribute("data-deal-id", pinned.id);
+    el.videoPinLink.setAttribute("data-deal-title", pinned.title);
+    el.videoPinLink.setAttribute("data-partner", pinned.partner.label);
+
+    el.videoPinTitle.textContent = pinned.title;
+    el.videoPinNow.textContent = pinned.priceLabel || "";
+    el.videoPinNow.hidden = !pinned.priceLabel;
+
+    el.videoPinRate.textContent = pinned.rate || "";
+    el.videoPinRate.hidden = !pinned.rate;
+
+    el.videoPinWas.textContent = pinned.wasLabel || "";
+    el.videoPinWas.hidden = !pinned.wasLabel;
+
+    el.videoPinNote.textContent = pinned.pinNote || "";
+    el.videoPinNote.hidden = !pinned.pinNote;
+
+    if (pinned.image) {
+      el.videoPinImg.src = pinned.image;
+      el.videoPinImg.alt = "";
+      el.videoPinImg.hidden = false;
+      el.videoPinLink.classList.remove("is-noimg");
+    } else {
+      el.videoPinLink.classList.add("is-noimg");
+    }
+
+    el.videoPin.hidden = false;
+  }
+
+  function hideVideoPin() {
+    if (el.videoPin) el.videoPin.hidden = true;
+  }
+
   function hideStates() {
     el.emptyState.hidden = true;
     el.noMatch.hidden = true;
@@ -1860,6 +2005,7 @@
         var deals = rawDeals.map(normalizeDeal).filter(Boolean);
 
         state.deals = deals;
+        renderVideoPin();
 
         /* 새로 불러온 데이터에 없는 필터가 남아 있으면 전체로 돌립니다. */
         if (state.pick && !deals.some(function (deal) { return deal.picks.indexOf(state.pick) !== -1; })) {
@@ -1882,6 +2028,7 @@
         el.count.textContent = "";
         el.hero.hidden = true;
         el.partnerNav.hidden = true;
+        hideVideoPin();
         hideStates();
         el.errorState.hidden = false;
       });
@@ -2075,6 +2222,17 @@
 
   el.chatLink.addEventListener("click", function () { track("openchat_click"); });
   el.emptyChatLink.addEventListener("click", function () { track("openchat_click"); });
+
+  /* 최상단 고정 카드도 상품 클릭으로 집계합니다(deal_click). */
+  if (el.videoPinLink) {
+    el.videoPinLink.addEventListener("click", function () {
+      track("deal_click", {
+        deal_id: el.videoPinLink.getAttribute("data-deal-id") || "",
+        deal_title: el.videoPinLink.getAttribute("data-deal-title") || "",
+        partner: el.videoPinLink.getAttribute("data-partner") || ""
+      });
+    });
+  }
 
   /* 🔗 공유 — 상단 버튼은 사이트 링크, 카드 버튼은 [상품명 현재가 (할인율)] 문구 + 링크 */
   el.shareSite.addEventListener("click", function () {
