@@ -187,6 +187,7 @@
     .header-inner .brand{order:1;flex:0 0 auto}
     .header-inner .search-wrap{order:2;flex:1 1 auto;max-width:400px;margin-left:auto}
     .header-inner .share-site{order:3}
+    .header-inner .cart-open{order:4}
     .brand-text strong{font-size:20px}
     .brand-sub{font-size:11.5px}
     .brand-mark{width:38px;height:38px;border-radius:12px}
@@ -837,6 +838,251 @@
     transition:opacity .2s ease,transform .26s cubic-bezier(.22,.8,.3,1);
   }
   .toast.is-on{opacity:1;transform:translate(-50%,0)}
+  .toast .toast-link{
+    flex:0 0 auto;border:0;background:none;padding:0;
+    color:#FFC9BC;font-size:13px;font-weight:800;letter-spacing:-.02em;
+    text-decoration:underline;text-underline-offset:2px;cursor:pointer;
+    pointer-events:auto;
+  }
+
+  /* ---------- 🔔 상단 코랄 단골 배너 ---------- */
+  .deals-banner{
+    margin:0 calc(var(--pad) * -1);
+    background:linear-gradient(95deg,#FF6A46 0%,#E8452B 78%);
+  }
+  .deals-banner-btn{
+    display:flex;align-items:center;gap:9px;width:100%;
+    padding:11px var(--pad);
+    border:0;background:none;color:#fff;text-align:left;cursor:pointer;
+    font-size:12.5px;font-weight:600;letter-spacing:-.02em;line-height:1.35;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .deals-banner-btn:active{background:rgba(0,0,0,.06)}
+  .db-bell{flex:0 0 auto;font-size:14px;line-height:1}
+  .db-text{flex:1 1 auto;min-width:0}
+  .db-text b{font-weight:800}
+  .db-go{flex:0 0 auto;font-size:13px;font-weight:800;opacity:.9}
+
+  /* ---------- 🛒 헤더 장바구니 버튼 ---------- */
+  .cart-open{
+    flex:0 0 auto;position:relative;
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    height:38px;padding:0 13px;
+    border:0;border-radius:999px;
+    background:var(--accent);color:#fff;
+    font-size:12.5px;font-weight:800;letter-spacing:-.02em;
+    box-shadow:0 8px 18px -12px rgba(232,69,43,.95);
+    -webkit-tap-highlight-color:transparent;
+    transition:background .16s ease,transform .16s ease,box-shadow .16s ease;
+  }
+  .cart-open svg{width:16px;height:16px;flex:0 0 auto}
+  .cart-open:hover{background:var(--accent-dark)}
+  .cart-open:active{transform:scale(.97)}
+  .cart-open.pop{animation:likePop .34s cubic-bezier(.22,.8,.3,1)}
+  .cart-count{
+    display:inline-grid;place-items:center;
+    min-width:19px;height:19px;padding:0 5px;
+    border-radius:999px;background:#fff;color:var(--accent-ink);
+    font-size:10.5px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums;
+  }
+  .cart-count.zero{background:rgba(255,255,255,.32);color:#fff}
+
+  /* ---------- 🛒 문 앞 매대 ---------- */
+  .shelf{margin-top:16px}
+  .shelf[hidden]{display:none}
+  .shelf-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;margin-bottom:10px}
+  .shelf-kicker{
+    display:inline-flex;align-items:center;height:22px;padding:0 9px;
+    border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);
+    font-size:10.5px;font-weight:800;letter-spacing:-.03em;
+  }
+  .shelf-title{margin:0;font-size:16px;font-weight:800;letter-spacing:-.045em}
+  .shelf-sub{margin:0;font-size:11.5px;font-weight:500;color:var(--ink-3);letter-spacing:-.02em}
+
+  .shelf-main{
+    display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;
+    padding:12px;border:2px solid #F6C9BC;border-radius:18px;background:#FFFCFA;
+    box-shadow:0 12px 28px -24px rgba(232,69,43,.95);
+  }
+  .shelf-photo{
+    position:relative;display:block;width:104px;height:104px;
+    border-radius:12px;overflow:hidden;background:#F7F2EC;
+  }
+  .shelf-photo img{width:100%;height:100%;object-fit:cover}
+  .shelf-photo.is-ph{display:grid;place-items:center;font-size:30px}
+  .shelf-rank{
+    position:absolute;left:6px;top:6px;z-index:2;
+    display:inline-grid;place-items:center;min-width:26px;height:24px;padding:0 7px;
+    border-radius:8px;background:var(--accent);color:#fff;
+    font-size:11.5px;font-weight:800;letter-spacing:-.02em;
+    box-shadow:0 4px 10px -6px rgba(0,0,0,.6);
+  }
+  .shelf-info{display:flex;flex-direction:column;min-width:0;gap:5px}
+  .shelf-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .shelf-meta .gmark,.shelf-meta .ppill{font-size:10px}
+  .shelf-name{
+    display:block;
+    font-size:13.5px;font-weight:700;letter-spacing:-.03em;line-height:1.34;color:var(--ink);
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  }
+  .shelf-price{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;margin-top:1px}
+  .shelf-price .discount{font-size:14px;font-weight:900;color:var(--accent-ink);font-variant-numeric:tabular-nums}
+  .shelf-price .price{font-size:17px;font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+  .shelf-price .was{font-size:11px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+  .shelf-acts{display:flex;align-items:center;gap:7px;margin-top:auto;padding-top:4px}
+  .shelf-go{
+    flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:5px;
+    height:38px;padding:0 12px;border-radius:11px;
+    background:var(--ink);color:#fff;
+    font-size:12px;font-weight:800;letter-spacing:-.02em;
+  }
+  .shelf-go:active{transform:scale(.98)}
+
+  .shelf-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  .shelf-mini{
+    display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;
+    padding:10px;border:1px solid var(--line);border-radius:15px;background:var(--surface);
+  }
+  .shelf-mini-photo{
+    position:relative;display:block;width:64px;height:64px;border-radius:11px;overflow:hidden;background:#F7F2EC;
+  }
+  .shelf-mini-photo img{width:100%;height:100%;object-fit:cover}
+  .shelf-mini-photo.is-ph{display:grid;place-items:center;font-size:22px}
+  .shelf-mini-photo .shelf-rank{left:4px;top:4px;min-width:20px;height:19px;padding:0 5px;border-radius:6px;font-size:10px}
+  .shelf-mini-body{display:flex;flex-direction:column;min-width:0;gap:3px}
+  .shelf-mini-name{
+    font-size:11.5px;font-weight:700;letter-spacing:-.03em;line-height:1.3;color:var(--ink);
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  }
+  .shelf-mini-price{display:flex;align-items:baseline;gap:4px;flex-wrap:wrap}
+  .shelf-mini-price b{font-size:11.5px;font-weight:900;color:var(--accent-ink);font-variant-numeric:tabular-nums}
+  .shelf-mini-price span{font-size:13px;font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+  .shelf-mini-acts{display:flex;align-items:center;gap:5px;margin-top:auto}
+  .shelf-mini-go{
+    flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;
+    height:28px;border-radius:8px;background:#F4EEE7;color:var(--ink-2);
+    font-size:10.5px;font-weight:800;letter-spacing:-.02em;
+  }
+
+  /* ---------- 🛒 카드 담기 버튼 ---------- */
+  .cart-btn{
+    flex:0 0 auto;
+    display:inline-flex;align-items:center;justify-content:center;gap:5px;
+    height:46px;padding:0 14px;
+    border:1px solid #F3C7BA;border-radius:12px;
+    background:var(--accent-soft);color:var(--accent-ink);
+    font-size:12.5px;font-weight:800;letter-spacing:-.02em;
+    -webkit-tap-highlight-color:transparent;
+    transition:background .16s ease,color .16s ease,border-color .16s ease,transform .16s ease;
+  }
+  .cart-btn:hover{background:#FFE7DE}
+  .cart-btn:active{transform:scale(.97)}
+  .cart-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+  .cart-btn .cart-btn-ico{font-size:14px;line-height:1}
+  .cart-btn.is-mini{height:34px;padding:0 10px;border-radius:9px;font-size:11px}
+  .cart-btn.is-mini .cart-btn-text{display:none}
+
+  /* ---------- 🛒 장바구니 드로어 ---------- */
+  .sheet{
+    position:fixed;inset:0;z-index:70;
+    display:flex;align-items:flex-end;justify-content:center;
+  }
+  .sheet[hidden]{display:none}
+  .sheet-backdrop{
+    position:absolute;inset:0;border:0;padding:0;
+    background:rgba(24,20,18,.46);cursor:pointer;
+  }
+  .sheet-box{
+    position:relative;z-index:1;
+    display:flex;flex-direction:column;
+    width:100%;max-width:520px;max-height:86vh;
+    background:var(--surface);border-radius:22px 22px 0 0;
+    box-shadow:0 -12px 40px -18px rgba(31,27,24,.5);
+    padding-bottom:env(safe-area-inset-bottom);
+    animation:sheetUp .24s cubic-bezier(.22,.8,.3,1);
+  }
+  @keyframes sheetUp{from{transform:translateY(14px);opacity:.6}to{transform:none;opacity:1}}
+  .sheet-head{
+    display:flex;align-items:center;gap:8px;
+    padding:16px 16px 10px;border-bottom:1px solid var(--line-soft);
+  }
+  .sheet-head strong{font-size:15.5px;font-weight:800;letter-spacing:-.04em}
+  .sheet-count{font-size:11.5px;font-weight:700;color:var(--ink-3);font-variant-numeric:tabular-nums}
+  .sheet-close{
+    margin-left:auto;width:32px;height:32px;border:0;border-radius:50%;
+    background:#F4EEE7;color:var(--ink-2);font-size:13px;font-weight:700;line-height:1;
+    display:grid;place-items:center;cursor:pointer;
+  }
+  .sheet-body{overflow-y:auto;padding:6px 16px 0;-webkit-overflow-scrolling:touch}
+  .sheet-empty{padding:34px 8px;text-align:center;color:var(--ink-2);font-size:13px;font-weight:500;line-height:1.6}
+  .sheet-empty span{display:block;font-size:26px;margin-bottom:10px}
+  .cart-item{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line-soft)}
+  .cart-item:last-child{border-bottom:0}
+  .cart-item-photo{width:58px;height:58px;border-radius:11px;overflow:hidden;background:#F7F2EC;display:grid;place-items:center;font-size:20px}
+  .cart-item-photo img{width:100%;height:100%;object-fit:cover}
+  .cart-item-body{min-width:0;display:flex;flex-direction:column;gap:3px}
+  .cart-item-title{font-size:12.5px;font-weight:700;letter-spacing:-.03em;line-height:1.32;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .cart-item-meta{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap;font-size:11px;color:var(--ink-3)}
+  .cart-item-meta b{font-size:13px;font-weight:800;color:var(--accent-ink);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+  .cart-item-go{font-size:11px;font-weight:800;color:var(--ink-2);text-decoration:underline;text-underline-offset:2px}
+  .cart-item-del{
+    width:30px;height:30px;border:0;border-radius:50%;background:#F4EEE7;color:var(--ink-3);
+    font-size:12px;font-weight:700;line-height:1;display:grid;place-items:center;cursor:pointer;
+  }
+  .sheet-note{padding:10px 16px 0;font-size:10.5px;line-height:1.55;color:#9A8F87}
+  .sheet-foot{display:flex;align-items:center;gap:8px;padding:12px 16px 16px}
+  .sheet-clear{
+    flex:0 0 auto;height:44px;padding:0 14px;border:1px solid var(--line);border-radius:12px;
+    background:var(--surface);color:var(--ink-2);font-size:12px;font-weight:700;letter-spacing:-.02em;cursor:pointer;
+  }
+  .sheet-done{
+    flex:1 1 auto;height:44px;border:0;border-radius:12px;background:var(--ink);color:#fff;
+    font-size:13px;font-weight:800;letter-spacing:-.02em;cursor:pointer;
+  }
+
+  /* ---------- 🔔 단골(홈화면 추가) 안내 팝업 ---------- */
+  .dues{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:18px}
+  .dues[hidden]{display:none}
+  .dues-backdrop{position:absolute;inset:0;border:0;padding:0;background:rgba(24,20,18,.5);cursor:pointer}
+  .dues-box{
+    position:relative;z-index:1;width:100%;max-width:380px;
+    padding:22px 20px 16px;border-radius:22px;background:var(--surface);
+    box-shadow:0 24px 60px -24px rgba(31,27,24,.6);text-align:center;
+    animation:sheetUp .24s cubic-bezier(.22,.8,.3,1);
+  }
+  .dues-emoji{display:block;font-size:30px;line-height:1;margin-bottom:8px}
+  .dues-title{margin:0;font-size:17px;font-weight:800;letter-spacing:-.04em}
+  .dues-text{margin:8px 0 0;font-size:12.5px;font-weight:500;line-height:1.6;color:var(--ink-2);letter-spacing:-.02em}
+  .dues-text b{color:var(--accent-ink);font-weight:800}
+  .dues-steps{display:flex;flex-direction:column;gap:6px;margin-top:14px;text-align:left}
+  .dues-step{
+    display:flex;align-items:baseline;gap:8px;
+    padding:9px 12px;border-radius:12px;background:#FBF6F1;
+    font-size:11.5px;font-weight:500;color:var(--ink-2);line-height:1.4;letter-spacing:-.02em;
+  }
+  .dues-step strong{flex:0 0 auto;font-size:11px;font-weight:800;color:var(--ink)}
+  .dues-step b{font-weight:800;color:var(--ink)}
+  .dues-yt{
+    display:flex;align-items:center;justify-content:center;gap:6px;
+    margin-top:10px;padding:11px 12px;border-radius:12px;
+    background:#FFF0EA;color:var(--accent-ink);
+    font-size:12px;font-weight:800;letter-spacing:-.02em;
+  }
+  .dues-yt:active{transform:scale(.99)}
+  .dues-actions{display:flex;gap:8px;margin-top:14px}
+  .dues-cart{
+    flex:1 1 auto;height:44px;border:0;border-radius:12px;background:var(--accent);color:#fff;
+    font-size:13px;font-weight:800;letter-spacing:-.02em;cursor:pointer;
+  }
+  .dues-ok{
+    flex:0 0 auto;height:44px;padding:0 16px;border:1px solid var(--line);border-radius:12px;
+    background:var(--surface);color:var(--ink-2);font-size:13px;font-weight:700;cursor:pointer;
+  }
+  .dues-hide{
+    margin-top:10px;border:0;background:none;padding:4px;
+    color:#A79C93;font-size:11px;font-weight:600;letter-spacing:-.01em;
+    text-decoration:underline;text-underline-offset:2px;cursor:pointer;
+  }
 
   /* ---------- states ---------- */
   .state{
@@ -891,6 +1137,22 @@
     .search{height:44px;border-radius:12px}
     .header-inner .share-site{order:3;width:44px;height:44px;padding:0;border-radius:12px}
     .share-site-text{display:none}
+    .header-inner .cart-open{order:4;width:48px;height:44px;padding:0;border-radius:12px}
+    .cart-open-text{display:none}
+    .cart-count{position:absolute;top:-5px;right:-5px;min-width:17px;height:17px;font-size:10px;box-shadow:0 2px 6px -2px rgba(0,0,0,.4)}
+    .deals-banner-btn{font-size:12px;padding:10px var(--pad)}
+    .shelf{margin-top:14px}
+    .shelf-main{grid-template-columns:92px minmax(0,1fr);gap:10px;padding:10px}
+    .shelf-photo{width:92px;height:92px}
+    .shelf-title{font-size:15px}
+    .shelf-mini{grid-template-columns:58px minmax(0,1fr);gap:8px;padding:9px}
+    .shelf-mini-photo{width:58px;height:58px}
+    .cta-row{gap:6px}
+    .cta-row .cta{font-size:13px;padding:0 10px}
+    .cart-btn{padding:0 11px;font-size:12px;gap:4px}
+    .like{padding:0;width:44px}
+    .like .like-text{display:none}
+    .share-card{width:44px}
 
     .chip{height:38px;padding:0 15px;font-size:13.5px}
     /* 모바일은 4칸 그리드로 한 항목도 잘리지 않게: 위 줄에 이모지·개수, 아래 줄에 이름 */
@@ -950,6 +1212,15 @@
         </span>
       </a>
 
+      <button type="button" class="cart-open" id="cartOpen" aria-label="내 장바구니 열기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 5h2l1.6 10.4a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 8H7"/>
+          <circle cx="10" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/>
+        </svg>
+        <span class="cart-open-text">내 장바구니</span>
+        <span class="cart-count zero" id="cartCount">0</span>
+      </button>
+
       <button type="button" class="share-site" id="shareSite" aria-label="똑딜 링크 공유하기">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M12 15V4"/><path d="m8.5 7.5 3.5-3.5 3.5 3.5"/><path d="M5.5 13.5V18a2.5 2.5 0 0 0 2.5 2.5h8a2.5 2.5 0 0 0 2.5-2.5v-4.5"/>
@@ -971,6 +1242,23 @@
 </header>
 
 <main class="wrap">
+  <div class="deals-banner" id="duesBanner">
+    <button type="button" class="deals-banner-btn" id="duesBannerBtn">
+      <span class="db-bell" aria-hidden="true">🔔</span>
+      <span class="db-text"><b>단골</b>(홈화면 추가) 해두고 특가 알림·장바구니 유지하기</span>
+      <span class="db-go" aria-hidden="true">→</span>
+    </button>
+  </div>
+
+  <section class="shelf" id="shelf" aria-label="문 앞 매대" hidden>
+    <div class="shelf-head">
+      <span class="shelf-kicker">🛒 문 앞 매대</span>
+      <h2 class="shelf-title">지금 제일 잘 나가는 3</h2>
+      <span class="shelf-sub">똑딜 반응 좋은 순 · 바로 담아두세요</span>
+    </div>
+    <div id="shelfBody"></div>
+  </section>
+
   <section class="vpin" id="videoPin" aria-label="방금 영상에서 본 그 아이템" hidden>
     <a class="vpin-link" id="videoPinLink" href="#" target="_blank" rel="sponsored nofollow noopener">
       <span class="vpin-thumb">
@@ -1093,6 +1381,42 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<div class="sheet" id="cartSheet" role="dialog" aria-modal="true" aria-labelledby="cartSheetTitle" hidden>
+  <button type="button" class="sheet-backdrop" data-cart-close aria-label="장바구니 닫기" tabindex="-1"></button>
+  <div class="sheet-box">
+    <div class="sheet-head">
+      <strong id="cartSheetTitle">🛒 내 장바구니</strong>
+      <span class="sheet-count" id="cartSheetCount">0개</span>
+      <button type="button" class="sheet-close" data-cart-close aria-label="장바구니 닫기">✕</button>
+    </div>
+    <div class="sheet-body" id="cartItems"></div>
+    <p class="sheet-note">가격은 담은 시점 기준이라 지금과 다를 수 있어요. 담아둔 상품은 이 브라우저에만 저장돼요.</p>
+    <div class="sheet-foot">
+      <button type="button" class="sheet-clear" id="cartClear">전체 비우기</button>
+      <button type="button" class="sheet-done" data-cart-close>계속 둘러보기</button>
+    </div>
+  </div>
+</div>
+
+<div class="dues" id="dues" role="dialog" aria-modal="true" aria-labelledby="duesTitle" hidden>
+  <button type="button" class="dues-backdrop" data-dues-close aria-label="안내 닫기" tabindex="-1"></button>
+  <div class="dues-box">
+    <span class="dues-emoji" aria-hidden="true">🛒</span>
+    <h2 class="dues-title" id="duesTitle">장바구니에 저장 완료!</h2>
+    <p class="dues-text" id="duesText">창 닫히기 전에 <b>[홈화면에 추가]</b>해두고 언제든 꺼내보세요 📱</p>
+    <div class="dues-steps">
+      <div class="dues-step"><strong>안드로이드</strong><span>크롬 오른쪽 위 ⋮ → <b>홈 화면에 추가</b></span></div>
+      <div class="dues-step"><strong>아이폰</strong><span>사파리 아래 공유 → <b>홈 화면에 추가</b></span></div>
+    </div>
+    <a class="dues-yt" href="https://www.youtube.com/@itemcatch-v9v" target="_blank" rel="noopener">▶ 유튜브 <b>똑딜연구소</b>에서 영상으로 보기</a>
+    <div class="dues-actions">
+      <button type="button" class="dues-cart" id="duesCart">장바구니 열기</button>
+      <button type="button" class="dues-ok" data-dues-close>닫기</button>
+    </div>
+    <button type="button" class="dues-hide" id="duesHide">오늘은 이 안내 그만 보기</button>
+  </div>
+</div>
+
 <script>
 (function () {
   "use strict";
@@ -1144,6 +1468,39 @@
 
   var likes = readLikes();
 
+  /* 🛒 장바구니 — 로그인·서버 없이 이 브라우저(localStorage)에만 저장합니다. */
+  var CART_KEY = "dd_cart";
+  var DUES_HIDE_KEY = "dd_dues_hide";
+
+  function readCart() {
+    try {
+      var raw = localStorage.getItem(CART_KEY);
+      var obj = raw ? JSON.parse(raw) : null;
+      if (!obj || typeof obj !== "object") return {};
+      var out = {};
+      for (var k in obj) {
+        if (!Object.prototype.hasOwnProperty.call(obj, k)) continue;
+        if (obj[k] && typeof obj[k] === "object") out[k] = obj[k];
+      }
+      return out;
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function saveCart() {
+    try { localStorage.setItem(CART_KEY, JSON.stringify(cart)); } catch (e) {}
+  }
+
+  var cart = readCart();
+
+  function cartCount() { return Object.keys(cart).length; }
+
+  function todayKey() {
+    var d = new Date();
+    return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate();
+  }
+
   var el = {
     siteTitle: document.getElementById("siteTitle"),
     footerSite: document.getElementById("footerSite"),
@@ -1186,7 +1543,19 @@
     videoPinRate: document.getElementById("videoPinRate"),
     videoPinNow: document.getElementById("videoPinNow"),
     videoPinWas: document.getElementById("videoPinWas"),
-    videoPinNote: document.getElementById("videoPinNote")
+    videoPinNote: document.getElementById("videoPinNote"),
+    cartOpen: document.getElementById("cartOpen"),
+    cartCount: document.getElementById("cartCount"),
+    cartSheet: document.getElementById("cartSheet"),
+    cartSheetCount: document.getElementById("cartSheetCount"),
+    cartItems: document.getElementById("cartItems"),
+    cartClear: document.getElementById("cartClear"),
+    dues: document.getElementById("dues"),
+    duesTitle: document.getElementById("duesTitle"),
+    duesText: document.getElementById("duesText"),
+    duesCartBtn: document.getElementById("duesCart"),
+    duesHide: document.getElementById("duesHide"),
+    duesBannerBtn: document.getElementById("duesBannerBtn")
   };
 
   /* ---------- helpers ---------- */
@@ -1252,14 +1621,25 @@
 
   var toastTimer = null;
 
-  function showToast(message) {
+  function showToast(message, actionLabel, actionFn) {
     if (!el.toast) return;
-    el.toast.textContent = message;
+    el.toast.innerHTML = "";
+    var span = document.createElement("span");
+    span.textContent = message;
+    el.toast.appendChild(span);
+    if (actionLabel && typeof actionFn === "function") {
+      var action = document.createElement("button");
+      action.type = "button";
+      action.className = "toast-link";
+      action.textContent = actionLabel;
+      action.addEventListener("click", function () { actionFn(); });
+      el.toast.appendChild(action);
+    }
     el.toast.classList.add("is-on");
     if (toastTimer) clearTimeout(toastTimer);
     toastTimer = setTimeout(function () {
       el.toast.classList.remove("is-on");
-    }, 2200);
+    }, 2600);
   }
 
   function legacyCopy(str) {
@@ -1483,6 +1863,8 @@
       video: videoInfo(raw.video || raw.videoUrl || raw.clip),
       /* 최상단 '영상 속 제품' 고정 카드로 올릴 상품 (deals.json의 videoPinned) */
       pinned: raw.videoPinned === true || raw.videoPinned === 1 || raw.videoPinned === "true",
+      /* 문 앞 매대 최상단에 고정할 상품 (deals.json의 shelfPinned) */
+      shelfPinned: raw.shelfPinned === true || raw.shelfPinned === 1 || raw.shelfPinned === "true",
       pinTitle: text(raw.videoPinTitle || ""),
       pinNote: text(raw.videoPinNote || raw.videoNote || ""),
       emoji: CATEGORY_EMOJI[category] || "🛍️"
@@ -1520,11 +1902,295 @@
         });
         hotState.loaded = true;
         hotState.loading = false;
+        renderShelf();
         if (state.pick === "인기픽" && state.sort === "pop") render();
       })
       ['catch'](function () {
         hotState.loading = false;
       });
+  }
+
+  /* ---------- 🛒 장바구니 ---------- */
+
+  function findDeal(id) {
+    for (var i = 0; i < state.deals.length; i++) {
+      if (state.deals[i].id === id) return state.deals[i];
+    }
+    return null;
+  }
+
+  function cartEntryOf(deal) {
+    return {
+      id: deal.id,
+      num: deal.num || null,
+      title: deal.title,
+      price: deal.priceLabel || "",
+      rate: deal.rate || "",
+      was: deal.wasLabel || "",
+      url: deal.url || "",
+      image: deal.image || "",
+      partner: deal.partner.label || "",
+      grade: deal.grade || "",
+      addedAt: Date.now()
+    };
+  }
+
+  function updateCartBadge() {
+    var n = cartCount();
+    if (el.cartCount) {
+      el.cartCount.textContent = String(n);
+      if (n === 0) el.cartCount.classList.add("zero");
+      else el.cartCount.classList.remove("zero");
+    }
+    if (el.cartOpen) el.cartOpen.setAttribute("aria-label", "내 장바구니 " + n + "개 열기");
+    if (el.cartSheetCount) el.cartSheetCount.textContent = n + "개";
+  }
+
+  function syncCartButtons() {
+    var btns = document.querySelectorAll("[data-cart]");
+    Array.prototype.forEach.call(btns, function (btn) {
+      var id = btn.getAttribute("data-cart");
+      var on = !!cart[id];
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      var label = on ? "장바구니에서 빼기" : "장바구니 담기";
+      btn.setAttribute("aria-label", label);
+      btn.title = label;
+      var txt = btn.querySelector(".cart-btn-text");
+      if (txt) txt.textContent = on ? "담김" : "담기";
+    });
+  }
+
+  function bumpCartButton() {
+    if (!el.cartOpen) return;
+    el.cartOpen.classList.remove("pop");
+    void el.cartOpen.offsetWidth;
+    el.cartOpen.classList.add("pop");
+  }
+
+  function addToCart(id) {
+    var deal = findDeal(id);
+    if (!deal) return false;
+    cart[id] = cartEntryOf(deal);
+    saveCart();
+    syncCartButtons();
+    updateCartBadge();
+    bumpCartButton();
+    return true;
+  }
+
+  function removeFromCart(id) {
+    if (!cart[id]) return false;
+    delete cart[id];
+    saveCart();
+    syncCartButtons();
+    updateCartBadge();
+    return true;
+  }
+
+  function renderCartSheet() {
+    if (!el.cartItems) return;
+    var ids = Object.keys(cart);
+    if (el.cartSheetCount) el.cartSheetCount.textContent = ids.length + "개";
+    if (!ids.length) {
+      el.cartItems.innerHTML = '<div class="sheet-empty"><span aria-hidden="true">🧺</span>아직 담아둔 상품이 없어요.<br>카드에서 [🛒 담기]를 누르면 여기에 모여요.</div>';
+      return;
+    }
+    ids.sort(function (a, b) { return (cart[b].addedAt || 0) - (cart[a].addedAt || 0); });
+    el.cartItems.innerHTML = ids.map(function (id) {
+      var it = cart[id] || {};
+      var img = it.image
+        ? '<img src="' + esc(it.image) + '" alt="" loading="lazy" decoding="async">'
+        : '<span aria-hidden="true">🛍️</span>';
+      var price = it.price
+        ? "<b>" + esc(it.price) + "</b>" + (it.rate ? "<span>" + esc(it.rate) + "</span>" : "")
+        : (it.rate ? "<b>" + esc(it.rate) + "</b>" : "");
+      var go = it.url
+        ? '<a class="cart-item-go" href="' + esc(it.url) + '" target="_blank" rel="sponsored nofollow noopener" data-cart-go="' + esc(id) + '">특가 보러가기 →</a>'
+        : "";
+      return '<div class="cart-item">' +
+        '<div class="cart-item-photo">' + img + "</div>" +
+        '<div class="cart-item-body">' +
+          '<span class="cart-item-title">' + esc(it.title || "") + "</span>" +
+          (price ? '<span class="cart-item-meta">' + price + "</span>" : "") +
+          go +
+        "</div>" +
+        '<button type="button" class="cart-item-del" data-cart-del="' + esc(id) + '" aria-label="장바구니에서 빼기">✕</button>' +
+      "</div>";
+    }).join("");
+  }
+
+  var sheetState = { open: false, lastFocus: null };
+  var duesState = { open: false, lastFocus: null };
+
+  function openCart() {
+    if (!el.cartSheet) return;
+    renderCartSheet();
+    sheetState.lastFocus = document.activeElement;
+    el.cartSheet.hidden = false;
+    sheetState.open = true;
+    document.body.style.overflow = "hidden";
+    var closeBtn = el.cartSheet.querySelector(".sheet-close");
+    if (closeBtn && closeBtn.focus) { try { closeBtn.focus(); } catch (e) {} }
+  }
+
+  function closeCart() {
+    if (!el.cartSheet || !sheetState.open) return;
+    el.cartSheet.hidden = true;
+    sheetState.open = false;
+    document.body.style.overflow = "";
+    var back = sheetState.lastFocus;
+    sheetState.lastFocus = null;
+    if (back && back.focus) { try { back.focus(); } catch (e) {} }
+  }
+
+  function duesHiddenToday() {
+    try { return localStorage.getItem(DUES_HIDE_KEY) === todayKey(); } catch (e) { return false; }
+  }
+
+  function openDues(mode) {
+    if (!el.dues) return;
+    if (mode === "add") {
+      el.duesTitle.textContent = "장바구니에 저장 완료!";
+      el.duesText.innerHTML = "창 닫히기 전에 <b>[홈화면에 추가]</b>해두고 언제든 꺼내보세요 📱";
+    } else {
+      el.duesTitle.textContent = "홈화면에 추가하고 단골 되기";
+      el.duesText.innerHTML = "특가가 뜰 때마다 다시 찾지 않게 <b>[홈화면에 추가]</b>해두세요. 장바구니도 그대로 남아 있어요.";
+    }
+    duesState.lastFocus = document.activeElement;
+    el.dues.hidden = false;
+    duesState.open = true;
+    document.body.style.overflow = "hidden";
+    var ok = el.dues.querySelector(".dues-ok");
+    if (ok && ok.focus) { try { ok.focus(); } catch (e) {} }
+  }
+
+  function closeDues() {
+    if (!el.dues || !duesState.open) return;
+    el.dues.hidden = true;
+    duesState.open = false;
+    if (!sheetState.open) document.body.style.overflow = "";
+    var back = duesState.lastFocus;
+    duesState.lastFocus = null;
+    if (back && back.focus) { try { back.focus(); } catch (e) {} }
+  }
+
+  /* ---------- 🛒 문 앞 매대 (실시간 베스트 1~3) ---------- */
+
+  function gradeRank(grade) {
+    var i = GRADE_ORDER.indexOf(grade);
+    return i === -1 ? 0 : (GRADE_ORDER.length - i);
+  }
+
+  function daysSince(ts) {
+    if (!ts) return 99;
+    return Math.max(0, Math.floor((Date.now() - ts) / 86400000));
+  }
+
+  /* 클릭·좋아요 반응 + 등급·큐레이션·신상도를 함께 본 매대 순위 */
+  function bestScore(deal) {
+    var s = hotStats[deal.id];
+    var score = 0;
+    if (s) score += (s.clicks || 0) * 6 + (s.likes || 0) * 6;
+    score += gradeRank(deal.grade) * 2;
+    var picks = deal.picks || [];
+    if (picks.indexOf("인기픽") !== -1) score += 4;
+    if (picks.indexOf("4050·주부픽") !== -1) score += 3;
+    if (deal.pct) score += deal.pct / 15;
+    var age = daysSince(deal.ts);
+    if (age <= 0) score += 6;
+    else if (age === 1) score += 3;
+    if (deal.pinned) score -= 100;   /* 영상 고정 카드는 따로 보여 줍니다 */
+    return score;
+  }
+
+  function cartButtonHtml(deal, mini) {
+    var on = !!cart[deal.id];
+    return '<button type="button" class="cart-btn' + (mini ? " is-mini" : "") + '" data-cart="' + esc(deal.id) + '"' +
+      ' aria-pressed="' + (on ? "true" : "false") + '" aria-label="장바구니 담기" title="장바구니 담기">' +
+      '<span class="cart-btn-ico" aria-hidden="true">🛒</span>' +
+      '<span class="cart-btn-text">' + (on ? "담김" : "담기") + "</span></button>";
+  }
+
+  function shelfMainHtml(deal) {
+    var grade = deal.grade
+      ? '<span class="gmark gmark--' + gradeClass(deal.grade) + '">' + GRADE_EMOJI[deal.grade] + " " + esc(deal.grade) + "</span>"
+      : "";
+    var partner = deal.partner.label
+      ? '<span class="ppill ppill--' + deal.partner.cls + '">' + esc(deal.partner.label) + "</span>"
+      : "";
+    var photoInner = deal.image
+      ? '<img src="' + esc(deal.image) + '" alt="" loading="eager" decoding="async">'
+      : '<span aria-hidden="true">' + esc(deal.emoji) + "</span>";
+    var price = '<div class="shelf-price">' +
+      (deal.rate ? '<span class="discount">' + esc(deal.rate) + "</span>" : "") +
+      (deal.priceLabel ? '<span class="price">' + esc(deal.priceLabel) + "</span>" : "") +
+      (deal.wasLabel ? '<s class="was">' + esc(deal.wasLabel) + "</s>" : "") +
+      "</div>";
+    return '<article class="shelf-main" data-shelf-id="' + esc(deal.id) + '">' +
+      '<a class="shelf-photo' + (deal.image ? "" : " is-ph") + '" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener" aria-label="' + esc(deal.title) + '">' +
+        photoInner + '<span class="shelf-rank">1위</span></a>' +
+      '<div class="shelf-info">' +
+        '<div class="shelf-meta">' + grade + partner + "</div>" +
+        '<a class="shelf-name" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">' + esc(deal.title) + "</a>" +
+        price +
+        '<div class="shelf-acts">' +
+          '<a class="shelf-go" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">특가 보러가기 →</a>' +
+          cartButtonHtml(deal, false) +
+        "</div>" +
+      "</div>" +
+    "</article>";
+  }
+
+  function shelfMiniHtml(deal, rank) {
+    var photoInner = deal.image
+      ? '<img src="' + esc(deal.image) + '" alt="" loading="lazy" decoding="async">'
+      : '<span aria-hidden="true">' + esc(deal.emoji) + "</span>";
+    return '<article class="shelf-mini" data-shelf-id="' + esc(deal.id) + '">' +
+      '<a class="shelf-mini-photo' + (deal.image ? "" : " is-ph") + '" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener" aria-label="' + esc(deal.title) + '">' +
+        photoInner + '<span class="shelf-rank">' + rank + "위</span></a>" +
+      '<div class="shelf-mini-body">' +
+        '<a class="shelf-mini-name" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">' + esc(deal.title) + "</a>" +
+        '<div class="shelf-mini-price">' +
+          (deal.rate ? "<b>" + esc(deal.rate) + "</b>" : "") +
+          (deal.priceLabel ? "<span>" + esc(deal.priceLabel) + "</span>" : "") +
+        "</div>" +
+        '<div class="shelf-mini-acts">' +
+          '<a class="shelf-mini-go" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">보기 →</a>' +
+          cartButtonHtml(deal, true) +
+        "</div>" +
+      "</div>" +
+    "</article>";
+  }
+
+  function renderShelf() {
+    if (!el.shelf || !el.shelfBody) return;
+    var pool = state.deals.filter(function (d) { return !!d.url; });
+    if (!pool.length) {
+      el.shelf.hidden = true;
+      el.shelfBody.innerHTML = "";
+      return;
+    }
+    pool.sort(function (a, b) {
+      if (a.shelfPinned !== b.shelfPinned) return a.shelfPinned ? -1 : 1;
+      var sb = bestScore(b);
+      var sa = bestScore(a);
+      if (sb !== sa) return sb - sa;
+      var pa = a.pct == null ? -1 : a.pct;
+      var pb = b.pct == null ? -1 : b.pct;
+      if (pb !== pa) return pb - pa;
+      if (b.ts !== a.ts) return b.ts - a.ts;
+      return a.index - b.index;
+    });
+    var top = pool.slice(0, 3);
+    var html = shelfMainHtml(top[0]);
+    if (top.length > 1) {
+      html += '<div class="shelf-row">' + top.slice(1).map(function (d, i) {
+        return shelfMiniHtml(d, i + 2);
+      }).join("") + "</div>";
+    }
+    el.shelfBody.innerHTML = html;
+    el.shelf.hidden = false;
+    syncCartButtons();
   }
 
   /* ---------- rendering ---------- */
@@ -1796,6 +2462,8 @@
       ? '<a class="cta" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">특가 보러가기 <span class="arrow" aria-hidden="true">→</span></a>'
       : '<span class="cta is-disabled" role="link" aria-disabled="true" title="링크 준비 중이에요">특가 보러가기 <span class="arrow" aria-hidden="true">→</span></span>';
 
+    var cartBtn = cartButtonHtml(deal, false);
+
     var liked = !!likes[deal.id];
     var likeLabel = liked ? "좋아요 취소" : "좋아요";
     var likeBtn = '<button type="button" class="like" data-like="' + esc(deal.id) + '"' +
@@ -1843,7 +2511,7 @@
           priceHtml +
           savePill +
         "</div>" +
-        '<div class="cta-row">' + cta + likeBtn + shareBtn + "</div>" +
+        '<div class="cta-row">' + cta + cartBtn + likeBtn + shareBtn + "</div>" +
         '<p class="disclosure">' + esc(disclosure) + "</p>" +
       "</div>" +
     "</article>";
@@ -2016,6 +2684,8 @@
 
         state.deals = deals;
         renderVideoPin();
+        renderShelf();
+        loadHotStats();
 
         /* 새로 불러온 데이터에 없는 필터가 남아 있으면 전체로 돌립니다. */
         if (state.pick && !deals.some(function (deal) { return deal.picks.indexOf(state.pick) !== -1; })) {
@@ -2180,7 +2850,10 @@
   }
 
   document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape" || event.keyCode === 27) closeVideo();
+    if (!(event.key === "Escape" || event.keyCode === 27)) return;
+    if (duesState.open) { closeDues(); return; }
+    if (sheetState.open) { closeCart(); return; }
+    closeVideo();
   });
 
   /* ❤️ 좋아요 토글 — 상태는 localStorage, 반응은 통계(deal_like / deal_unlike)로 전송 */
@@ -2229,6 +2902,95 @@
       partner: card.getAttribute("data-partner") || ""
     });
   });
+
+  /* 🛒 장바구니 담기·빼기 · 열기/닫기 · 단골 안내 */
+  document.addEventListener("click", function (event) {
+    var t = event.target;
+    if (!t || !t.closest) return;
+
+    var cartBtn = t.closest("[data-cart]");
+    if (cartBtn) {
+      event.preventDefault();
+      var id = cartBtn.getAttribute("data-cart") || "";
+      if (!id) return;
+      if (cart[id]) {
+        removeFromCart(id);
+        showToast("장바구니에서 뺐어요");
+        if (sheetState.open) renderCartSheet();
+        return;
+      }
+      if (!addToCart(id)) return;
+      if (duesHiddenToday()) {
+        showToast("장바구니에 담았어요 · " + cartCount() + "개", "열기", openCart);
+      } else {
+        openDues("add");
+      }
+      return;
+    }
+
+    var del = t.closest("[data-cart-del]");
+    if (del) {
+      event.preventDefault();
+      removeFromCart(del.getAttribute("data-cart-del") || "");
+      renderCartSheet();
+      showToast("장바구니에서 뺐어요");
+      return;
+    }
+
+    if (t.closest("#cartOpen")) { event.preventDefault(); openCart(); return; }
+    if (t.closest("[data-cart-close]")) { event.preventDefault(); closeCart(); return; }
+    if (t.closest("#duesBannerBtn")) { event.preventDefault(); openDues("dues"); return; }
+    if (t.closest("#duesHide")) {
+      event.preventDefault();
+      try { localStorage.setItem(DUES_HIDE_KEY, todayKey()); } catch (e) {}
+      closeDues();
+      showToast("오늘은 이 안내를 다시 띄우지 않아요");
+      return;
+    }
+    if (t.closest("[data-dues-close]")) { event.preventDefault(); closeDues(); return; }
+    if (t.closest("#duesCart")) { event.preventDefault(); closeDues(); openCart(); return; }
+    if (t.closest("#cartClear")) {
+      event.preventDefault();
+      if (!cartCount()) { showToast("비울 상품이 없어요"); return; }
+      cart = {};
+      saveCart();
+      syncCartButtons();
+      updateCartBadge();
+      renderCartSheet();
+      showToast("장바구니를 비웠어요");
+      return;
+    }
+  });
+
+  /* 매대·장바구니에서 나가는 상품 클릭도 집계합니다(deal_click). */
+  if (el.shelfBody) {
+    el.shelfBody.addEventListener("click", function (event) {
+      var a = event.target.closest ? event.target.closest("a[href]") : null;
+      if (!a) return;
+      var holder = a.closest("[data-shelf-id]");
+      var id = holder ? holder.getAttribute("data-shelf-id") || "" : "";
+      var deal = id ? findDeal(id) : null;
+      track("deal_click", {
+        deal_id: id,
+        deal_title: deal ? deal.title : "",
+        partner: deal ? deal.partner.label : ""
+      });
+    });
+  }
+
+  if (el.cartItems) {
+    el.cartItems.addEventListener("click", function (event) {
+      var a = event.target.closest ? event.target.closest("a[data-cart-go]") : null;
+      if (!a) return;
+      var id = a.getAttribute("data-cart-go") || "";
+      var it = cart[id];
+      track("deal_click", {
+        deal_id: id,
+        deal_title: it ? it.title || "" : "",
+        partner: it ? it.partner || "" : ""
+      });
+    });
+  }
 
   el.chatLink.addEventListener("click", function () { track("openchat_click"); });
   el.emptyChatLink.addEventListener("click", function () { track("openchat_click"); });
@@ -2384,6 +3146,7 @@
 
   el.footerDisclosure.textContent = DISCLOSURE_FULL;
   el.year.textContent = String(new Date().getFullYear());
+  updateCartBadge();
   renderFilters();
   loadDeals();
   track("visit");
