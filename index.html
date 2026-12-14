@@ -900,13 +900,13 @@
   .shelf-sub{margin:0;font-size:11.5px;font-weight:500;color:var(--ink-3);letter-spacing:-.02em}
 
   .shelf-main{
-    display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;
-    padding:12px;border:2px solid #F6C9BC;border-radius:18px;background:#FFFCFA;
+    display:grid;grid-template-columns:140px minmax(0,1fr);gap:14px;
+    padding:14px;border:2px solid #F6C9BC;border-radius:18px;background:#FFFCFA;
     box-shadow:0 12px 28px -24px rgba(232,69,43,.95);
   }
   .shelf-photo{
-    position:relative;display:block;width:104px;height:104px;
-    border-radius:12px;overflow:hidden;background:#F7F2EC;
+    position:relative;display:block;width:140px;height:140px;
+    border-radius:14px;overflow:hidden;background:#F7F2EC;
   }
   .shelf-photo img{width:100%;height:100%;object-fit:cover}
   .shelf-photo.is-ph{display:grid;place-items:center;font-size:30px}
@@ -929,7 +929,7 @@
   .shelf-price .discount{font-size:14px;font-weight:900;color:var(--accent-ink);font-variant-numeric:tabular-nums}
   .shelf-price .price{font-size:17px;font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
   .shelf-price .was{font-size:11px;color:var(--ink-3);font-variant-numeric:tabular-nums}
-  .shelf-acts{display:flex;align-items:center;gap:7px;margin-top:auto;padding-top:4px}
+  .shelf-acts{display:flex;align-items:center;gap:7px;margin-top:auto;padding-top:4px;max-width:380px}
   .shelf-go{
     flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:5px;
     height:38px;padding:0 12px;border-radius:11px;
@@ -1143,7 +1143,8 @@
     .deals-banner-btn{font-size:12px;padding:10px var(--pad)}
     .shelf{margin-top:14px}
     .shelf-main{grid-template-columns:92px minmax(0,1fr);gap:10px;padding:10px}
-    .shelf-photo{width:92px;height:92px}
+    .shelf-photo{width:92px;height:92px;border-radius:12px}
+    .shelf-acts{max-width:none}
     .shelf-title{font-size:15px}
     .shelf-mini{grid-template-columns:58px minmax(0,1fr);gap:8px;padding:9px}
     .shelf-mini-photo{width:58px;height:58px}
@@ -1192,6 +1193,13 @@
   @media (prefers-reduced-motion:reduce){
     *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
   }
+  /* 아주 좁은 화면: 버튼 글자를 줄여 한 줄에 다 들어가게 */
+  @media (max-width:399px){
+    .cart-btn{width:44px;padding:0}
+    .cart-btn .cart-btn-text{display:none}
+    .cta .arrow{display:none}
+  }
+
 </style>
 </head>
 <body>
@@ -1408,7 +1416,7 @@
       <div class="dues-step"><strong>안드로이드</strong><span>크롬 오른쪽 위 ⋮ → <b>홈 화면에 추가</b></span></div>
       <div class="dues-step"><strong>아이폰</strong><span>사파리 아래 공유 → <b>홈 화면에 추가</b></span></div>
     </div>
-    <a class="dues-yt" href="https://www.youtube.com/@itemcatch-v9v" target="_blank" rel="noopener">▶ 유튜브 <b>똑딜연구소</b>에서 영상으로 보기</a>
+    <a class="dues-yt" href="https://www.youtube.com/@itemcatch-v9v" target="_blank" rel="noopener">▶ 유튜브 <b>똑딜연구소</b> 영상 보러 가기</a>
     <div class="dues-actions">
       <button type="button" class="dues-cart" id="duesCart">장바구니 열기</button>
       <button type="button" class="dues-ok" data-dues-close>닫기</button>
