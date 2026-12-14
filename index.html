@@ -3166,6 +3166,8 @@
     try { new ResizeObserver(syncHeaderVar).observe(document.querySelector(".site-header")); } catch (e) {}
   }
 
+  window.__dd = { state: state, bestScore: bestScore, hotStats: hotStats, cart: function () { return cart; } };
+
   el.footerDisclosure.textContent = DISCLOSURE_FULL;
   el.year.textContent = String(new Date().getFullYear());
   updateCartBadge();
