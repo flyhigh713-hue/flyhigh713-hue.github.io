@@ -919,7 +919,12 @@
   }
   .shelf-info{display:flex;flex-direction:column;min-width:0;gap:5px}
   .shelf-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-  .shelf-meta .gmark,.shelf-meta .ppill{font-size:10px}
+  .shelf-meta .gmark{
+    position:static;top:auto;left:auto;
+    padding:3px 8px;font-size:10.5px;gap:3px;
+    box-shadow:none;
+  }
+  .shelf-meta .ppill{font-size:10.5px}
   .shelf-name{
     display:block;
     font-size:13.5px;font-weight:700;letter-spacing:-.03em;line-height:1.34;color:var(--ink);
