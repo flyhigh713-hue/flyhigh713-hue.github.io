@@ -1474,6 +1474,7 @@
       video: videoInfo(raw.video || raw.videoUrl || raw.clip),
       /* 최상단 '영상 속 제품' 고정 카드로 올릴 상품 (deals.json의 videoPinned) */
       pinned: raw.videoPinned === true || raw.videoPinned === 1 || raw.videoPinned === "true",
+      pinTitle: text(raw.videoPinTitle || ""),
       pinNote: text(raw.videoPinNote || raw.videoNote || ""),
       emoji: CATEGORY_EMOJI[category] || "🛍️"
     };
@@ -1856,7 +1857,7 @@
     el.videoPinLink.setAttribute("data-deal-title", pinned.title);
     el.videoPinLink.setAttribute("data-partner", pinned.partner.label);
 
-    el.videoPinTitle.textContent = pinned.title;
+    el.videoPinTitle.textContent = pinned.pinTitle || pinned.title;
     el.videoPinNow.textContent = pinned.priceLabel || "";
     el.videoPinNow.hidden = !pinned.priceLabel;
 
