@@ -2108,19 +2108,20 @@
     return Math.max(0, Math.floor((Date.now() - ts) / 86400000));
   }
 
-  /* 클릭·좋아요 반응 + 등급·큐레이션·신상도를 함께 본 매대 순위 */
+  /* 등급·큐레이션·할인·신상도 + 반응(클릭·좋아요는 최대 3건까지만) */
   function bestScore(deal) {
-    var s = hotStats[deal.id];
     var score = 0;
-    if (s) score += (s.clicks || 0) * 6 + (s.likes || 0) * 6;
     score += gradeRank(deal.grade) * 2;
     var picks = deal.picks || [];
     if (picks.indexOf("인기픽") !== -1) score += 4;
     if (picks.indexOf("4050·주부픽") !== -1) score += 3;
-    if (deal.pct) score += deal.pct / 15;
+    if (deal.pct) score += deal.pct / 10;
     var age = daysSince(deal.ts);
-    if (age <= 0) score += 6;
-    else if (age === 1) score += 3;
+    if (age <= 0) score += 9;
+    else if (age === 1) score += 5;
+    else if (age === 2) score += 2;
+    var s = hotStats[deal.id];
+    if (s) score += Math.min(s.clicks || 0, 3) * 2 + Math.min(s.likes || 0, 3) * 2;
     if (deal.pinned) score -= 100;   /* 영상 고정 카드는 따로 보여 줍니다 */
     return score;
   }
@@ -3165,8 +3166,6 @@
   if (window.ResizeObserver) {
     try { new ResizeObserver(syncHeaderVar).observe(document.querySelector(".site-header")); } catch (e) {}
   }
-
-  window.__dd = { state: state, bestScore: bestScore, hotStats: hotStats, cart: function () { return cart; } };
 
   el.footerDisclosure.textContent = DISCLOSURE_FULL;
   el.year.textContent = String(new Date().getFullYear());
