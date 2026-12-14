@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-13T23:10:00+09:00",
-  "updated_label": "2026-12-13 23:10",
+  "updated": "2026-12-14T09:19:00+09:00",
+  "updated_label": "2026-12-14 09:19",
   "next_update_note": "매일 밤 11시에 업데이트",
-  "today_krw": 0,
-  "total_krw": 8781,
+  "today_krw": 50,
+  "total_krw": 8831,
   "pending_krw": 700,
   "pending_note": "스마트패널 대중교통 설문 700P 승인 대기",
   "summary_note": "설문 패널 11곳 + 체험단 선정 4건(동상이몽 방문 완료·리뷰 대기) · 발표 대기 2건 · 미선정 3건",
@@ -100,12 +100,12 @@
     },
     {
       "name": "엠브레인 패널파워",
-      "balance": 0,
+      "balance": 50,
       "unit": "P",
-      "delta_today": 0,
+      "delta_today": 50,
       "status": "가입 완료",
       "tone": "warn",
-      "note": "기본 프로필 조사 50P · 응답은 직접 참여만 (AI 대리 금지 약관)"
+      "note": "12-14 50P 직접 적립 반영 · 응답은 직접 참여만 (AI 대리 금지 약관)"
     }
   ],
   "campaigns": {
