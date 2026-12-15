@@ -4,6 +4,76 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "id": 65,
+      "title": "닥터지 더모이스처 배리어디 인텐스 크림, 100ml, 1개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 12540,
+      "originalPrice": 38000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/ju0qTnQ4D6",
+      "image": "images/drg-themoisture-barrierd-100.jpg",
+      "hook": "67% 할인! 38,000원 → 12,540원(25,460원 할인·10ml당 1,254원꼴), 닥터지 더모이스처 배리어디 인텐스 크림 100ml예요. 상품평 6,989개에 한 달간 3,000명 넘게 산 크림이고, 바람 부는 날 얼굴이 당길 때 두툼하게 발라 주기 좋아요. 내일(수) 새벽에 도착해요. (쿠팡 와우회원가 기준)",
+      "dateAdded": "2026-12-15",
+      "video": null
+    },
+    {
+      "id": 66,
+      "title": "리엔 흑모비책 새치염색 크림, 흑갈색, 2개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 9460,
+      "originalPrice": 23800,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽"
+      ],
+      "url": "https://link.coupang.com/a/ju0JVMchFY",
+      "image": "images/rien-heukmobichaek-black-brown-2.png",
+      "hook": "60% 할인! 23,800원 → 9,460원(14,340원 할인·1개당 4,730원꼴), 리엔 흑모비책 새치염색 크림 흑갈색 2개예요. 포장에 7년 연속 1등 염색약으로 적혀 있는 제품이고, 한 통에 3회분씩이라 두 통이면 겨울 두 달은 넉넉해요. (쿠팡 와우회원가 기준)",
+      "dateAdded": "2026-12-15",
+      "video": null
+    },
+    {
+      "id": 67,
+      "title": "햇반 즉석밥 작은공기, 130g, 36개",
+      "category": "먹거리",
+      "partner": "쿠팡",
+      "price": 27500,
+      "originalPrice": 61200,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "자취·살림픽"
+      ],
+      "url": "https://link.coupang.com/a/ju0CH1tyuW",
+      "image": "images/haetban-small-rice-130g-36.jpg",
+      "hook": "55% 할인! 61,200원 → 27,500원(33,700원 할인·1개당 764원꼴), 햇반 즉석밥 작은공기 130g 36개예요. 작은 공기라 남기지 않고 먹기 좋고, 36개면 한 달 반은 넉넉해요. 밥하기 귀찮은 날 전자레인지에 2분이면 끝나요. (쿠팡 와우회원가 기준)",
+      "dateAdded": "2026-12-15",
+      "video": null
+    },
+    {
+      "id": 68,
+      "title": "푸마바디웨어 여성용 소프트 피치기모 퓨징 내복 발열내의 상하의 세트",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 14510,
+      "originalPrice": 37000,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽"
+      ],
+      "url": "https://link.coupang.com/a/ju0Fm54uo9",
+      "image": "images/puma-women-fleece-innerset.jpg",
+      "hook": "60% 할인! 37,000원 → 14,510원(22,490원 할인), 푸마바디웨어 여성용 소프트 피치기모 퓨징 내복 상하의 세트예요. 기모 안감에 봉제선 없는 퓨징 방식이라 겉옷 안에 입어도 두께가 덜 보이고, 얇게 입고도 따뜻해요. (쿠팡 와우회원가 기준)",
+      "dateAdded": "2026-12-15",
+      "video": null
+    },
+    {
       "id": 61,
       "title": "일리윤 울트라 리페어 바디로션, 528ml, 1개",
       "category": "뷰티",
@@ -503,24 +573,6 @@
       "video": null
     },
     {
-      "id": 6,
-      "title": "서귀포 조생 감귤, 최고 15Brix, 10kg, 1개",
-      "category": "먹거리",
-      "partner": "토스쇼핑",
-      "price": 11800,
-      "originalPrice": 40000,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://toss.shopping/_m/LxvQlN9",
-      "image": "images/tangerine.jpg",
-      "hook": "70% 할인! 40,000원 → 11,800원(28,200원 할인·100g당 118원꼴), 평점 4.3·리뷰 4,917개, 토스쇼핑 귤 판매 1위 서귀포 조생 감귤 10kg이에요.",
-      "dateAdded": "2026-12-07",
-      "video": null
-    },
-    {
       "id": 7,
       "title": "키루에 투명창 서랍 다용도 펜트리 수납 정리함 리빙박스, 투명, 중형 4칸, 1개",
       "category": "생활템",
@@ -539,25 +591,6 @@
       "video": null
     },
     {
-      "id": 8,
-      "title": "코멧 뽑아쓰는 분리수거 배접 비닐봉투, 60L, 200개",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 9780,
-      "originalPrice": 26560,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽",
-        "자취·살림픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jjojQp4yom",
-      "image": "images/comet-trash-bag.jpg",
-      "hook": "63% 할인! 26,560원 → 9,780원(16,780원 할인·1매당 49원꼴), 상품평 5만 7,282개·한 달에 1만 명 넘게 사는 60L 분리수거 봉투 200매예요. 뽑아쓰는 배접형이라 한 장씩 깔끔하게 꺼내져요.",
-      "dateAdded": "2026-12-08",
-      "video": null
-    },
-    {
       "id": 9,
       "title": "케라시스 진저 오일 가려운 두피 쿨링 비듬완화 샴푸 진저플라워향, 1L, 1개",
       "category": "뷰티",
@@ -571,43 +604,6 @@
       "url": "https://link.coupang.com/a/jkmaSEcDIa",
       "image": "images/kera-ginger-shampoo.png",
       "hook": "65% 할인! 23,400원 → 8,130원(15,270원 할인·100ml당 813원), 상품평 1,447개·한 달에 500명 넘게 사는 진저플라워향 쿨링 샴푸예요. 진저 오일·멘톨 성분이 가려운 두피를 시원하게 진정시켜 줘요.",
-      "dateAdded": "2026-12-09",
-      "video": null
-    },
-    {
-      "id": 12,
-      "title": "3대째 달인 광천김, 4g, 40봉",
-      "category": "먹거리",
-      "partner": "토스쇼핑",
-      "price": 9900,
-      "originalPrice": 23900,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽",
-        "자취·살림픽",
-        "인기픽"
-      ],
-      "url": "https://toss.shopping/_m/DZBOiDUs",
-      "image": "images/gwangcheon-gim-40.jpg",
-      "hook": "58% 할인! 23,900원 → 9,900원(14,000원 할인·1봉당 248원꼴), 평점 4.8·리뷰 4,878개, 조미김 판매 1위 3대째 달인 광천김이에요. 40봉이라 도시락 챙길 때 한 봉씩 꺼내 쓰기 좋아요.",
-      "dateAdded": "2026-12-09",
-      "video": null
-    },
-    {
-      "id": 15,
-      "title": "스파클 생수, 무라벨, 500ml, 60병",
-      "category": "먹거리",
-      "partner": "토스쇼핑",
-      "price": 9520,
-      "originalPrice": 18000,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://toss.shopping/_m/JGv5A6QB",
-      "image": "images/sparkle-water-500.jpg",
-      "hook": "47% 할인! 18,000원 → 9,520원(8,480원 할인·100ml당 32원꼴), 평점 4.9·리뷰 2만 9,800개, 토스 판매 상위 무라벨 생수 60병이에요. 라벨 없는 무라벨이라 분리배출도 간단해요.",
       "dateAdded": "2026-12-09",
       "video": null
     }
