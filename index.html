@@ -12,6 +12,12 @@
 <meta property="og:description" content="직접 골라 담은 생활·먹거리 특가. 영양제·생활템·뷰티 인기 핫딜 모음.">
 <meta property="og:url" content="https://flyhigh713-hue.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FF5A3C'/%3E%3Cpath d='M22 24h20l-2.2 20.2a4 4 0 0 1-4 3.8H28.2a4 4 0 0 1-4-3.8L22 24Z' fill='%23fff'/%3E%3Cpath d='M26 24a6 6 0 0 1 12 0' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="images/touch-icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="똑딜">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <style>
   :root{
     /* surface + ink */
@@ -186,8 +192,9 @@
     .header-top{display:contents}
     .header-inner .brand{order:1;flex:0 0 auto}
     .header-inner .search-wrap{order:2;flex:1 1 auto;max-width:400px;margin-left:auto}
-    .header-inner .share-site{order:3}
-    .header-inner .cart-open{order:4}
+    .header-inner .install-cta{order:3}
+    .header-inner .share-site{order:4}
+    .header-inner .cart-open{order:5}
     .brand-text strong{font-size:20px}
     .brand-sub{font-size:11.5px}
     .brand-mark{width:38px;height:38px;border-radius:12px}
@@ -845,47 +852,45 @@
     pointer-events:auto;
   }
 
-  /* ---------- 🔔 상단 코랄 단골 배너 ---------- */
-  .deals-banner{
-    margin:0 calc(var(--pad) * -1);
-    background:linear-gradient(95deg,#FF6A46 0%,#E8452B 78%);
-  }
-  .deals-banner-btn{
-    display:flex;align-items:center;gap:9px;width:100%;
-    padding:11px var(--pad);
-    border:0;background:none;color:#fff;text-align:left;cursor:pointer;
-    font-size:12.5px;font-weight:600;letter-spacing:-.02em;line-height:1.35;
+  /* ---------- 📲 헤더 홈화면 추가 버튼 ---------- */
+  .install-cta{
+    flex:0 0 auto;
+    display:inline-flex;align-items:center;justify-content:center;gap:7px;
+    height:42px;padding:0 15px;
+    border:0;border-radius:13px;
+    background:var(--accent);color:#fff;
+    font-size:14px;font-weight:800;letter-spacing:-.03em;white-space:nowrap;
+    box-shadow:0 10px 20px -14px rgba(232,69,43,.95);
     -webkit-tap-highlight-color:transparent;
+    transition:background .16s ease,transform .16s ease;
   }
-  .deals-banner-btn:active{background:rgba(0,0,0,.06)}
-  .db-bell{flex:0 0 auto;font-size:14px;line-height:1}
-  .db-text{flex:1 1 auto;min-width:0}
-  .db-text b{font-weight:800}
-  .db-go{flex:0 0 auto;font-size:13px;font-weight:800;opacity:.9}
+  .install-cta .install-cta-ico{font-size:16px;line-height:1;flex:0 0 auto}
+  .install-cta:hover{background:var(--accent-dark)}
+  .install-cta:active{transform:scale(.98)}
 
   /* ---------- 🛒 헤더 장바구니 버튼 ---------- */
   .cart-open{
     flex:0 0 auto;position:relative;
-    display:inline-flex;align-items:center;justify-content:center;gap:6px;
-    height:38px;padding:0 13px;
-    border:0;border-radius:999px;
-    background:var(--accent);color:#fff;
-    font-size:12.5px;font-weight:800;letter-spacing:-.02em;
-    box-shadow:0 8px 18px -12px rgba(232,69,43,.95);
+    display:inline-flex;align-items:center;justify-content:center;gap:5px;
+    height:42px;padding:0 14px;
+    border:1.5px solid #E7D9CC;border-radius:13px;
+    background:var(--surface);color:var(--ink);
+    font-size:14px;font-weight:800;letter-spacing:-.03em;white-space:nowrap;
     -webkit-tap-highlight-color:transparent;
-    transition:background .16s ease,transform .16s ease,box-shadow .16s ease;
+    transition:background .16s ease,color .16s ease,border-color .16s ease,transform .16s ease;
   }
-  .cart-open svg{width:16px;height:16px;flex:0 0 auto}
-  .cart-open:hover{background:var(--accent-dark)}
-  .cart-open:active{transform:scale(.97)}
+  .cart-open .cart-open-ico{font-size:16px;line-height:1;flex:0 0 auto}
+  .cart-open:hover{border-color:#F3C7BA;color:var(--accent-ink)}
+  .cart-open:active{transform:scale(.98)}
   .cart-open.pop{animation:likePop .34s cubic-bezier(.22,.8,.3,1)}
-  .cart-count{
-    display:inline-grid;place-items:center;
-    min-width:19px;height:19px;padding:0 5px;
-    border-radius:999px;background:#fff;color:var(--accent-ink);
-    font-size:10.5px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums;
-  }
-  .cart-count.zero{background:rgba(255,255,255,.32);color:#fff}
+  .cart-count{font-size:14px;font-weight:800;line-height:1;color:var(--accent-ink);font-variant-numeric:tabular-nums}
+  .cart-count.zero{color:var(--ink-3)}
+
+  /* 이미 홈 화면에 추가된 상태 — 설치 버튼은 숨기고 장바구니를 주 버튼으로 */
+  body.is-installed .install-cta{display:none}
+  body.is-installed .cart-open{background:var(--accent);border-color:var(--accent);color:#fff}
+  body.is-installed .cart-count{color:#fff}
+  body.is-installed .cart-count.zero{color:rgba(255,255,255,.8)}
 
   /* ---------- 🛒 문 앞 매대 ---------- */
   .shelf{margin-top:16px}
@@ -1046,49 +1051,35 @@
     font-size:13px;font-weight:800;letter-spacing:-.02em;cursor:pointer;
   }
 
-  /* ---------- 🔔 단골(홈화면 추가) 안내 팝업 ---------- */
-  .dues{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:18px}
-  .dues[hidden]{display:none}
-  .dues-backdrop{position:absolute;inset:0;border:0;padding:0;background:rgba(24,20,18,.5);cursor:pointer}
-  .dues-box{
-    position:relative;z-index:1;width:100%;max-width:380px;
-    padding:22px 20px 16px;border-radius:22px;background:var(--surface);
+  /* ---------- 📲 홈화면 추가 안내 팝업 (딱 2단계 + 큰 버튼) ---------- */
+  .install{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:16px}
+  .install[hidden]{display:none}
+  .install-backdrop{position:absolute;inset:0;border:0;padding:0;background:rgba(24,20,18,.55);cursor:pointer}
+  .install-box{
+    position:relative;z-index:1;width:100%;max-width:360px;
+    padding:22px 18px 18px;border-radius:20px;background:var(--surface);
     box-shadow:0 24px 60px -24px rgba(31,27,24,.6);text-align:center;
     animation:sheetUp .24s cubic-bezier(.22,.8,.3,1);
   }
-  .dues-emoji{display:block;font-size:30px;line-height:1;margin-bottom:8px}
-  .dues-title{margin:0;font-size:17px;font-weight:800;letter-spacing:-.04em}
-  .dues-text{margin:8px 0 0;font-size:12.5px;font-weight:500;line-height:1.6;color:var(--ink-2);letter-spacing:-.02em}
-  .dues-text b{color:var(--accent-ink);font-weight:800}
-  .dues-steps{display:flex;flex-direction:column;gap:6px;margin-top:14px;text-align:left}
-  .dues-step{
-    display:flex;align-items:baseline;gap:8px;
-    padding:9px 12px;border-radius:12px;background:#FBF6F1;
-    font-size:11.5px;font-weight:500;color:var(--ink-2);line-height:1.4;letter-spacing:-.02em;
+  .install-emoji{display:block;font-size:34px;line-height:1;margin-bottom:8px}
+  .install-title{margin:0;font-size:19px;font-weight:800;letter-spacing:-.045em;line-height:1.35}
+  .install-lead{margin:7px 0 0;font-size:13.5px;font-weight:600;color:var(--ink-3);letter-spacing:-.02em;line-height:1.5}
+  .install-steps{display:flex;flex-direction:column;gap:8px;margin-top:16px;text-align:left}
+  .install-step{
+    display:flex;align-items:center;gap:10px;
+    padding:12px 13px;border-radius:14px;background:#FBF6F1;
+    font-size:15px;font-weight:700;color:var(--ink);line-height:1.4;letter-spacing:-.025em;
   }
-  .dues-step strong{flex:0 0 auto;font-size:11px;font-weight:800;color:var(--ink)}
-  .dues-step b{font-weight:800;color:var(--ink)}
-  .dues-yt{
-    display:flex;align-items:center;justify-content:center;gap:6px;
-    margin-top:10px;padding:11px 12px;border-radius:12px;
-    background:#FFF0EA;color:var(--accent-ink);
-    font-size:12px;font-weight:800;letter-spacing:-.02em;
+  .install-step-n{
+    flex:0 0 auto;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;
+    background:var(--accent);color:#fff;font-size:13px;font-weight:800;
   }
-  .dues-yt:active{transform:scale(.99)}
-  .dues-actions{display:flex;gap:8px;margin-top:14px}
-  .dues-cart{
-    flex:1 1 auto;height:44px;border:0;border-radius:12px;background:var(--accent);color:#fff;
-    font-size:13px;font-weight:800;letter-spacing:-.02em;cursor:pointer;
+  .install-step em{font-style:normal;font-weight:800;color:var(--accent-ink)}
+  .install-ok{
+    width:100%;margin-top:18px;height:52px;border:0;border-radius:14px;
+    background:var(--accent);color:#fff;font-size:17px;font-weight:800;letter-spacing:-.02em;cursor:pointer;
   }
-  .dues-ok{
-    flex:0 0 auto;height:44px;padding:0 16px;border:1px solid var(--line);border-radius:12px;
-    background:var(--surface);color:var(--ink-2);font-size:13px;font-weight:700;cursor:pointer;
-  }
-  .dues-hide{
-    margin-top:10px;border:0;background:none;padding:4px;
-    color:#A79C93;font-size:11px;font-weight:600;letter-spacing:-.01em;
-    text-decoration:underline;text-underline-offset:2px;cursor:pointer;
-  }
+  .install-ok:active{transform:scale(.99)}
 
   /* ---------- states ---------- */
   .state{
@@ -1130,44 +1121,74 @@
   .footer-link a{color:#8C8179;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .18s ease,border-color .18s ease}
   .footer-link a:hover{color:var(--accent-ink);border-color:#F3C0B3}
 
-  /* ---------- 모바일 미세 조정 ---------- */
+  /* ---------- 모바일 미세 조정 — 큰 글씨·큰 버튼 ---------- */
   @media (max-width:719px){
-    /* 한 줄 앱바: 로고 · 검색 · 공유 */
-    .header-inner{flex-direction:row;align-items:center;gap:8px;padding-top:8px;padding-bottom:8px}
-    .header-top{display:contents}
-    .header-inner .brand{order:1;flex:0 0 auto;gap:7px}
+    /* 1줄: 로고 · [📲 홈화면에 추가] · [🛒 장바구니 (N)] / 2줄: 풀폭 검색창 */
+    .header-inner{flex-direction:column;align-items:stretch;gap:7px;padding-top:8px;padding-bottom:9px}
+    .header-top{display:flex;align-items:center;gap:6px;width:100%}
+    .header-inner .brand{order:1;flex:0 0 auto;gap:6px}
     .brand-mark{width:30px;height:30px;border-radius:9px}
-    .brand-text strong{font-size:15.5px;letter-spacing:-.04em}
+    .brand-mark svg{width:18px;height:18px}
+    .brand-text strong{font-size:16px;letter-spacing:-.045em}
     .brand-sub{display:none}
-    .header-inner .search-wrap{order:2;flex:1 1 auto;width:auto;min-width:0}
-    .search{height:44px;border-radius:12px}
-    .header-inner .share-site{order:3;width:44px;height:44px;padding:0;border-radius:12px}
-    .share-site-text{display:none}
-    .header-inner .cart-open{order:4;width:48px;height:44px;padding:0;border-radius:12px}
-    .cart-open-text{display:none}
-    .cart-count{position:absolute;top:-5px;right:-5px;min-width:17px;height:17px;font-size:10px;box-shadow:0 2px 6px -2px rgba(0,0,0,.4)}
-    .deals-banner-btn{font-size:12px;padding:10px var(--pad)}
-    .shelf{margin-top:14px}
-    .shelf-main{grid-template-columns:92px minmax(0,1fr);gap:10px;padding:10px}
-    .shelf-photo{width:92px;height:92px;border-radius:12px}
-    .shelf-acts{max-width:none}
-    .shelf-title{font-size:15px}
-    .shelf-row{gap:9px;margin-top:9px}
-    .shelf-mini{grid-template-columns:1fr;gap:7px;padding:9px}
-    .shelf-mini-photo{width:100%;height:108px;min-height:0;border-radius:10px}
-    .shelf-mini-name{font-size:12px;line-height:1.32}
-    .shelf-mini-price b{font-size:12px}
-    .shelf-mini-price span{font-size:14px}
-    .shelf-mini-acts{gap:6px}
-    .shelf-mini-go{height:30px;font-size:11px}
-    .cta-row{gap:6px}
-    .cta-row .cta{font-size:13px;padding:0 10px}
-    .cart-btn{padding:0 11px;font-size:12px;gap:4px}
-    .like{padding:0;width:44px}
-    .like .like-text{display:none}
-    .share-card{width:44px}
+    .header-inner .install-cta{order:2;flex:1 1 auto;min-width:0;height:42px;padding:0 8px;font-size:14px;border-radius:12px;gap:5px}
+    .header-inner .cart-open{order:3;height:42px;padding:0 12px;font-size:13.5px;border-radius:12px}
+    .header-inner .share-site{display:none}
+    .header-inner .search-wrap{order:4;width:100%;flex:0 0 auto}
+    .search{height:46px;border-radius:13px;padding:0 14px;gap:10px}
+    .search input{font-size:16px}
+    .search-clear{width:30px;height:30px;font-size:13px}
 
-    .chip{height:38px;padding:0 15px;font-size:13.5px}
+    /* 문 앞 매대 — 이름·가격·버튼 큼직하게 */
+    .shelf{margin-top:16px}
+    .shelf-head{gap:6px 8px;margin-bottom:11px}
+    .shelf-kicker{height:24px;padding:0 10px;font-size:12px}
+    .shelf-title{font-size:19px}
+    .shelf-sub{font-size:13px;line-height:1.45}
+    .shelf-main{grid-template-columns:96px minmax(0,1fr);gap:11px;padding:11px}
+    .shelf-photo{width:96px;height:96px;border-radius:13px}
+    .shelf-meta{gap:5px}
+    .shelf-meta .gmark{padding:4px 9px;font-size:12px}
+    .shelf-meta .ppill{font-size:12.5px}
+    .shelf-name{font-size:16px;line-height:1.35}
+    .shelf-price .discount{font-size:16px}
+    .shelf-price .price{font-size:21px}
+    .shelf-price .was{font-size:12.5px}
+    .shelf-rank{min-width:30px;height:26px;padding:0 8px;font-size:13px}
+    .shelf-acts{max-width:none;gap:7px;padding-top:6px}
+    .shelf-go{height:48px;padding:0 10px;font-size:15px;border-radius:12px}
+    .cart-btn{height:48px;padding:0 12px;font-size:14.5px;gap:5px;border-radius:12px}
+    .cart-btn .cart-btn-ico{font-size:16px}
+
+    .shelf-row{gap:9px;margin-top:9px}
+    .shelf-mini{grid-template-columns:1fr;gap:8px;padding:10px}
+    .shelf-mini-photo{width:100%;height:112px;min-height:0;border-radius:11px}
+    .shelf-mini-name{font-size:14px;line-height:1.35}
+    .shelf-mini-price b{font-size:13.5px}
+    .shelf-mini-price span{font-size:16.5px}
+    .shelf-mini-acts{gap:6px}
+    .shelf-mini-go{height:38px;font-size:13.5px;border-radius:10px}
+    .cart-btn.is-mini{height:38px;padding:0 10px;font-size:13px;border-radius:10px}
+    .cart-btn.is-mini .cart-btn-text{display:inline}
+
+    /* 일반 카드 — 큰 제목·가격·보러가기, 자잘한 배지는 덜어냅니다 */
+    .cta-row{gap:6px;margin-top:14px}
+    .cta-row .cta{height:52px;padding:0 8px;font-size:16.5px;border-radius:13px}
+    .card-title{font-size:17.5px;line-height:1.4}
+    .hook{font-size:14.5px;line-height:1.55}
+    .discount{font-size:16.5px}
+    .price{font-size:25px}
+    .was{font-size:13px}
+    .meta,.cat,.ppill{font-size:12.5px}
+    .gmark{font-size:12px;padding:5px 10px}
+    .num-badge{font-size:11.5px;padding:4px 8px}
+    .picks,.save-pill,.new-chip{display:none}
+    .like{width:46px;padding:0}
+    .like .like-text{display:none}
+    .share-card{display:none}
+    .card-body{padding:15px 15px 17px}
+
+    .chip{height:40px;padding:0 15px;font-size:14px}
     /* 모바일은 4칸 그리드로 한 항목도 잘리지 않게: 위 줄에 이모지·개수, 아래 줄에 이름 */
     .pickbar{
       display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
@@ -1176,17 +1197,17 @@
     .picktab{
       display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto;
       justify-content:center;justify-items:center;align-content:center;
-      column-gap:3px;row-gap:1px;
-      height:50px;padding:0 3px;border-radius:12px;
-      font-size:11.5px;letter-spacing:-.045em;
+      column-gap:3px;row-gap:2px;
+      height:54px;padding:0 3px;border-radius:12px;
+      font-size:12.5px;letter-spacing:-.045em;
     }
-    .picktab .picktab-emoji{grid-area:1 / 1;font-size:12px;margin:0}
-    .picktab .picktab-n{grid-area:1 / 2;font-size:9.5px;align-self:center}
+    .picktab .picktab-emoji{grid-area:1 / 1;font-size:13px;margin:0}
+    .picktab .picktab-n{grid-area:1 / 2;font-size:10px;align-self:center}
     .picktab .picktab-label{
       grid-area:2 / 1 / auto / span 2;
       max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
     }
-    .pchip{padding:6px 0;height:auto}
+    .pchip{padding:6px 0;height:auto;font-size:13px}
 
     .hero{padding:18px;gap:16px;border-radius:20px;margin-top:16px}
     .hero-title{margin-top:7px;font-size:15px}
@@ -1199,7 +1220,13 @@
     .chat-btn{height:42px}
     .list-head{margin:22px 0 12px}
     .grid{gap:14px}
-    .card-body{padding:14px 14px 16px}
+  }
+
+  /* 아주 좁은 폭(360px 이하): 로고 글자를 빼고 두 버튼을 넓게 */
+  @media (max-width:374px){
+    .brand-text{display:none}
+    .header-inner .install-cta{font-size:13.5px;padding:0 6px}
+    .header-inner .cart-open{font-size:13px;padding:0 10px}
   }
 
   @media (prefers-reduced-motion:reduce){
@@ -1232,13 +1259,15 @@
         </span>
       </a>
 
-      <button type="button" class="cart-open" id="cartOpen" aria-label="내 장바구니 열기">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M4 5h2l1.6 10.4a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 8H7"/>
-          <circle cx="10" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/>
-        </svg>
-        <span class="cart-open-text">내 장바구니</span>
-        <span class="cart-count zero" id="cartCount">0</span>
+      <button type="button" class="install-cta" id="installCta" aria-label="똑딜을 홈화면에 추가">
+        <span class="install-cta-ico" aria-hidden="true">📲</span>
+        <span class="install-cta-text">홈화면에 추가</span>
+      </button>
+
+      <button type="button" class="cart-open" id="cartOpen" aria-label="장바구니 열기">
+        <span class="cart-open-ico" aria-hidden="true">🛒</span>
+        <span class="cart-open-text">장바구니</span>
+        <span class="cart-count zero" id="cartCount">(0)</span>
       </button>
 
       <button type="button" class="share-site" id="shareSite" aria-label="똑딜 링크 공유하기">
@@ -1262,14 +1291,6 @@
 </header>
 
 <main class="wrap">
-  <div class="deals-banner" id="duesBanner">
-    <button type="button" class="deals-banner-btn" id="duesBannerBtn">
-      <span class="db-bell" aria-hidden="true">🔔</span>
-      <span class="db-text"><b>단골</b>(홈화면 추가) 해두고 특가 알림·장바구니 유지하기</span>
-      <span class="db-go" aria-hidden="true">→</span>
-    </button>
-  </div>
-
   <section class="shelf" id="shelf" aria-label="문 앞 매대" hidden>
     <div class="shelf-head">
       <span class="shelf-kicker">🛒 문 앞 매대</span>
@@ -1296,7 +1317,7 @@
         <span class="vpin-note" id="videoPinNote" hidden></span>
       </span>
       <span class="vpin-cta">
-        <span class="vpin-cta-text">특가 보러가기</span>
+        <span class="vpin-cta-text">보러가기</span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
       </span>
     </a>
@@ -1418,22 +1439,17 @@
   </div>
 </div>
 
-<div class="dues" id="dues" role="dialog" aria-modal="true" aria-labelledby="duesTitle" hidden>
-  <button type="button" class="dues-backdrop" data-dues-close aria-label="안내 닫기" tabindex="-1"></button>
-  <div class="dues-box">
-    <span class="dues-emoji" aria-hidden="true">🛒</span>
-    <h2 class="dues-title" id="duesTitle">장바구니에 저장 완료!</h2>
-    <p class="dues-text" id="duesText">창 닫히기 전에 <b>[홈화면에 추가]</b>해두고 언제든 꺼내보세요 📱</p>
-    <div class="dues-steps">
-      <div class="dues-step"><strong>안드로이드</strong><span>크롬 오른쪽 위 ⋮ → <b>홈 화면에 추가</b></span></div>
-      <div class="dues-step"><strong>아이폰</strong><span>사파리 아래 공유 → <b>홈 화면에 추가</b></span></div>
+<div class="install" id="install" role="dialog" aria-modal="true" aria-labelledby="installTitle" hidden>
+  <button type="button" class="install-backdrop" data-install-close aria-label="안내 닫기" tabindex="-1"></button>
+  <div class="install-box">
+    <span class="install-emoji" aria-hidden="true">📲</span>
+    <h2 class="install-title" id="installTitle">똑딜을 홈 화면에 추가</h2>
+    <p class="install-lead" id="installLead">두 번만 누르면 홈 화면에 생겨요</p>
+    <div class="install-steps" id="installSteps">
+      <div class="install-step"><span class="install-step-n">1</span><span>오른쪽 위 <em>⋮</em> 를 누르세요</span></div>
+      <div class="install-step"><span class="install-step-n">2</span><span><em>홈 화면에 추가</em>를 누르세요</span></div>
     </div>
-    <a class="dues-yt" href="https://www.youtube.com/@itemcatch-v9v" target="_blank" rel="noopener">▶ 유튜브 <b>똑딜연구소</b> 영상 보러 가기</a>
-    <div class="dues-actions">
-      <button type="button" class="dues-cart" id="duesCart">장바구니 열기</button>
-      <button type="button" class="dues-ok" data-dues-close>닫기</button>
-    </div>
-    <button type="button" class="dues-hide" id="duesHide">오늘은 이 안내 그만 보기</button>
+    <button type="button" class="install-ok" id="installOk">알겠어요</button>
   </div>
 </div>
 
@@ -1490,7 +1506,6 @@
 
   /* 🛒 장바구니 — 로그인·서버 없이 이 브라우저(localStorage)에만 저장합니다. */
   var CART_KEY = "dd_cart";
-  var DUES_HIDE_KEY = "dd_dues_hide";
 
   function readCart() {
     try {
@@ -1515,11 +1530,6 @@
   var cart = readCart();
 
   function cartCount() { return Object.keys(cart).length; }
-
-  function todayKey() {
-    var d = new Date();
-    return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate();
-  }
 
   var el = {
     siteTitle: document.getElementById("siteTitle"),
@@ -1572,12 +1582,11 @@
     cartSheetCount: document.getElementById("cartSheetCount"),
     cartItems: document.getElementById("cartItems"),
     cartClear: document.getElementById("cartClear"),
-    dues: document.getElementById("dues"),
-    duesTitle: document.getElementById("duesTitle"),
-    duesText: document.getElementById("duesText"),
-    duesCartBtn: document.getElementById("duesCart"),
-    duesHide: document.getElementById("duesHide"),
-    duesBannerBtn: document.getElementById("duesBannerBtn")
+    installCta: document.getElementById("installCta"),
+    install: document.getElementById("install"),
+    installSteps: document.getElementById("installSteps"),
+    installLead: document.getElementById("installLead"),
+    installOk: document.getElementById("installOk")
   };
 
   /* ---------- helpers ---------- */
@@ -1960,11 +1969,11 @@
   function updateCartBadge() {
     var n = cartCount();
     if (el.cartCount) {
-      el.cartCount.textContent = String(n);
+      el.cartCount.textContent = "(" + n + ")";
       if (n === 0) el.cartCount.classList.add("zero");
       else el.cartCount.classList.remove("zero");
     }
-    if (el.cartOpen) el.cartOpen.setAttribute("aria-label", "내 장바구니 " + n + "개 열기");
+    if (el.cartOpen) el.cartOpen.setAttribute("aria-label", "장바구니 " + n + "개 열기");
     if (el.cartSheetCount) el.cartSheetCount.textContent = n + "개";
   }
 
@@ -2027,7 +2036,7 @@
         ? "<b>" + esc(it.price) + "</b>" + (it.rate ? "<span>" + esc(it.rate) + "</span>" : "")
         : (it.rate ? "<b>" + esc(it.rate) + "</b>" : "");
       var go = it.url
-        ? '<a class="cart-item-go" href="' + esc(it.url) + '" target="_blank" rel="sponsored nofollow noopener" data-cart-go="' + esc(id) + '">특가 보러가기 →</a>'
+        ? '<a class="cart-item-go" href="' + esc(it.url) + '" target="_blank" rel="sponsored nofollow noopener" data-cart-go="' + esc(id) + '">보러가기 →</a>'
         : "";
       return '<div class="cart-item">' +
         '<div class="cart-item-photo">' + img + "</div>" +
@@ -2042,7 +2051,8 @@
   }
 
   var sheetState = { open: false, lastFocus: null };
-  var duesState = { open: false, lastFocus: null };
+  var installState = { open: false, lastFocus: null };
+  var deferredInstall = null;
 
   function openCart() {
     if (!el.cartSheet) return;
@@ -2065,35 +2075,105 @@
     if (back && back.focus) { try { back.focus(); } catch (e) {} }
   }
 
-  function duesHiddenToday() {
-    try { return localStorage.getItem(DUES_HIDE_KEY) === todayKey(); } catch (e) { return false; }
+  /* ---------- 📲 홈화면에 추가 ---------- */
+
+  function isStandalone() {
+    try {
+      if (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) return true;
+    } catch (e) {}
+    return window.navigator.standalone === true;
   }
 
-  function openDues(mode) {
-    if (!el.dues) return;
-    if (mode === "add") {
-      el.duesTitle.textContent = "장바구니에 저장 완료!";
-      el.duesText.innerHTML = "창 닫히기 전에 <b>[홈화면에 추가]</b>해두고 언제든 꺼내보세요 📱";
-    } else {
-      el.duesTitle.textContent = "홈화면에 추가하고 단골 되기";
-      el.duesText.innerHTML = "특가가 뜰 때마다 다시 찾지 않게 <b>[홈화면에 추가]</b>해두세요. 장바구니도 그대로 남아 있어요.";
+  function markInstalled() {
+    document.body.classList.add("is-installed");
+  }
+
+  window.addEventListener("beforeinstallprompt", function (event) {
+    event.preventDefault();
+    deferredInstall = event;
+  });
+
+  window.addEventListener("appinstalled", function () {
+    deferredInstall = null;
+    markInstalled();
+    showToast("홈 화면에 추가됐어요 👍");
+  });
+
+  if (isStandalone()) markInstalled();
+
+  /* 화면·브라우저에 맞는 두 단계만 보여 줍니다. */
+  function installGuide() {
+    var ua = navigator.userAgent || "";
+    if (/KAKAOTALK|Instagram|FBAN|FBAV|FB_IAB|Line\/|DaumApps|NAVER\(inapp|Twitter/i.test(ua)) {
+      return {
+        lead: "카카오톡·인스타 안에서는 바로 안 돼요",
+        steps: ["오른쪽 위 <em>⋮</em> 를 누르고 <em>다른 브라우저로 열기</em>", "열린 화면에서 <em>📲 홈화면에 추가</em> 누르기"]
+      };
     }
-    duesState.lastFocus = document.activeElement;
-    el.dues.hidden = false;
-    duesState.open = true;
-    document.body.style.overflow = "hidden";
-    var ok = el.dues.querySelector(".dues-ok");
-    if (ok && ok.focus) { try { ok.focus(); } catch (e) {} }
+    if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) {
+      return {
+        lead: "사파리에서 두 번만 누르면 돼요",
+        steps: ["아래쪽 <em>공유</em> 버튼을 누르세요", "<em>홈 화면에 추가</em>를 누르세요"]
+      };
+    }
+    if (/SamsungBrowser/.test(ua)) {
+      return {
+        lead: "삼성 인터넷에서 두 번만 누르면 돼요",
+        steps: ["오른쪽 아래 <em>≡</em> 를 누르세요", "<em>홈 화면에 추가</em>를 누르세요"]
+      };
+    }
+    if (/Android/.test(ua)) {
+      return {
+        lead: "크롬에서 두 번만 누르면 돼요",
+        steps: ["오른쪽 위 <em>⋮</em> 를 누르세요", "<em>홈 화면에 추가</em>를 누르세요"]
+      };
+    }
+    return {
+      lead: "브라우저에서 두 번만 누르면 돼요",
+      steps: ["오른쪽 위 <em>⋮</em> 또는 설치 아이콘을 누르세요", "<em>홈 화면에 추가</em>·<em>앱 설치</em>를 누르세요"]
+    };
   }
 
-  function closeDues() {
-    if (!el.dues || !duesState.open) return;
-    el.dues.hidden = true;
-    duesState.open = false;
+  function openInstall() {
+    if (!el.install) return;
+    var guide = installGuide();
+    if (el.installLead) el.installLead.textContent = guide.lead;
+    if (el.installSteps) {
+      el.installSteps.innerHTML = guide.steps.map(function (line, i) {
+        return '<div class="install-step"><span class="install-step-n">' + (i + 1) + "</span><span>" + line + "</span></div>";
+      }).join("");
+    }
+    installState.lastFocus = document.activeElement;
+    el.install.hidden = false;
+    installState.open = true;
+    document.body.style.overflow = "hidden";
+    if (el.installOk && el.installOk.focus) { try { el.installOk.focus(); } catch (e) {} }
+  }
+
+  function closeInstall() {
+    if (!el.install || !installState.open) return;
+    el.install.hidden = true;
+    installState.open = false;
     if (!sheetState.open) document.body.style.overflow = "";
-    var back = duesState.lastFocus;
-    duesState.lastFocus = null;
+    var back = installState.lastFocus;
+    installState.lastFocus = null;
     if (back && back.focus) { try { back.focus(); } catch (e) {} }
+  }
+
+  function startInstall() {
+    if (isStandalone()) { showToast("이미 홈 화면에서 열고 있어요"); return; }
+    if (deferredInstall) {
+      var prompt = deferredInstall;
+      deferredInstall = null;
+      prompt.prompt();
+      if (prompt.userChoice && prompt.userChoice.then) {
+        prompt.userChoice.then(function (choice) {
+          if (choice && choice.outcome === "accepted") markInstalled();
+        }).catch(function () {});
+      }
+      return;
+    }
+    openInstall();
   }
 
   /* ---------- 🛒 문 앞 매대 (실시간 베스트 1~3) ---------- */
@@ -2157,7 +2237,7 @@
         '<a class="shelf-name" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">' + esc(deal.title) + "</a>" +
         price +
         '<div class="shelf-acts">' +
-          '<a class="shelf-go" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">특가 보러가기 →</a>' +
+          '<a class="shelf-go" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">보러가기 →</a>' +
           cartButtonHtml(deal, false) +
         "</div>" +
       "</div>" +
@@ -2482,8 +2562,8 @@
       : "";
 
     var cta = deal.url
-      ? '<a class="cta" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">특가 보러가기 <span class="arrow" aria-hidden="true">→</span></a>'
-      : '<span class="cta is-disabled" role="link" aria-disabled="true" title="링크 준비 중이에요">특가 보러가기 <span class="arrow" aria-hidden="true">→</span></span>';
+      ? '<a class="cta" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">보러가기 <span class="arrow" aria-hidden="true">→</span></a>'
+      : '<span class="cta is-disabled" role="link" aria-disabled="true" title="링크 준비 중이에요">보러가기 <span class="arrow" aria-hidden="true">→</span></span>';
 
     var cartBtn = cartButtonHtml(deal, false);
 
@@ -2874,7 +2954,7 @@
 
   document.addEventListener("keydown", function (event) {
     if (!(event.key === "Escape" || event.keyCode === 27)) return;
-    if (duesState.open) { closeDues(); return; }
+    if (installState.open) { closeInstall(); return; }
     if (sheetState.open) { closeCart(); return; }
     closeVideo();
   });
@@ -2943,11 +3023,7 @@
         return;
       }
       if (!addToCart(id)) return;
-      if (duesHiddenToday()) {
-        showToast("장바구니에 담았어요 · " + cartCount() + "개", "열기", openCart);
-      } else {
-        openDues("add");
-      }
+      showToast("장바구니에 담았어요 · " + cartCount() + "개", "열기", openCart);
       return;
     }
 
@@ -2962,16 +3038,8 @@
 
     if (t.closest("#cartOpen")) { event.preventDefault(); openCart(); return; }
     if (t.closest("[data-cart-close]")) { event.preventDefault(); closeCart(); return; }
-    if (t.closest("#duesBannerBtn")) { event.preventDefault(); openDues("dues"); return; }
-    if (t.closest("#duesHide")) {
-      event.preventDefault();
-      try { localStorage.setItem(DUES_HIDE_KEY, todayKey()); } catch (e) {}
-      closeDues();
-      showToast("오늘은 이 안내를 다시 띄우지 않아요");
-      return;
-    }
-    if (t.closest("[data-dues-close]")) { event.preventDefault(); closeDues(); return; }
-    if (t.closest("#duesCart")) { event.preventDefault(); closeDues(); openCart(); return; }
+    if (t.closest("#installCta")) { event.preventDefault(); startInstall(); return; }
+    if (t.closest("[data-install-close]") || t.closest("#installOk")) { event.preventDefault(); closeInstall(); return; }
     if (t.closest("#cartClear")) {
       event.preventDefault();
       if (!cartCount()) { showToast("비울 상품이 없어요"); return; }
@@ -3173,6 +3241,13 @@
   renderFilters();
   loadDeals();
   track("visit");
+
+  /* 홈 화면에 추가(설치) 조건을 채우기 위한 서비스 워커 — 콘텐츠는 그대로 네트워크에서 받아옵니다. */
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("sw.js").catch(function () {});
+    });
+  }
 })();
 </script>
 </body>
