@@ -945,6 +945,7 @@
     height:38px;padding:0 12px;border-radius:11px;
     background:var(--ink);color:#fff;
     font-size:12px;font-weight:800;letter-spacing:-.02em;
+    white-space:nowrap;
   }
   .shelf-go:active{transform:scale(.98)}
 
@@ -1167,8 +1168,8 @@
     .shelf-mini-price b{font-size:13.5px}
     .shelf-mini-price span{font-size:16.5px}
     .shelf-mini-acts{gap:6px}
-    .shelf-mini-go{height:38px;font-size:13.5px;border-radius:10px}
-    .cart-btn.is-mini{height:38px;padding:0 10px;font-size:13px;border-radius:10px}
+    .shelf-mini-go{height:38px;padding:0 6px;font-size:13px;border-radius:10px;letter-spacing:-.04em}
+    .cart-btn.is-mini{height:38px;padding:0 8px;font-size:12.5px;border-radius:10px;gap:4px}
     .cart-btn.is-mini .cart-btn-text{display:inline}
 
     /* 일반 카드 — 큰 제목·가격·보러가기, 자잘한 배지는 덜어냅니다 */
@@ -1227,6 +1228,10 @@
     .brand-text{display:none}
     .header-inner .install-cta{font-size:13.5px;padding:0 6px}
     .header-inner .cart-open{font-size:13px;padding:0 10px}
+    .go-arw{display:none}
+    .shelf-go{padding:0 6px;font-size:14.5px}
+    .shelf-main{grid-template-columns:88px minmax(0,1fr)}
+    .shelf-photo{width:88px;height:88px}
   }
 
   @media (prefers-reduced-motion:reduce){
@@ -2237,7 +2242,7 @@
         '<a class="shelf-name" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">' + esc(deal.title) + "</a>" +
         price +
         '<div class="shelf-acts">' +
-          '<a class="shelf-go" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">보러가기 →</a>' +
+          '<a class="shelf-go" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">보러가기<span class="go-arw" aria-hidden="true"> →</span></a>' +
           cartButtonHtml(deal, false) +
         "</div>" +
       "</div>" +
@@ -2258,7 +2263,7 @@
           (deal.priceLabel ? "<span>" + esc(deal.priceLabel) + "</span>" : "") +
         "</div>" +
         '<div class="shelf-mini-acts">' +
-          '<a class="shelf-mini-go" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">보기 →</a>' +
+          '<a class="shelf-mini-go" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener">보러가기</a>' +
           cartButtonHtml(deal, true) +
         "</div>" +
       "</div>" +
