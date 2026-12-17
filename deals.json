@@ -4,6 +4,97 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "id": 77,
+      "title": "코멧 결로방지 물흡수 테이프, 5cm x 5m, 1개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 5790,
+      "originalPrice": 10600,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "자취·살림픽"
+      ],
+      "url": "https://link.coupang.com/a/jxEdrNgu9k",
+      "image": "images/comet-condensation-tape-5cm-5m.jpg",
+      "hook": "45% 할인! 10,600원 → 5,790원(4,810원 할인), 코멧 결로방지 물흡수 테이프 5cm x 5m예요. 겨울에 창틀에 물이 흥건할 때 붙여 두면 물을 흡수해서 닦는 일이 줄고, 창을 열고 닫아도 그대로예요. 어제 똑딜연구소 영상에서 소개한 그 제품이에요. (쿠팡 와우회원가 기준·12/17 확인)",
+      "dateAdded": "2026-12-18",
+      "video": "https://youtube.com/shorts/tcqlDu2bre0",
+      "videoPinned": true,
+      "videoPinTitle": "코멧 결로방지 물흡수 테이프",
+      "videoPinNote": "5cm x 5m · 창틀에 붙이면 끝"
+    },
+    {
+      "id": 79,
+      "title": "슬립핏 4D 고급 암막 수면안대, 1개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 5900,
+      "originalPrice": 35000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "자취·살림픽"
+      ],
+      "url": "https://link.coupang.com/a/jziKoSIcHk",
+      "image": "images/sleeppit-4d-eye-mask.png",
+      "hook": "83% 할인! 35,000원 → 5,900원(29,100원 할인), 슬립핏 4D 고급 암막 수면안대예요. 겨울에 창밖 불빛 새서 자꾸 깨는 방이나 낮잠 잘 때 쓰기 좋고, 여행 가방에 하나 넣어 두면 요긴해요. (쿠팡 와우회원가 기준)",
+      "dateAdded": "2026-12-18",
+      "video": null
+    },
+    {
+      "id": 78,
+      "title": "헤어센틱 짱짱한 무매듭 여성 머리끈 500개 + 파우치 5개, 1세트",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 8900,
+      "originalPrice": 50000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "자취·살림픽"
+      ],
+      "url": "https://link.coupang.com/a/jziI1wqz9w",
+      "image": "images/hairtie-500-set.png",
+      "hook": "82% 할인! 50,000원 → 8,900원(41,100원 할인·1개당 18원꼴), 헤어센틱 짱짱한 무매듭 여성 머리끈 500개에 파우치 5개까지 온 세트예요. 매듭 없이 한 번에 묶이는 타입이라 머리 자주 묶는 분들한테 좋고, 500개면 몇 년은 써요. (쿠팡 와우회원가 기준)",
+      "dateAdded": "2026-12-18",
+      "video": null
+    },
+    {
+      "id": 80,
+      "title": "휘슬러 에센 레드 실리콘 볶음스푼, 혼합 색상, 1개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 15990,
+      "originalPrice": 56000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽"
+      ],
+      "url": "https://link.coupang.com/a/jziMZG9BfM",
+      "image": "images/whistler-silicone-spoon.jpg",
+      "hook": "71% 할인! 56,000원 → 15,990원(40,010원 할인), 휘슬러 에센 레드 실리콘 볶음스푼이에요. 코팅팬·냄비 안 긁는 실리콘 재질이라 볶음 요리할 때 편하고, 브랜드 주방도구라 집들이·명절 선물로도 괜찮아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준)",
+      "dateAdded": "2026-12-18",
+      "video": null
+    },
+    {
+      "id": 81,
+      "title": "조지아 크래프트 아메리카노, 470ml, 24개",
+      "category": "먹거리",
+      "partner": "쿠팡",
+      "price": 17480,
+      "originalPrice": 46000,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽"
+      ],
+      "url": "https://link.coupang.com/a/jziOm7rWxg",
+      "image": "images/georgia-craft-americano-470-24.jpg",
+      "hook": "62% 할인! 46,000원 → 17,480원(28,520원 할인·1캔당 728원꼴), 조지아 크래프트 아메리카노 470ml 24캔이에요. 진하고 깔끔한 맛이라 아침에 한 캔씩 챙겨 마시기 좋고, 24캔이면 한 달은 넉넉해요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준)",
+      "dateAdded": "2026-12-18",
+      "video": null
+    },
+    {
       "id": 73,
       "title": "에이지투웨니스 샤이닝 드롭 에디션 뉴오리지널 에센스 커버 팩트 케이스 + 리필 12.5g x 3p, 21호 핑크라떼, 1개",
       "category": "뷰티",
@@ -378,94 +469,6 @@
       "videoPinNote": "1.8×1.8m 1개 기준 · 테이프 없이 1분"
     },
     {
-      "id": 52,
-      "title": "리큐 진한겔 하이브리드 드럼세탁기용 액상세제 플로럴 부케향 리필, 2.1L, 4개",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 11520,
-      "originalPrice": 35600,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽",
-        "자취·살림픽"
-      ],
-      "url": "https://link.coupang.com/a/jsEJyHZIMm",
-      "image": "images/riqiu-liquid-2.1l-4.png",
-      "hook": "67% 할인! 35,600원 → 11,520원(24,080원 할인·1L당 1,371원꼴), 리큐 진한겔 하이브리드 드럼세탁기용 액상세제 플로럴 부케향 리필 2.1L 4개예요. 찬물에도 잘 풀리는 하이브리드 타입이라 겨울 두꺼운 빨래에 좋고, 4개면 한 겨울 내내 쓰기 좋아요. (쿠팡 와우회원가 기준)",
-      "dateAdded": "2026-12-14",
-      "video": null
-    },
-    {
-      "id": 53,
-      "title": "아망떼 소울메이트 플란넬 극세사 침대패드, 소프트핑크",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 22420,
-      "originalPrice": 58000,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽"
-      ],
-      "url": "https://link.coupang.com/a/jsEKOqVwrc",
-      "image": "images/amangttee-flannel-pad.jpg",
-      "hook": "61% 할인! 58,000원 → 22,420원(35,580원 할인), 아망떼 소울메이트 플란넬 극세사 침대패드 소프트핑크예요. 겨울에 맨살에 닿아도 차갑지 않은 극세사 플란넬 원단이고, 침대 위에 올려 쓰는 패드라 세탁도 간단해요. (쿠팡 와우회원가 기준)",
-      "dateAdded": "2026-12-14",
-      "video": null
-    },
-    {
-      "id": 54,
-      "title": "이디야 더 진한 스페셜 골드블렌드 커피믹스, 12g, 100개입, 1개",
-      "category": "먹거리",
-      "partner": "쿠팡",
-      "price": 12930,
-      "originalPrice": 24900,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽"
-      ],
-      "url": "https://link.coupang.com/a/jsEO2rcuI0",
-      "image": "images/ediya-coffee-mix-100.png",
-      "hook": "48% 할인! 24,900원 → 12,930원(11,970원 할인·1봉당 129원꼴), 이디야 더 진한 스페셜 골드블렌드 커피믹스 12g 100개입이에요. 크리마가 살아 있어 진하고 고소하고, 100개입 한 통이면 온 가족 커피값 한 달은 해결돼요. (쿠팡 와우회원가 기준)",
-      "dateAdded": "2026-12-14",
-      "video": null
-    },
-    {
-      "id": 55,
-      "title": "다향 훈제오리, 600g, 1개",
-      "category": "먹거리",
-      "partner": "쿠팡",
-      "price": 9500,
-      "originalPrice": 16900,
-      "grade": "알뜰딜",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jsE12J1oB2",
-      "image": "images/dahyang-smoked-duck-600g.jpg",
-      "hook": "43% 할인! 16,900원 → 9,500원(7,400원 할인·100g당 1,583원꼴), 다향 훈제오리 600g이에요. 데워서 썰어 내면 저녁 반찬 한 접시가 바로 되고, 상품평 3만 7,908개에 한 달간 1,000명 넘게 산 상품이에요. 로켓프레시라 오늘 낮 12시 전에 주문하면 저녁 8시까지 와요(소비기한 12/23 이후 상품). (쿠팡 와우회원가 기준)",
-      "dateAdded": "2026-12-14",
-      "video": null
-    },
-    {
-      "id": 45,
-      "title": "양과말 털빠짐없는 무압박 수면양말 4P, FREE, 1세트",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 6550,
-      "originalPrice": 31900,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽",
-        "자취·살림픽"
-      ],
-      "url": "https://link.coupang.com/a/jrGzdIWzDw",
-      "image": "images/sleep-socks-4p.png",
-      "hook": "79% 할인! 31,900원 → 6,550원(25,350원 할인·1켤레당 1,638원꼴), 보들보들한 겨울 수면양말 4켤레 세트예요. 발목을 조이지 않는 무압박이라 잠잘 때 신고 있어도 편하고, 아이보리·모카베이지·초코브라운·그레이 네 색이에요. 리뷰 351개·한 달에 5,000명 넘게 산 상품이고 내일(월) 새벽 도착이에요. (쿠팡 와우회원가 기준)",
-      "dateAdded": "2026-12-13",
-      "video": null
-    },
-    {
       "id": 46,
       "title": "알텐바흐 인덕션 헥사 통5중 스텐 프라이팬, 26cm, 1개",
       "category": "생활템",
@@ -496,25 +499,6 @@
       "url": "https://link.coupang.com/a/jqZZIuanBc",
       "image": "images/centellian24-madeca-set.jpg",
       "hook": "79% 할인! 108,000원 → 22,320원(85,680원 할인), 마데카 크림 에이징 포커스 2개에 리프팅 아이크림 15ml까지 붙은 세트예요. 겨울철 건조해진 얼굴·눈가를 한 번에 챙기는 구성이고, 골드박스 리뷰 394개에 내일(월) 도착이에요. (쿠팡 와우회원가 기준)",
-      "dateAdded": "2026-12-13",
-      "video": null
-    },
-    {
-      "id": 43,
-      "title": "스카치브라이트 제로 스크래치 스펀지 수세미, 10개입, 1개",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 8590,
-      "originalPrice": 32250,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽",
-        "자취·살림픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jqZU9GPGEK",
-      "image": "images/scotchbrite-zero-scratch-sponge.jpg",
-      "hook": "73% 할인! 32,250원 → 8,590원(23,660원 할인·1개당 859원꼴), 3M 스카치브라이트 제로 스크래치 수세미 10개입이에요. 리뷰 9,999개가 넘는 스테디셀러라 코팅팬·냄비 안 긁고 설거지하기 좋아요. (쿠팡 와우회원가 기준)",
       "dateAdded": "2026-12-13",
       "video": null
     },
