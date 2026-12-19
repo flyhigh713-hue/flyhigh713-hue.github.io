@@ -4,6 +4,77 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "id": 86,
+      "title": "NICESUN 대용량 스마트 가습기 UV 살균 자동 습도 조절 2 in 1 디퓨저 겸용 가정용/사무실용 가습기 8L, 화이트, H10",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 56900,
+      "originalPrice": 269900,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "자취·살림픽"
+      ],
+      "url": "https://link.coupang.com/a/jCCHLpWfOS",
+      "image": "images/nicesun-smart-humidifier-8l.jpg",
+      "hook": "78% 할인! 269,900원 → 56,900원(213,000원 할인), NICESUN 대용량 스마트 가습기 8L 화이트 H10이에요. UV 살균·자동 습도 조절에 디퓨저까지 겸하는 8L 대용량이라 난방 켜둔 방이 건조할 때 껴두기 좋아요. 오늘 골드박스 4위 상품이고 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/20 확인)",
+      "dateAdded": "2026-12-20",
+      "video": null
+    },
+    {
+      "id": 87,
+      "title": "코멧 홈 누빔 매트리스 패드, 네이비",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 7890,
+      "originalPrice": 20900,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "자취·살림픽"
+      ],
+      "url": "https://link.coupang.com/a/jCCJISVL4u",
+      "image": "images/comet-quilted-mattress-pad-navy.jpg",
+      "hook": "62% 할인! 20,900원 → 7,890원(13,010원 할인), 코멧 홈 누빔 매트리스 패드 네이비예요. 도톰한 누빔 원단이라 겨울에 시트 밑에 한 장 깔아 두면 침대가 훨씬 따뜻하고, 고무줄 밴드로 고정돼서 자다가 들뜨지 않아요. 리뷰 3만 1,800개가 넘는 상품이고 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/20 확인)",
+      "dateAdded": "2026-12-20",
+      "video": null
+    },
+    {
+      "id": 88,
+      "title": "라네즈 주스팝 박스 립 틴트 4.5g, 1개, 4 디스코 코랄",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 6890,
+      "originalPrice": 16400,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽"
+      ],
+      "url": "https://link.coupang.com/a/jCCILosbCe",
+      "image": "images/laneige-juicepop-lip-tint-4-disco-coral.jpg",
+      "hook": "57% 할인! 16,400원 → 6,890원(9,510원 할인), 라네즈 주스팝 박스 립 틴트 4.5g 4 디스코 코랄이에요. 맑게 발리는 글로우 립 틴트에 하트 모양 미러 키링이 같이 든 박스 구성이라 가방 포인트나 선물용으로도 좋아요. 오늘 골드박스 6위 상품이고 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/20 확인)",
+      "dateAdded": "2026-12-20",
+      "video": null
+    },
+    {
+      "id": 89,
+      "title": "일리윤 세라마이드 아토 대용량 바디로션, 800ml, 1개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 19900,
+      "originalPrice": 34500,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jCCCFCIG4G",
+      "image": "images/illiyoon-ato-body-lotion-800.jpg",
+      "hook": "42% 할인! 34,500원 → 19,900원(14,600원 할인·100ml당 2,488원꼴), 일리윤 세라마이드 아토 대용량 바디로션 800ml예요. 리뷰 15만 3,500개가 넘는 일리윤 아토 라인의 대용량 바디로션이라 샤워 후 온 가족이 부담 없이 바르기 좋아요. 오늘 골드박스 18위 상품이고 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/20 확인)",
+      "dateAdded": "2026-12-20",
+      "video": null
+    },
+    {
       "id": 82,
       "title": "ELLE PARIS EXO 하이드라 수딩크림 [수분장벽 개선 임상], 100ml, 1개",
       "category": "뷰티",
@@ -396,24 +467,6 @@
       "shelfPinned": true
     },
     {
-      "id": 62,
-      "title": "일리윤 세라마이드 아토 로션, 175ml, 2개",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 11800,
-      "originalPrice": 36000,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽",
-        "자취·살림픽"
-      ],
-      "url": "https://link.coupang.com/a/jujDYYEefk",
-      "image": "images/illiyoon-ato-lotion-175-2.png",
-      "hook": "67% 할인! 36,000원 → 11,800원(24,200원 할인·100ml당 3,371원꼴), 일리윤 세라마이드 아토 로션 175ml 2개 구성이에요. 세라마이드·마데카소사이드가 들어간 민감·건조 피부용이고 향이 거의 없어 아이부터 어른까지 겨울에 같이 쓰기 좋아요. (쿠팡 와우회원가 기준)",
-      "dateAdded": "2026-12-15",
-      "video": null
-    },
-    {
       "id": 63,
       "title": "이니스프리 유채꿀 립밤 초보습, 3.5g, 2개",
       "category": "뷰티",
@@ -448,42 +501,6 @@
       "video": null
     },
     {
-      "id": 57,
-      "title": "폴메디슨 시그니처 바디로션 화이트머스크향, 1.077L, 2개",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 16560,
-      "originalPrice": 59600,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽",
-        "자취·살림픽"
-      ],
-      "url": "https://link.coupang.com/a/jtlSGfHEdg",
-      "image": "images/polmedison-body-lotion-white-musk-2.jpg",
-      "hook": "72% 할인! 59,600원 → 16,560원(43,040원 할인·100ml당 769원꼴), 폴메디슨 시그니처 바디로션 화이트머스크향 1.077L 2개예요. 바디로션 쿠팡랭킹 2위로 잡혀 있는 상품이고, 두 통 합치면 2.15L라 온 가족이 겨울 내내 쓰기 좋아요. (쿠팡 와우회원가 기준)",
-      "dateAdded": "2026-12-14",
-      "video": null
-    },
-    {
-      "id": 58,
-      "title": "카밀 핸드 앤 네일 크림 클래식, 100ml, 3개",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 7740,
-      "originalPrice": 21600,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jtlUEU0tQi",
-      "image": "images/camil-handnail-100-3.jpg",
-      "hook": "64% 할인! 21,600원 → 7,740원(13,860원 할인·100ml당 2,580원꼴), 카밀 핸드 앤 네일 크림 클래식 100ml 3개예요. 겨울에 손 트는 철이라 주방·가방·화장대에 하나씩 나눠 두기 좋고, 캐모마일 향이 은은해요. 핸드크림 쿠팡랭킹 2위로 잡혀 있는 상품이에요. (쿠팡 와우회원가 기준)",
-      "dateAdded": "2026-12-14",
-      "video": null
-    },
-    {
       "id": 56,
       "title": "밀스턴 초강력 외풍차단 창문 방풍비닐, 1.8×1.8m, 1개",
       "category": "생활템",
@@ -502,24 +519,6 @@
       "videoPinned": true,
       "videoPinTitle": "밀스턴 초강력 외풍차단 창문 방풍비닐",
       "videoPinNote": "1.8×1.8m 1개 기준 · 테이프 없이 1분"
-    },
-    {
-      "id": 44,
-      "title": "깨끗한나라 순수 시그니처 천연펄프 3겹 롤화장지, 27m, 30개입, 1개",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 13100,
-      "originalPrice": 27900,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jqZ2tWqblY",
-      "image": "images/clean-nara-tissue-30roll.jpg",
-      "hook": "53% 할인! 27,900원 → 13,100원(14,800원 할인·10m당 162원꼴), 깨끗한나라 순수 시그니처 3겹 롤화장지 27m 30롤이에요. 리뷰 9,999개가 넘는 기본템이라 겨울 장보기할 때 한 팩 쟁여두기 좋고 내일(월) 도착이에요. (쿠팡 와우회원가 기준)",
-      "dateAdded": "2026-12-13",
-      "video": null
     }
   ]
 }
