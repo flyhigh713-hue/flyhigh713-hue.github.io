@@ -4,6 +4,77 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "id": 94,
+      "title": "AHC 프로 샷 콜라 쥬비네이션 리프트 4 인트라 세럼, 40ml, 2개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 35980,
+      "originalPrice": 120000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽"
+      ],
+      "url": "https://link.coupang.com/a/jFWHZv80ui",
+      "image": "images/ahc-pro-shot-collagen-jubination-lift-4-intra-serum-40ml-2.jpg",
+      "hook": "70% 할인! 120,000원 → 35,980원(84,020원 할인·1개당 17,990원꼴), AHC 프로 샷 콜라 쥬비네이션 리프트 4 인트라 세럼 40ml 2개예요. AHC 리프트 라인의 인트라 세럼이고 평점 5.0(리뷰 1,557개)이에요. 건조하고 탄력이 떨어지는 겨울철 아침·저녁 세럼 단계로 쓰기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/22 확인)",
+      "dateAdded": "2026-12-22",
+      "video": null
+    },
+    {
+      "id": 95,
+      "title": "본트리 베리 에센스 선블럭 SPF50+ PA++++, 50ml, 4개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 24860,
+      "originalPrice": 80000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jFWKOiGx6y",
+      "image": "images/bontree-berry-essence-sunblock-spf50-4.jpg",
+      "hook": "68% 할인! 80,000원 → 24,860원(55,140원 할인·1개당 6,215원꼴), 본트리 베리 에센스 선블럭 SPF50+ PA++++ 50ml 4개예요. 평점 4.5에 리뷰가 6만 2,600개가 넘는 선블럭이에요. 4개 묶음이라 가방·화장대·차에 하나씩 두고 겨울에도 자외선 차단 겸 메이크업 전 베이스로 바르기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/22 확인)",
+      "dateAdded": "2026-12-22",
+      "video": null
+    },
+    {
+      "id": 96,
+      "title": "케라시스 프로폴리스 데미지 리페어 트리트먼트, 1L, 3개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 19570,
+      "originalPrice": 59700,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jFWNhVtiSa",
+      "image": "images/kerasys-propolis-damage-repair-treatment-1l-3.jpg",
+      "hook": "67% 할인! 59,700원 → 19,570원(40,130원 할인·1L당 6,523원꼴), 케라시스 프로폴리스 데미지 리페어 트리트먼트 1L 3개예요. 평점 5.0에 리뷰 2만 4,800개가 넘는 대용량 트리트먼트예요. 1L가 3통이라 온 가족이 샤워 후 넉넉히 바르기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/22 확인)",
+      "dateAdded": "2026-12-22",
+      "video": null
+    },
+    {
+      "id": 97,
+      "title": "해찬들 사계절 양념 듬뿍 쌈장, 500g, 6개",
+      "category": "먹거리",
+      "partner": "쿠팡",
+      "price": 12810,
+      "originalPrice": 36600,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jFWXJmvN7I",
+      "image": "images/haechandle-dukduk-ssamjang-500g-6.jpg",
+      "hook": "65% 할인! 36,600원 → 12,810원(23,790원 할인·1개당 2,135원꼴), 해찬들 사계절 양념 듬뿍 쌈장 500g 6개예요. 평점 5.0에 리뷰가 9만 6,900개가 넘는 쌈장이에요. 500g가 6개라 쌈·비빔밥·된장찌개 양념에 두고두고 쓰기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/22 확인)",
+      "dateAdded": "2026-12-22",
+      "video": null
+    },
+    {
       "id": 90,
       "title": "달바 화이트 트러플 너리싱 트리트먼트 마스크 25ml, 5개입, 4개",
       "category": "뷰티",
@@ -377,42 +448,6 @@
       "video": null
     },
     {
-      "id": 69,
-      "title": "베네베딩 극세사 발열 리버서블 차렵이불, 다크그레이, SS, 1개",
-      "category": "생활템",
-      "partner": "토스쇼핑",
-      "price": 27990,
-      "originalPrice": 176000,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://toss.shopping/_m/ppFvMXib",
-      "image": "images/benebeding-heat-reversible-blanket-ss.jpg",
-      "hook": "84% 할인! 176,000원 → 27,990원(148,010원 할인), 베네베딩 극세사 발열 리버서블 차렵이불 다크그레이 SS예요. 한쪽은 극세사, 한쪽은 발열 원단이라 뒤집어 덮을 수 있고 토스쇼핑 차렵이불 1위에 평점 4.6(리뷰 529개)이에요. 지금 30일 내 최저가이고 내일 도착해요.",
-      "dateAdded": "2026-12-16",
-      "video": null
-    },
-    {
-      "id": 70,
-      "title": "유한락스 곰팡이제거제, 600ml, 4개",
-      "category": "생활템",
-      "partner": "토스쇼핑",
-      "price": 8900,
-      "originalPrice": 24000,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽",
-        "자취·살림픽"
-      ],
-      "url": "https://toss.shopping/_m/17EV1Evc",
-      "image": "images/yuhan-lox-mold-remover-600ml-4.jpg",
-      "hook": "62% 할인! 24,000원 → 8,900원(15,100원 할인·1개당 2,225원꼴), 유한락스 곰팡이제거제 600ml 4개예요. 겨울에 욕실·창틀에 곰팡이 올라올 때 뿌려 두기 좋고, 지금 30일 내 최저가예요. 내일 도착해요.",
-      "dateAdded": "2026-12-16",
-      "video": null
-    },
-    {
       "id": 71,
       "title": "메르헨트 딥 모이스춰 바세린 바디로션, 1L, 2개",
       "category": "뷰티",
@@ -446,41 +481,6 @@
       "image": "images/raedai-madepure-eye-cream-40ml-3.jpg",
       "hook": "86% 할인! 75,000원 → 9,890원(65,110원 할인·1개당 3,297원꼴), 레이데이 마데퓨어 재생 크림 40ml 1+1+1(총 3개)예요. 토스쇼핑 아이크림 1위에 평점 4.4(리뷰 6,098개)이고, 눈가·팔자주름에 얇게 펴 바르기 좋아요. 내일 도착해요.",
       "dateAdded": "2026-12-16",
-      "video": null
-    },
-    {
-      "id": 67,
-      "title": "햇반 즉석밥 작은공기, 130g, 36개",
-      "category": "먹거리",
-      "partner": "쿠팡",
-      "price": 27500,
-      "originalPrice": 61200,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽",
-        "자취·살림픽"
-      ],
-      "url": "https://link.coupang.com/a/ju0CH1tyuW",
-      "image": "images/haetban-small-rice-130g-36.jpg",
-      "hook": "55% 할인! 61,200원 → 27,500원(33,700원 할인·1개당 764원꼴), 햇반 즉석밥 작은공기 130g 36개예요. 작은 공기라 남기지 않고 먹기 좋고, 36개면 한 달 반은 넉넉해요. 밥하기 귀찮은 날 전자레인지에 2분이면 끝나요. (쿠팡 와우회원가 기준)",
-      "dateAdded": "2026-12-15",
-      "video": null
-    },
-    {
-      "id": 68,
-      "title": "푸마바디웨어 여성용 소프트 피치기모 퓨징 내복 발열내의 상하의 세트",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 14510,
-      "originalPrice": 37000,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽"
-      ],
-      "url": "https://link.coupang.com/a/ju0Fm54uo9",
-      "image": "images/puma-women-fleece-innerset.jpg",
-      "hook": "60% 할인! 37,000원 → 14,510원(22,490원 할인), 푸마바디웨어 여성용 소프트 피치기모 퓨징 내복 상하의 세트예요. 기모 안감에 봉제선 없는 퓨징 방식이라 겉옷 안에 입어도 두께가 덜 보이고, 얇게 입고도 따뜻해요. (쿠팡 와우회원가 기준)",
-      "dateAdded": "2026-12-15",
       "video": null
     },
     {
