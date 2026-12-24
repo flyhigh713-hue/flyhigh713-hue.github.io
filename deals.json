@@ -4,6 +4,79 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "id": 106,
+      "title": "충성 포켓용 핫팩 대형 160g, 30개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 13200,
+      "originalPrice": 29620,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jKU12Gigk8",
+      "image": "images/chungsung-hot-pack-160g-30.jpg",
+      "hook": "55% 할인! 29,620원 → 13,200원(16,420원 할인·1개당 440원꼴), 충성 포켓용 핫팩 대형 160g 30개예요. 오늘 쿠팡 골드박스 1위 상품이고 평점 5.0에 리뷰 2만 1,600개가 넘어요. 겨울에 주머니·가방에 하나씩 넣어 두기 좋은 대용량 핫팩이에요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/25 확인)",
+      "dateAdded": "2026-12-25",
+      "video": null
+    },
+    {
+      "id": 107,
+      "title": "미샤 올 어라운드 세이프 블록 아쿠아 선크림 SPF50+ PA++++, 50ml, 3개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 15430,
+      "originalPrice": 51000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jKU3VFrhV6",
+      "image": "images/missha-all-around-safe-block-aqua-sunscreen-50-3.png",
+      "hook": "69% 할인! 51,000원 → 15,430원(35,570원 할인·50ml당 5,143원꼴), 미샤 올 어라운드 세이프 블록 아쿠아 선크림 SPF50+ PA++++ 50ml 3개예요. 평점 5.0에 리뷰 1만 4,600개가 넘는 선크림이에요. 겨울에도 자외선 차단 겸 메이크업 전 베이스로 바르기 좋고, 3개 묶음이라 가방·화장대에 하나씩 두기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/25 확인)",
+      "dateAdded": "2026-12-25",
+      "video": null
+    },
+    {
+      "id": 108,
+      "title": "듀오덤 스팟패치 혼합형 여드름패치, 60개입, 3개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 21900,
+      "originalPrice": 69000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jKU5z4UpJA",
+      "image": "images/duoderm-spot-patch-60-3.png",
+      "hook": "68% 할인! 69,000원 → 21,900원(47,100원 할인·1개당 7,300원꼴), 듀오덤 스팟패치 혼합형 여드름패치 60개입 3개예요. 평점 5.0에 리뷰 3,362개예요. 요즘 유튜브 쇼츠에서도 자주 보이는 하이드로콜로이드 여드름 패치라, 트러블 부위에 붙여 두면 가려 주고 화장도 잘 먹어요. 60개입 3세트(총 180매)라 두고두고 쓰기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/25 확인)",
+      "dateAdded": "2026-12-25",
+      "video": null
+    },
+    {
+      "id": 109,
+      "title": "코멧 코팅 논슬립 옷걸이, 그레이, 30개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 6090,
+      "originalPrice": 21000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "자취·살림픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jKU7hCzdiS",
+      "image": "images/comet-coated-non-slip-hanger-gray-30.jpg",
+      "hook": "71% 할인! 21,000원 → 6,090원(14,910원 할인·1개당 203원꼴), 코멧 코팅 논슬립 옷걸이 그레이 30개예요. 평점 5.0에 리뷰 7만 6,800개가 넘는 옷걸이예요. 미끄럼 방지 코팅이라 니트·셔츠가 흘러내리지 않고, 얇아서 옷장에 옷이 더 많이 걸려요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/25 확인)",
+      "dateAdded": "2026-12-25",
+      "video": null
+    },
+    {
       "id": 102,
       "title": "자동 과일 깎는 기계, 1세트",
       "category": "생활템",
@@ -358,41 +431,6 @@
       "video": null
     },
     {
-      "id": 82,
-      "title": "ELLE PARIS EXO 하이드라 수딩크림 [수분장벽 개선 임상], 100ml, 1개",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 6080,
-      "originalPrice": 30000,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽"
-      ],
-      "url": "https://link.coupang.com/a/jAXHgH3Ud2",
-      "image": "images/elleparis-exo-hydra-soothing-cream.jpg",
-      "hook": "79% 할인! 30,000원 → 6,080원(23,920원 할인), ELLE PARIS EXO 하이드라 수딩크림 100ml예요. 히알루론산·세라마이드 들어간 수분장벽 개선 크림이라 겨울에 당기는 얼굴에 바르기 좋고, 100ml 큰 용량이에요. (쿠팡 와우회원가 기준·12/19 확인)",
-      "dateAdded": "2026-12-19",
-      "video": null
-    },
-    {
-      "id": 83,
-      "title": "코멧 국내생산 심플한 팬트리 정리함, 화이트, 6개",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 10190,
-      "originalPrice": 23500,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽",
-        "자취·살림픽"
-      ],
-      "url": "https://link.coupang.com/a/jAXJOB3QLQ",
-      "image": "images/comet-pantry-organizer-6.jpg",
-      "hook": "56% 할인! 23,500원 → 10,190원(13,310원 할인), 코멧 국내생산 심플한 팬트리 정리함 화이트 6개예요. 냉장고 옆·팬트리·수납장 칸에 넣으면 간식·양념·잡동사니가 한 번에 정리돼요. (쿠팡 와우회원가 기준·12/19 확인)",
-      "dateAdded": "2026-12-19",
-      "video": null
-    },
-    {
       "id": 84,
       "title": "아브카 아토 100시간 초고보습 베이비 크림, 200ml, 1개",
       "category": "뷰티",
@@ -448,40 +486,6 @@
       "videoPinned": true,
       "videoPinTitle": "코멧 결로방지 물흡수 테이프",
       "videoPinNote": "5cm x 5m · 창틀에 붙이면 끝"
-    },
-    {
-      "id": 80,
-      "title": "휘슬러 에센 레드 실리콘 볶음스푼, 혼합 색상, 1개",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 15990,
-      "originalPrice": 56000,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽"
-      ],
-      "url": "https://link.coupang.com/a/jziMZG9BfM",
-      "image": "images/whistler-silicone-spoon.jpg",
-      "hook": "71% 할인! 56,000원 → 15,990원(40,010원 할인), 휘슬러 에센 레드 실리콘 볶음스푼이에요. 코팅팬·냄비 안 긁는 실리콘 재질이라 볶음 요리할 때 편하고, 브랜드 주방도구라 집들이·명절 선물로도 괜찮아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준)",
-      "dateAdded": "2026-12-18",
-      "video": null
-    },
-    {
-      "id": 81,
-      "title": "조지아 크래프트 아메리카노, 470ml, 24개",
-      "category": "먹거리",
-      "partner": "쿠팡",
-      "price": 17480,
-      "originalPrice": 46000,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽"
-      ],
-      "url": "https://link.coupang.com/a/jziOm7rWxg",
-      "image": "images/georgia-craft-americano-470-24.jpg",
-      "hook": "62% 할인! 46,000원 → 17,480원(28,520원 할인·1캔당 728원꼴), 조지아 크래프트 아메리카노 470ml 24캔이에요. 진하고 깔끔한 맛이라 아침에 한 캔씩 챙겨 마시기 좋고, 24캔이면 한 달은 넉넉해요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준)",
-      "dateAdded": "2026-12-18",
-      "video": null
     },
     {
       "id": 61,
