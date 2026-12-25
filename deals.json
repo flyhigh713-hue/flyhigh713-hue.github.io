@@ -4,6 +4,77 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "id": 110,
+      "title": "마리엔메이 트라넥사믹산 + 글루타티온 아이크림 기획세트, 30g, 1개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 9900,
+      "originalPrice": 20500,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jMz5dp5H1E",
+      "image": "images/marienmay-tranexamic-glutathione-eye-cream-set-30.png",
+      "hook": "51% 할인! 20,500원 → 9,900원(10,600원 할인), 마리엔메이 트라넥사믹산 + 글루타티온 아이크림 기획세트 30g 1개예요. 오늘 쿠팡 골드박스 1위 상품이고 평점 5.0에 리뷰 244개예요. 트라넥사믹산·글루타티온 성분을 담은 눈가 집중 케어 아이크림 기획세트예요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/26 확인)",
+      "dateAdded": "2026-12-26",
+      "video": null
+    },
+    {
+      "id": 111,
+      "title": "카밀 핸드크림 클래식, 5개, 100ml",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 11400,
+      "originalPrice": 36000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jMz6WFnBPE",
+      "image": "images/camil-hand-cream-classic-5-100ml.jpg",
+      "hook": "68% 할인! 36,000원 → 11,400원(24,600원 할인·1개당 2,280원꼴), 카밀 핸드크림 클래식 100ml 5개예요. 평점 5.0에 리뷰 5만 4,653개가 넘는 핸드크림이에요. 겨울에 손이 자주 트는 계절에 가방·화장대·주방에 하나씩 두고 쓰기 좋은 5개 구성이에요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/26 확인)",
+      "dateAdded": "2026-12-26",
+      "video": null
+    },
+    {
+      "id": 112,
+      "title": "듀이트리 울트라 S4 스네일 에멀전, 150ml, 1개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 10460,
+      "originalPrice": 34000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽"
+      ],
+      "url": "https://link.coupang.com/a/jMAhiCHMPc",
+      "image": "images/duitree-ultra-s4-snail-emulsion-150ml.jpg",
+      "hook": "69% 할인! 34,000원 → 10,460원(23,540원 할인), 듀이트리 울트라 S4 스네일 에멀전 150ml 1개예요. 평점 5.0에 리뷰 2,010개예요. 달팽이 점액 여과물 성분을 담은 데일리 보습 에멀전으로, 건조한 겨울철 세안 후 피부결 정돈에 쓰기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/26 확인)",
+      "dateAdded": "2026-12-26",
+      "video": null
+    },
+    {
+      "id": 113,
+      "title": "비비고 한우사골곰탕, 500g, 20개",
+      "category": "먹거리",
+      "partner": "쿠팡",
+      "price": 23220,
+      "originalPrice": 70000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jMAaddSvD2",
+      "image": "images/bibigo-hanwoo-sagol-gomtang-500g-20.jpg",
+      "hook": "66% 할인! 70,000원 → 23,220원(46,780원 할인·1개당 1,161원꼴), 비비고 한우사골곰탕 500g 20개예요. 평점 5.0에 리뷰 3만 8,825개가 넘는 사골곰탕이에요. 한우 사골로 우려낸 국물이라 밥 말아 먹거나 떡국·국물요리에 한 팩씩 꺼내 쓰기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/26 확인)",
+      "dateAdded": "2026-12-26",
+      "video": null
+    },
+    {
       "id": 106,
       "title": "충성 포켓용 핫팩 대형 160g, 30개",
       "category": "생활템",
@@ -360,42 +431,6 @@
       "video": null
     },
     {
-      "id": 86,
-      "title": "NICESUN 대용량 스마트 가습기 UV 살균 자동 습도 조절 2 in 1 디퓨저 겸용 가정용/사무실용 가습기 8L, 화이트, H10",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 56900,
-      "originalPrice": 269900,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽",
-        "자취·살림픽"
-      ],
-      "url": "https://link.coupang.com/a/jCCHLpWfOS",
-      "image": "images/nicesun-smart-humidifier-8l.jpg",
-      "hook": "78% 할인! 269,900원 → 56,900원(213,000원 할인), NICESUN 대용량 스마트 가습기 8L 화이트 H10이에요. UV 살균·자동 습도 조절에 디퓨저까지 겸하는 8L 대용량이라 난방 켜둔 방이 건조할 때 껴두기 좋아요. 오늘 골드박스 4위 상품이고 내일 도착해요. (쿠팡 와우회원가 기준·12/20 확인)",
-      "dateAdded": "2026-12-20",
-      "video": null
-    },
-    {
-      "id": 87,
-      "title": "코멧 홈 누빔 매트리스 패드, 네이비",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 7890,
-      "originalPrice": 20900,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽",
-        "자취·살림픽"
-      ],
-      "url": "https://link.coupang.com/a/jCCJISVL4u",
-      "image": "images/comet-quilted-mattress-pad-navy.jpg",
-      "hook": "62% 할인! 20,900원 → 7,890원(13,010원 할인), 코멧 홈 누빔 매트리스 패드 네이비예요. 도톰한 누빔 원단이라 겨울에 시트 밑에 한 장 깔아 두면 침대가 훨씬 따뜻하고, 고무줄 밴드로 고정돼서 자다가 들뜨지 않아요. 리뷰 3만 1,800개가 넘는 상품이고 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/20 확인)",
-      "dateAdded": "2026-12-20",
-      "video": null
-    },
-    {
       "id": 88,
       "title": "라네즈 주스팝 박스 립 틴트 4.5g, 1개, 4 디스코 코랄",
       "category": "뷰티",
@@ -428,42 +463,6 @@
       "image": "images/illiyoon-ato-body-lotion-800.jpg",
       "hook": "42% 할인! 34,500원 → 19,900원(14,600원 할인·100ml당 2,488원꼴), 일리윤 세라마이드 아토 대용량 바디로션 800ml예요. 리뷰 15만 3,500개가 넘는 일리윤 아토 라인의 대용량 바디로션이라 샤워 후 온 가족이 부담 없이 바르기 좋아요. 오늘 골드박스 18위 상품이고 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/20 확인)",
       "dateAdded": "2026-12-20",
-      "video": null
-    },
-    {
-      "id": 84,
-      "title": "아브카 아토 100시간 초고보습 베이비 크림, 200ml, 1개",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 6320,
-      "originalPrice": 13000,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽",
-        "자취·살림픽"
-      ],
-      "url": "https://link.coupang.com/a/jAXIAYIDF6",
-      "image": "images/abka-ato-baby-cream-200.jpg",
-      "hook": "51% 할인! 13,000원 → 6,320원(6,680원 할인), 아브카 아토 100시간 초고보습 베이비 크림 200ml예요. 아이 얼굴·팔·다리에 발라 주기 좋은 고보습 크림이라 겨울철 건조할 때 한 통 두면 든든해요. (쿠팡 와우회원가 기준·12/19 확인)",
-      "dateAdded": "2026-12-19",
-      "video": null
-    },
-    {
-      "id": 85,
-      "title": "일리윤 세라마이드 아토 집중 바디크림 무향, 500ml, 1개",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 19940,
-      "originalPrice": 34500,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jAXC7yrsk0",
-      "image": "images/illiyoon-ato-body-cream-500.jpg",
-      "hook": "42% 할인! 34,500원 → 19,940원(14,560원 할인), 일리윤 세라마이드 아토 집중 바디크림 무향 500ml예요. 똑딜에서 클릭이 가장 많이 나온 일리윤 라인의 진한 보습 바디크림이라, 샤워 후 팔·다리 당길 때 쓰기 좋아요. (쿠팡 와우회원가 기준·12/19 확인)",
-      "dateAdded": "2026-12-19",
       "video": null
     },
     {
