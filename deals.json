@@ -4,6 +4,77 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "id": 115,
+      "title": "AHC 내추럴 퍼펙션 프레쉬 선 스틱 SPF50+ PA++++, 22g, 1개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 12710,
+      "originalPrice": 43000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jOeL9BtGpM",
+      "image": "images/ahc-natural-perfection-fresh-sun-stick-22g.jpg",
+      "hook": "70% 할인! 43,000원 → 12,710원(30,290원 할인), AHC 내추럴 퍼펙션 프레쉬 선 스틱 SPF50+ PA++++ 22g 1개예요. 오늘 쿠팡파트너스 뷰티 할인율 랭킹 1위 상품이고 평점 4.5에 리뷰 18,575개예요. 땀에 강한 프레쉬 선 스틱이라 겨울 야외활동·등산 갈 때 덧바르기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/27 확인)",
+      "dateAdded": "2026-12-27",
+      "video": null
+    },
+    {
+      "id": 116,
+      "title": "라운드랩 1025 독도 수분 워터겔 마스크 30ml, 1개입, 30개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 40350,
+      "originalPrice": 120000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jOeQsoF2qG",
+      "image": "images/roundlab-1025-dokdo-water-gel-mask-30.jpg",
+      "hook": "66% 할인! 120,000원 → 40,350원(79,650원 할인), 라운드랩 1025 독도 수분 워터겔 마스크 30ml 30개입이에요. 평점 5.0에 리뷰 5,751개예요. 독도 해양심층수를 담은 수분 워터겔 마스크라 건조한 겨울 저녁 홈케어용이에요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/27 확인)",
+      "dateAdded": "2026-12-27",
+      "video": null
+    },
+    {
+      "id": 117,
+      "title": "비플레인 녹두 약산성 클렌징폼 120ml + 80ml 기획세트, 200ml, 1세트",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 14860,
+      "originalPrice": 35000,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jOeOeIEKSy",
+      "image": "images/beplain-mung-bean-mild-acidic-cleansing-foam-200ml.jpg",
+      "hook": "57% 할인! 35,000원 → 14,860원(20,140원 할인), 비플레인 녹두 약산성 클렌징폼 120ml + 80ml 기획세트 200ml 1세트예요. 오늘 쿠팡 골드박스 상품이고 평점 5.0에 리뷰 7,853개예요. 녹두 추출물을 담은 약산성 폼이라 겨울에도 당김 적게 세안할 수 있어요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/27 확인)",
+      "dateAdded": "2026-12-27",
+      "video": null
+    },
+    {
+      "id": 118,
+      "title": "Romeooera 대나무섬유 대나무숯 경추베개 3D 지퍼형커버, 3개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 22060,
+      "originalPrice": 164280,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽"
+      ],
+      "url": "https://link.coupang.com/a/jOeSzFGliu",
+      "image": "images/romeooera-bamboo-charcoal-neck-pillow-3.jpg",
+      "hook": "86% 할인! 164,280원 → 22,060원(142,220원 할인), Romeooera 대나무섬유 대나무숯 경추베개 3D 입체 지퍼형커버 3개예요. 오늘 쿠팡 골드박스 상품이고 평점 4.5에 리뷰 277개예요. 목을 받쳐 주는 인체공학 3D 입체 설계라 옆으로 자는 분들께 좋아요. 로켓배송(판매자 로켓)·내일 도착이에요. (쿠팡 와우회원가 기준·12/27 확인)",
+      "dateAdded": "2026-12-27",
+      "video": null
+    },
+    {
       "id": 114,
       "title": "KEALA 눌러서 자르는 김밥틀 (로켓직구)",
       "category": "생활템",
@@ -380,42 +451,6 @@
       "video": null
     },
     {
-      "id": 90,
-      "title": "달바 화이트 트러플 너리싱 트리트먼트 마스크 25ml, 5개입, 4개",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 29900,
-      "originalPrice": 100000,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jEhwZNXF92",
-      "image": "images/dalba-white-truffle-treatment-mask.png",
-      "hook": "70% 할인! 100,000원 → 29,900원(70,100원 할인·1매당 1,495원꼴), 달바 화이트 트러플 너리싱 트리트먼트 마스크 25ml 5개입 4개(총 20매)예요. 오늘 할인율 랭킹 1위 상품이고 평점 5.0(리뷰 5,121개)이에요. 건조한 겨울에 얼굴이 당길 때 한 장 붙여 두기 좋은 영양 마스크예요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/21 확인)",
-      "dateAdded": "2026-12-21",
-      "video": null
-    },
-    {
-      "id": 91,
-      "title": "팔도 비락식혜, 238ml, 48개",
-      "category": "먹거리",
-      "partner": "쿠팡",
-      "price": 21220,
-      "originalPrice": 62400,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jEhyrMLROm",
-      "image": "images/paldo-birak-sikhye-238-48.png",
-      "hook": "65% 할인! 62,400원 → 21,220원(41,180원 할인·1캔당 442원꼴), 팔도 비락식혜 238ml 48개예요. 평점 5.0에 리뷰 16만 개가 넘는 상품이라 온 가족이 두고 마시기 좋아요. 48개면 한 달은 넉넉해서 손님 올 때 한 캔씩 꺼내 주기 편해요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/21 확인)",
-      "dateAdded": "2026-12-21",
-      "video": null
-    },
-    {
       "id": 92,
       "title": "빌리프 모이스춰라이징 립밤, 코랄, 3g, 2개",
       "category": "뷰티",
@@ -448,41 +483,6 @@
       "image": "images/cetaphil-moisturizing-cream-550.jpg",
       "hook": "56% 할인! 30,600원 → 13,450원(17,150원 할인·100g당 2,445원꼴), 세타필 모이스춰라이징 크림 550g이에요. 오늘 골드박스 1위 상품이고 평점 5.0에 리뷰가 8만 7,000개가 넘어요. 건조한 피부용 대용량 보습 크림이라 겨울에 얼굴·팔·다리에 두루 바르기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/21 확인)",
       "dateAdded": "2026-12-21",
-      "video": null
-    },
-    {
-      "id": 88,
-      "title": "라네즈 주스팝 박스 립 틴트 4.5g, 1개, 4 디스코 코랄",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 6890,
-      "originalPrice": 16400,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽"
-      ],
-      "url": "https://link.coupang.com/a/jCCILosbCe",
-      "image": "images/laneige-juicepop-lip-tint-4-disco-coral.jpg",
-      "hook": "57% 할인! 16,400원 → 6,890원(9,510원 할인), 라네즈 주스팝 박스 립 틴트 4.5g 4 디스코 코랄이에요. 맑게 발리는 글로우 립 틴트에 하트 모양 미러 키링이 같이 든 박스 구성이라 가방 포인트나 선물용으로도 좋아요. 오늘 골드박스 6위 상품이고 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/20 확인)",
-      "dateAdded": "2026-12-20",
-      "video": null
-    },
-    {
-      "id": 89,
-      "title": "일리윤 세라마이드 아토 대용량 바디로션, 800ml, 1개",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 19900,
-      "originalPrice": 34500,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jCCCFCIG4G",
-      "image": "images/illiyoon-ato-body-lotion-800.jpg",
-      "hook": "42% 할인! 34,500원 → 19,900원(14,600원 할인·100ml당 2,488원꼴), 일리윤 세라마이드 아토 대용량 바디로션 800ml예요. 리뷰 15만 3,500개가 넘는 일리윤 아토 라인의 대용량 바디로션이라 샤워 후 온 가족이 부담 없이 바르기 좋아요. 오늘 골드박스 18위 상품이고 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/20 확인)",
-      "dateAdded": "2026-12-20",
       "video": null
     },
     {
