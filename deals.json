@@ -4,6 +4,26 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "id": 114,
+      "title": "KEALA 눌러서 자르는 김밥틀 (로켓직구)",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 12220,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jIRe5dqsg0",
+      "image": "images/gimbap-mold-keala.jpg",
+      "hook": "김·밥·속재료 넣고 뚜껑으로 꾹 누른 뒤, 홈대로 자르면 한입 크기 김밥 완성! 12,220원부터(작은 사각 초밥틀 기준·기본 옵션 13,690원·로켓직구·12/24 확인). 똑딜연구소 영상에서 소개한 #114 아이템이에요.",
+      "dateAdded": "2026-12-26",
+      "video": null,
+      "videoPinned": true,
+      "videoPinTitle": "눌러서 자르는 김밥틀",
+      "videoPinNote": "#114 · 뚜껑 꾹 누르면 한입 김밥 완성 · 12,220원~"
+    },
+    {
       "id": 110,
       "title": "마리엔메이 트라넥사믹산 + 글루타티온 아이크림 기획세트, 30g, 1개",
       "category": "뷰티",
@@ -165,7 +185,7 @@
       "video": null,
       "videoPinned": true,
       "videoPinTitle": "자동 과일 깎는 기계, 1세트",
-      "videoPinNote": "사과 꽂고 손잡이만 돌리면 껍질이 술술 · 10,400원"
+      "videoPinNote": "#102 · 사과 꽂고 손잡이만 돌리면 껍질이 술술 · 10,400원"
     },
     {
       "id": 103,

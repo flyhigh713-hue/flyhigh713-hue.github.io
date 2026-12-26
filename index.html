@@ -400,7 +400,15 @@
     box-shadow:0 2px 6px -2px rgba(0,0,0,.45);
   }
   .vpin-body{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+  .vpin-kickerrow{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
   .vpin-kicker{font-size:10.5px;font-weight:800;letter-spacing:-.01em;color:var(--accent-ink)}
+  .vpin-num{
+    flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    height:19px;padding:0 7px;border-radius:999px;
+    background:var(--accent);color:#fff;
+    font-size:11px;font-weight:800;letter-spacing:0;font-variant-numeric:tabular-nums;
+    box-shadow:0 6px 12px -8px rgba(232,69,43,.95);
+  }
   .vpin-title{
     font-size:13.5px;font-weight:800;line-height:1.3;letter-spacing:-.035em;color:var(--ink);
     display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
@@ -419,20 +427,44 @@
   }
   .vpin-cta svg{width:13px;height:13px}
 
+  /* 바로 아래 영상에서 소개한 다른 아이템(102번 사과깎기 등) — 1클릭 이동 */
+  .vpin-more{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+  .vpin-more[hidden]{display:none}
+  .vpin-mini{
+    display:flex;align-items:center;gap:9px;
+    padding:7px 10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);
+    box-shadow:0 1px 2px rgba(31,27,24,.03);
+    transition:transform .16s ease,box-shadow .2s ease;
+  }
+  .vpin-mini:hover{box-shadow:0 1px 2px rgba(31,27,24,.05),0 14px 26px -24px rgba(31,27,24,.75)}
+  .vpin-mini:active{transform:scale(.994)}
+  .vpin-mini-thumb{flex:0 0 auto;width:40px;height:40px;border-radius:10px;overflow:hidden;background:#F1EAE2}
+  .vpin-mini-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .vpin-mini-body{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:1px}
+  .vpin-mini-top{display:flex;align-items:center;gap:6px;min-width:0}
+  .vpin-mini-name{font-size:12.5px;font-weight:800;letter-spacing:-.03em;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .vpin-mini-meta{font-size:11px;font-weight:600;color:var(--ink-3);letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .vpin-mini-go{flex:0 0 auto;font-size:11px;font-weight:800;color:var(--accent-ink);white-space:nowrap}
+  .vpin-mini .vpin-num{height:18px;padding:0 7px;font-size:10.5px;box-shadow:none}
+
   @media (min-width:720px){
     .vpin{margin-top:20px}
     .vpin-link{padding:12px 16px;gap:16px}
     .vpin-thumb{width:84px;height:84px}
     .vpin-title{font-size:15px}
     .vpin-kicker{font-size:11.5px}
+    .vpin-num{height:21px;padding:0 8px;font-size:12px}
     .vpin-now{font-size:17px}
     .vpin-cta{height:38px;padding:0 16px;font-size:13px}
+    .vpin-more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+    .vpin-mini-thumb{width:44px;height:44px}
   }
 
   @media (max-width:520px){
     .vpin-link{padding:10px;gap:10px;border-radius:16px}
     .vpin-thumb{width:56px;height:56px;border-radius:11px}
     .vpin-kicker{font-size:10px}
+    .vpin-num{height:18px;padding:0 6px;font-size:10.5px}
     .vpin-title{font-size:13px;line-height:1.28}
     .vpin-rate{font-size:12px}
     .vpin-now{font-size:16px}
@@ -442,6 +474,12 @@
     .vpin-play{width:18px;height:18px;font-size:7px}
     .vpin-cta{width:32px;height:32px;padding:0}
     .vpin-cta-text{display:none}
+    .vpin-more{gap:5px;margin-top:6px}
+    .vpin-mini{padding:6px 8px;gap:8px;border-radius:12px}
+    .vpin-mini-thumb{width:36px;height:36px;border-radius:9px}
+    .vpin-mini-name{font-size:12px}
+    .vpin-mini-meta{font-size:10.5px}
+    .vpin-mini-go{display:none}
   }
 
   /* ---------- open chat banner ---------- */
@@ -1298,15 +1336,6 @@
 </header>
 
 <main class="wrap">
-  <section class="shelf" id="shelf" aria-label="문 앞 매대" hidden>
-    <div class="shelf-head">
-      <span class="shelf-kicker">🛒 문 앞 매대</span>
-      <h2 class="shelf-title">지금 제일 잘 나가는 3</h2>
-      <span class="shelf-sub">똑딜 반응 좋은 순 · 바로 담아두세요</span>
-    </div>
-    <div id="shelfBody"></div>
-  </section>
-
   <section class="vpin" id="videoPin" aria-label="방금 영상에서 본 그 아이템" hidden>
     <a class="vpin-link" id="videoPinLink" href="#" target="_blank" rel="sponsored nofollow noopener">
       <span class="vpin-thumb">
@@ -1314,7 +1343,10 @@
         <span class="vpin-play" aria-hidden="true">▶</span>
       </span>
       <span class="vpin-body">
-        <span class="vpin-kicker">🎬 방금 영상에서 본 그 아이템!</span>
+        <span class="vpin-kickerrow">
+          <span class="vpin-kicker">🎬 방금 영상에서 본 그 아이템!</span>
+          <b class="vpin-num" id="videoPinNum" hidden></b>
+        </span>
         <strong class="vpin-title" id="videoPinTitle"></strong>
         <span class="vpin-meta">
           <span class="vpin-rate" id="videoPinRate" hidden></span>
@@ -1328,6 +1360,16 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
       </span>
     </a>
+    <div class="vpin-more" id="videoPinMore" aria-label="영상에서 소개한 다른 아이템" hidden></div>
+  </section>
+
+  <section class="shelf" id="shelf" aria-label="문 앞 매대" hidden>
+    <div class="shelf-head">
+      <span class="shelf-kicker">🛒 문 앞 매대</span>
+      <h2 class="shelf-title">지금 제일 잘 나가는 3</h2>
+      <span class="shelf-sub">똑딜 반응 좋은 순 · 바로 담아두세요</span>
+    </div>
+    <div id="shelfBody"></div>
   </section>
 
   <section class="hero" id="hero" aria-label="오늘의 할인 요약" hidden>
@@ -1576,6 +1618,8 @@
     videoPin: document.getElementById("videoPin"),
     videoPinLink: document.getElementById("videoPinLink"),
     videoPinImg: document.getElementById("videoPinImg"),
+    videoPinNum: document.getElementById("videoPinNum"),
+    videoPinMore: document.getElementById("videoPinMore"),
     videoPinTitle: document.getElementById("videoPinTitle"),
     videoPinRate: document.getElementById("videoPinRate"),
     videoPinNow: document.getElementById("videoPinNow"),
@@ -2629,13 +2673,39 @@
 
   /* ---------- 🎬 최상단 고정 카드: 방금 영상에서 본 그 아이템 ---------- */
 
+  function videoPinMiniHtml(deal) {
+    var num = deal.num ? '<b class="vpin-num">#' + esc(deal.num) + "</b>" : "";
+    var thumb = deal.image
+      ? '<span class="vpin-mini-thumb"><img src="' + esc(deal.image) + '" alt="" loading="lazy" decoding="async"></span>'
+      : "";
+    var name = deal.pinTitle || deal.title;
+    var meta = deal.pinNote || deal.priceLabel || "";
+    return '<a class="vpin-mini" href="' + esc(deal.url) + '" target="_blank" rel="sponsored nofollow noopener"' +
+      ' data-deal-id="' + esc(deal.id) + '" data-deal-title="' + esc(deal.title) + '" data-partner="' + esc(deal.partner.label) + '">' +
+      thumb +
+      '<span class="vpin-mini-body">' +
+        '<span class="vpin-mini-top">' + num + '<span class="vpin-mini-name">' + esc(name) + "</span></span>" +
+        '<span class="vpin-mini-meta">' + esc(meta) + "</span>" +
+      "</span>" +
+      '<span class="vpin-mini-go">보러가기 →</span>' +
+    "</a>";
+  }
+
   function renderVideoPin() {
-    var pinned = null;
-    for (var i = 0; i < state.deals.length; i++) {
-      if (state.deals[i].pinned) { pinned = state.deals[i]; break; }
-    }
-    if (!pinned || !pinned.url) {
+    /* videoPinned 상품을 최신순으로 정렬해 맨 위 1순위(최신 영상 상품)를 크게,
+       나머지(102번 사과깎기 등)는 바로 아래에 1클릭 이동 카드로 보여 줍니다. */
+    var pinnedList = state.deals.filter(function (d) { return d.pinned && d.url; });
+    pinnedList.sort(function (a, b) {
+      if (b.ts !== a.ts) return b.ts - a.ts;
+      return a.index - b.index;
+    });
+    var pinned = pinnedList.length ? pinnedList[0] : null;
+    if (!pinned) {
       el.videoPin.hidden = true;
+      if (el.videoPinMore) {
+        el.videoPinMore.innerHTML = "";
+        el.videoPinMore.hidden = true;
+      }
       return;
     }
 
@@ -2643,6 +2713,11 @@
     el.videoPinLink.setAttribute("data-deal-id", pinned.id);
     el.videoPinLink.setAttribute("data-deal-title", pinned.title);
     el.videoPinLink.setAttribute("data-partner", pinned.partner.label);
+
+    if (el.videoPinNum) {
+      el.videoPinNum.textContent = pinned.num ? "#" + pinned.num : "";
+      el.videoPinNum.hidden = !pinned.num;
+    }
 
     el.videoPinTitle.textContent = pinned.pinTitle || pinned.title;
     el.videoPinNow.textContent = pinned.priceLabel || "";
@@ -2664,6 +2739,17 @@
       el.videoPinLink.classList.remove("is-noimg");
     } else {
       el.videoPinLink.classList.add("is-noimg");
+    }
+
+    if (el.videoPinMore) {
+      var rest = pinnedList.slice(1);
+      if (rest.length) {
+        el.videoPinMore.innerHTML = rest.map(videoPinMiniHtml).join("");
+        el.videoPinMore.hidden = false;
+      } else {
+        el.videoPinMore.innerHTML = "";
+        el.videoPinMore.hidden = true;
+      }
     }
 
     el.videoPin.hidden = false;
@@ -3100,6 +3186,19 @@
         deal_id: el.videoPinLink.getAttribute("data-deal-id") || "",
         deal_title: el.videoPinLink.getAttribute("data-deal-title") || "",
         partner: el.videoPinLink.getAttribute("data-partner") || ""
+      });
+    });
+  }
+
+  /* 최상단 바로 아래 다른 영상 상품(102번 등) 클릭도 같이 집계합니다. */
+  if (el.videoPinMore) {
+    el.videoPinMore.addEventListener("click", function (event) {
+      var a = event.target.closest ? event.target.closest("a[data-deal-id]") : null;
+      if (!a) return;
+      track("deal_click", {
+        deal_id: a.getAttribute("data-deal-id") || "",
+        deal_title: a.getAttribute("data-deal-title") || "",
+        partner: a.getAttribute("data-partner") || ""
       });
     });
   }
