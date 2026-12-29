@@ -4,6 +4,77 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "id": 128,
+      "title": "AHC 텐 레볼루션 리얼 아이크림 포 페이스, 35ml, 4개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 29060,
+      "originalPrice": 92000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jTdUekEgF2",
+      "image": "images/ahc-ten-revolution-real-eye-cream-for-face-35ml-4.png",
+      "hook": "68% 할인! 92,000원 → 29,060원(62,940원 할인·1개당 7,265원꼴), AHC 텐 레볼루션 리얼 아이크림 포 페이스 35ml 4개예요. 오늘 쿠팡파트너스 뷰티 할인율 랭킹 상품이고 평점 5.0에 리뷰 14,513개예요. 눈가에 바르는 아이크림을 얼굴 전체에도 쓸 수 있는 제품이라 건조한 겨울에 4개 넉넉하게 써요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/30 확인)",
+      "dateAdded": "2026-12-30",
+      "video": null
+    },
+    {
+      "id": 129,
+      "title": "폴메디슨 옴므 워터화이트닝 스킨로션 올인원 에센스, 211ml, 2개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 15580,
+      "originalPrice": 50000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jTdWT2Y2Ng",
+      "image": "images/polymedison-homme-all-in-one-essence-211-2.jpg",
+      "hook": "68% 할인! 50,000원 → 15,580원(34,420원 할인), 폴메디슨 옴므 워터화이트닝 스킨로션 올인원 에센스 211ml 2개예요. 오늘 쿠팡파트너스 뷰티 할인율 랭킹 상품이고 평점 4.5에 리뷰 21,090개예요. 남성용 스킨·로션을 하나로 합친 올인원 에센스라 남편·아들 셋이 바르기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/30 확인)",
+      "dateAdded": "2026-12-30",
+      "video": null
+    },
+    {
+      "id": 130,
+      "title": "비네이쳐스 마디에데 근육 관절패치, 40매입, 1개, 1g",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 7030,
+      "originalPrice": 19500,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jTdZIlFBW8",
+      "image": "images/beneatures-madiede-joint-patch-40.jpg",
+      "hook": "63% 할인! 19,500원 → 7,030원(12,470원 할인·1매당 176원꼴), 비네이쳐스 마디에데 근육 관절패치 40매입이에요. 오늘 쿠팡 골드박스 상품이고 평점 4.5에 리뷰 14,823개예요. 어깨·무릎·허리가 뻐근할 때 붙이는 관절패치 40매라 부모님·남편 관절 케어에 챙겨 두기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/30 확인)",
+      "dateAdded": "2026-12-30",
+      "video": null
+    },
+    {
+      "id": 131,
+      "title": "스탠리 퀜처 H2.0 플로우스테이트 텀블러, 로즈쿼츠 2.0, 1.18L, 1개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 29510,
+      "originalPrice": 64000,
+      "grade": "특가",
+      "picks": [
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jTd16HM9N6",
+      "image": "images/stanley-quencher-h2-flowstate-tumbler-rose-quartz-118.jpg",
+      "hook": "53% 할인! 64,000원 → 29,510원(34,490원 할인), 스탠리 퀜처 H2.0 플로우스테이트 텀블러 1.18L 로즈쿼츠 2.0이에요. 오늘 쿠팡 골드박스 상품이고 평점 5.0에 리뷰 51,860개예요. 손잡이와 빨대 뚜껑이 달린 대용량 보온·보냉 텀블러라 겨울 내내 따뜻한 차를 오래 마실 수 있어요. 유튜브 '텀블러 인기 순위' 1위에 오르고 인스타에서 텀블러 꾸미기로 인기 많은 대세템이에요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/30 확인)",
+      "dateAdded": "2026-12-30",
+      "video": null
+    },
+    {
       "id": 123,
       "title": "아이린 코니 소파 뒤 틈새 수납장 슬림 사이드 테이블, 화이트",
       "category": "생활템",
@@ -420,76 +491,6 @@
       "videoPinned": true,
       "videoPinTitle": "자동 과일 깎는 기계, 1세트",
       "videoPinNote": "#102 · 사과 꽂고 손잡이만 돌리면 껍질이 술술 · 10,400원"
-    },
-    {
-      "id": 103,
-      "title": "달바 화이트 트러플 프라임 인텐시브 세럼, 100ml x 2개 + 50ml, 1세트",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 35530,
-      "originalPrice": 121000,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽"
-      ],
-      "url": "https://link.coupang.com/a/jJf56fW09A",
-      "image": "images/dalba-white-truffle-serum-100x2-50.jpg",
-      "hook": "70% 할인! 121,000원 → 35,530원(85,470원 할인·100ml당 14,212원꼴), 달바 화이트 트러플 프라임 인텐시브 세럼 100ml 2개 + 50ml 세트예요. 오늘 골드박스 상품이고 평점 5.0에 리뷰 2,396개예요. 겨울에 건조해진 얼굴에 한두 방울 바르는 글로우 세럼이에요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/24 확인)",
-      "dateAdded": "2026-12-24",
-      "video": null
-    },
-    {
-      "id": 104,
-      "title": "해피바스 오리지널 컬렉션 비누 체리블로섬향, 90g, 12개입",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 11340,
-      "originalPrice": 35700,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽"
-      ],
-      "url": "https://link.coupang.com/a/jJf7Cs9Lsy",
-      "image": "images/happybath-cherry-blossom-soap-90-12.jpg",
-      "hook": "68% 할인! 35,700원 → 11,340원(24,360원 할인·1개당 945원꼴), 해피바스 오리지널 컬렉션 비누 체리블로섬향 90g 12개입이에요. 평점 5.0에 리뷰 8,282개예요. 체리블로섬 향이 은은하게 남는 목욕 비누라 12개를 한 번에 사두면 온 가족이 겨울 내내 써요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/24 확인)",
-      "dateAdded": "2026-12-24",
-      "video": null
-    },
-    {
-      "id": 105,
-      "title": "코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 2개",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 20770,
-      "originalPrice": 39900,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jJf9aA2hDU",
-      "image": "images/comet-toilet-roll-30m-30-x2.jpg",
-      "hook": "47% 할인! 39,900원 → 20,770원(19,130원 할인·롤 1개당 346원꼴), 코멧 순백 3겹 라벤더 바닐라 롤화장지 30m 30롤 2팩(총 60롤)이에요. 오늘 골드박스 1위 상품이고 평점 5.0에 리뷰 97만 개가 넘어요. 도톰한 3겹에 은은한 라벤더 바닐라 향이에요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/24 확인)",
-      "dateAdded": "2026-12-24",
-      "video": null
-    },
-    {
-      "id": 101,
-      "title": "미샤 비폴렌 리뉴 앰풀러, 40ml, 2개",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 20160,
-      "originalPrice": 64000,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jHBaU1iHN6",
-      "image": "images/missha-bee-pollen-renew-ampouler-40-2.jpg",
-      "hook": "68% 할인! 64,000원 → 20,160원(43,840원 할인·1개당 10,080원꼴), 미샤 비폴렌 리뉴 앰풀러 40ml 2개예요. 평점 5.0에 리뷰 1만 5,000개가 넘는 미샤 대표 안티에이징 앰풀러라, 건조하고 탄력이 떨어지는 요즘 아침·저녁 한 방울씩 쓰기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/23 확인)",
-      "dateAdded": "2026-12-23",
-      "video": null
     },
     {
       "id": 77,
