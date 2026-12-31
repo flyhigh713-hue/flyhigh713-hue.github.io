@@ -4,6 +4,80 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "id": 136,
+      "title": "글라스락 렌지쿡 촉촉한 햇밥용기 정사각, 코코넛밀크, 6개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 19300,
+      "originalPrice": 67500,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "자취·살림픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jWxpv5DErI",
+      "image": "images/glasslock-rengicook-rice-container-6.jpg",
+      "hook": "71% 할인! 67,500원 → 19,300원(48,200원 할인), 글라스락 렌지쿡 촉촉한 햇밥용기 정사각 코코넛밀크 6개예요. 오늘 쿠팡 골드박스 역대 최저가 상품이고 평점 5.0에 리뷰 7,021개예요. 전자레인지·냉동실·식기세척기 사용 가능한 강화유리 밥용기 6개 세트라 밥을 소분해 얼려 두고 하나씩 데워 먹기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·1/1 확인)",
+      "dateAdded": "2027-01-01",
+      "video": null
+    },
+    {
+      "id": 137,
+      "title": "시투와이 퓨어 아쿠아 휩 클렌징 폼, 220ml, 5개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 18380,
+      "originalPrice": 60000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "자취·살림픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jWxrMj26zQ",
+      "image": "images/c2y-pure-aqua-whip-cleansing-foam-220ml-5.jpg",
+      "hook": "69% 할인! 60,000원 → 18,380원(41,620원 할인), 시투와이 퓨어 아쿠아 휩 클렌징 폼 220ml 5개예요. 오늘 쿠팡파트너스 뷰티 할인율 랭킹 상품이고 평점 5.0에 리뷰 18,339개예요. 220ml 대용량 클렌징 폼 5개 묶음이라 온 가족이 오래 쓰기 좋고 100ml당 1,671원꼴이에요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·1/1 확인)",
+      "dateAdded": "2027-01-01",
+      "video": null
+    },
+    {
+      "id": 138,
+      "title": "일리윤 세라마이드 아토 집중크림, 230ml, 1개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 10590,
+      "originalPrice": 22900,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jWxkeChz4e",
+      "image": "images/illiyoon-ceramide-ato-intensive-cream-230ml.jpg",
+      "hook": "53% 할인! 22,900원 → 10,590원(12,310원 할인), 일리윤 세라마이드 아토 집중크림 230ml예요. 오늘 쿠팡 골드박스 와우회원가 역대 최저(일반회원가 13,300원)이고 평점 5.0에 리뷰 3만 개가 넘어요. 세라마이드로 피부 장벽을 잡아 주는 겨울 보습 크림이라 건조한 날 저녁에 듬뿍 바르기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·1/1 확인)",
+      "dateAdded": "2027-01-01",
+      "video": null
+    },
+    {
+      "id": 139,
+      "title": "유닉스 세라믹 판고데기, 혼합색상, UCI-A2521N",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 17500,
+      "originalPrice": 35000,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jWxmSLMIAm",
+      "image": "images/unix-ceramic-flat-iron-uci-a2521n.jpg",
+      "hook": "50% 할인! 35,000원 → 17,500원(17,500원 할인), 유닉스 세라믹 판고데기 UCI-A2521N예요. 오늘 쿠팡 골드박스 와우회원가 역대 최저(일반회원가 22,500원·네이버 최저가 29,900원)이고 평점 4.5에 리뷰 3만 2천 개가 넘어요. 세라믹 판 고데기라 매일 아침 머리 정리하기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·1/1 확인)",
+      "dateAdded": "2027-01-01",
+      "video": null
+    },
+    {
       "id": 132,
       "title": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 일반용 액체세제 리필, 1.8L, 2개",
       "category": "생활템",
@@ -400,77 +474,6 @@
       "videoPinned": true,
       "videoPinTitle": "눌러서 자르는 김밥틀",
       "videoPinNote": "#114 · 뚜껑 꾹 누르면 한입 김밥 완성 · 12,220원~"
-    },
-    {
-      "id": 110,
-      "title": "마리엔메이 트라넥사믹산 + 글루타티온 아이크림 기획세트, 30g, 1개",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 9900,
-      "originalPrice": 20500,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jMz5dp5H1E",
-      "image": "images/marienmay-tranexamic-glutathione-eye-cream-set-30.png",
-      "hook": "51% 할인! 20,500원 → 9,900원(10,600원 할인), 마리엔메이 트라넥사믹산 + 글루타티온 아이크림 기획세트 30g 1개예요. 오늘 쿠팡 골드박스 1위 상품이고 평점 5.0에 리뷰 244개예요. 트라넥사믹산·글루타티온 성분을 담은 눈가 집중 케어 아이크림 기획세트예요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/26 확인)",
-      "dateAdded": "2026-12-26",
-      "video": null
-    },
-    {
-      "id": 111,
-      "title": "카밀 핸드크림 클래식, 5개, 100ml",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 11400,
-      "originalPrice": 36000,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jMz6WFnBPE",
-      "image": "images/camil-hand-cream-classic-5-100ml.jpg",
-      "hook": "68% 할인! 36,000원 → 11,400원(24,600원 할인·1개당 2,280원꼴), 카밀 핸드크림 클래식 100ml 5개예요. 평점 5.0에 리뷰 5만 4,653개가 넘는 핸드크림이에요. 겨울에 손이 자주 트는 계절에 가방·화장대·주방에 하나씩 두고 쓰기 좋은 5개 구성이에요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/26 확인)",
-      "dateAdded": "2026-12-26",
-      "video": null
-    },
-    {
-      "id": 112,
-      "title": "듀이트리 울트라 S4 스네일 에멀전, 150ml, 1개",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 10460,
-      "originalPrice": 34000,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽"
-      ],
-      "url": "https://link.coupang.com/a/jMAhiCHMPc",
-      "image": "images/duitree-ultra-s4-snail-emulsion-150ml.jpg",
-      "hook": "69% 할인! 34,000원 → 10,460원(23,540원 할인), 듀이트리 울트라 S4 스네일 에멀전 150ml 1개예요. 평점 5.0에 리뷰 2,010개예요. 달팽이 점액 여과물 성분을 담은 데일리 보습 에멀전으로, 건조한 겨울철 세안 후 피부결 정돈에 쓰기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/26 확인)",
-      "dateAdded": "2026-12-26",
-      "video": null
-    },
-    {
-      "id": 113,
-      "title": "비비고 한우사골곰탕, 500g, 20개",
-      "category": "먹거리",
-      "partner": "쿠팡",
-      "price": 23220,
-      "originalPrice": 70000,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jMAaddSvD2",
-      "image": "images/bibigo-hanwoo-sagol-gomtang-500g-20.jpg",
-      "hook": "66% 할인! 70,000원 → 23,220원(46,780원 할인·1개당 1,161원꼴), 비비고 한우사골곰탕 500g 20개예요. 평점 5.0에 리뷰 3만 8,825개가 넘는 사골곰탕이에요. 한우 사골로 우려낸 국물이라 밥 말아 먹거나 떡국·국물요리에 한 팩씩 꺼내 쓰기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/26 확인)",
-      "dateAdded": "2026-12-26",
-      "video": null
     },
     {
       "id": 102,
