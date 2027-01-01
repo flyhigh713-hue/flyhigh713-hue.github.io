@@ -4,6 +4,80 @@
   "openChatLabel": "실시간 핫딜 오픈채팅방 입장하기",
   "deals": [
     {
+      "id": 140,
+      "title": "HanilMedical 전기요 HL-203D(22), 그레이, L (135 x 180 cm)",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 22860,
+      "originalPrice": 87300,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "자취·살림픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jYb2XmFZRI",
+      "image": "images/hanilmedical-electric-blanket-hl-203d-22.png",
+      "hook": "73% 할인! 87,300원 → 22,860원(64,440원 할인), HanilMedical 전기요 HL-203D(22) 그레이 L(135×180cm)예요. 쿠팡 전기요 판매 1위 한일의료기 탄소열선 전기요이고 평점 4.5에 리뷰 1만 4천 개가 넘어요. 오늘 쿠팡 골드박스 와우회원가 역대 최저(일반회원가 26,900원)라 한파에 침대·소파용으로 챙겨 두기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·1/2 확인)",
+      "dateAdded": "2027-01-02",
+      "video": null
+    },
+    {
+      "id": 141,
+      "title": "유노아 시카 엑소좀 53 케어샷 앰플, 50ml, 1개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 16000,
+      "originalPrice": 50000,
+      "grade": "초특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jYcqG9VoES",
+      "image": "images/eunoa-cica-exosome-53-careshot-ampoule-50ml.png",
+      "hook": "68% 할인! 50,000원 → 16,000원(34,000원 할인), 유노아 시카 엑소좀 53 케어샷 앰플 50ml예요. 오늘 쿠팡파트너스 뷰티 할인율 랭킹 상품이고 평점 5.0에 리뷰 1,731개예요. 시카 진정에 엑소좀을 담은 앰플이라 환절기·겨울에 예민해진 피부 진정과 보습에 쓰기 좋아요. 무신사 판매가 26,000원보다 1만 원 저렴해요. (쿠팡 와우회원가 기준·1/2 확인)",
+      "dateAdded": "2027-01-02",
+      "video": null
+    },
+    {
+      "id": 142,
+      "title": "티스 딥 오프 클렌징 오일, 280ml, 1개",
+      "category": "뷰티",
+      "partner": "쿠팡",
+      "price": 7100,
+      "originalPrice": 19000,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jYb0AMeSWW",
+      "image": "images/tis-deep-off-cleansing-oil-280ml.jpg",
+      "hook": "62% 할인! 19,000원 → 7,100원(11,900원 할인), 티스 딥 오프 클렌징 오일 280ml예요. 오늘 쿠팡 골드박스 와우회원가 역대 최저(일반회원가 8,370원)이고 평점 5.0에 리뷰 1만 개가 넘어요. 메이크업과 피지·각질을 한 번에 녹여 내는 클렌징 오일이라 건조한 겨울 저녁 세안에 쓰기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·1/2 확인)",
+      "dateAdded": "2027-01-02",
+      "video": null
+    },
+    {
+      "id": 143,
+      "title": "피지 모락셀라 냄새제거 세탁세제 코튼향, 2.1L, 1개입, 1개",
+      "category": "생활템",
+      "partner": "쿠팡",
+      "price": 12300,
+      "originalPrice": 30900,
+      "grade": "특가",
+      "picks": [
+        "4050·주부픽",
+        "자취·살림픽",
+        "인기픽"
+      ],
+      "url": "https://link.coupang.com/a/jYb8oZ32ib",
+      "image": "images/piji-moracella-odor-removing-detergent-2-1l.jpg",
+      "hook": "60% 할인! 30,900원 → 12,300원(18,600원 할인), 피지 모락셀라 냄새제거 세탁세제 코튼향 2.1L예요. 오늘 쿠팡 골드박스 상품이고 평점 5.0에 리뷰 4만 2천 개가 넘어요. 실내건조 빨래에서 나는 쉰내 제거에 특화된 세제라 겨울철 집안 빨래에 쓰기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·1/2 확인)",
+      "dateAdded": "2027-01-02",
+      "video": null
+    },
+    {
       "id": 136,
       "title": "글라스락 렌지쿡 촉촉한 햇밥용기 정사각, 코코넛밀크, 6개",
       "category": "생활템",
@@ -382,77 +456,6 @@
       "image": "images/illy-decaffeinato-capsule-coffee-30.jpg",
       "hook": "50% 할인! 20,000원 → 10,000원(10,000원 할인), 일리 디카페이나토 캡슐커피 6.7g 30개입이에요. 오늘 쿠팡 골드박스 상품이고 평점 5.0에 리뷰 13,265개예요. 카페인을 줄인 일리 에스프레소 캡슐이라 집에서 홈카페 즐기기 좋아요. 로켓배송·무료배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/28 확인)",
       "dateAdded": "2026-12-28",
-      "video": null
-    },
-    {
-      "id": 115,
-      "title": "AHC 내추럴 퍼펙션 프레쉬 선 스틱 SPF50+ PA++++, 22g, 1개",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 12710,
-      "originalPrice": 43000,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jOeL9BtGpM",
-      "image": "images/ahc-natural-perfection-fresh-sun-stick-22g.jpg",
-      "hook": "70% 할인! 43,000원 → 12,710원(30,290원 할인), AHC 내추럴 퍼펙션 프레쉬 선 스틱 SPF50+ PA++++ 22g 1개예요. 오늘 쿠팡파트너스 뷰티 할인율 랭킹 1위 상품이고 평점 4.5에 리뷰 18,575개예요. 땀에 강한 프레쉬 선 스틱이라 겨울 야외활동·등산 갈 때 덧바르기 좋아요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/27 확인)",
-      "dateAdded": "2026-12-27",
-      "video": null
-    },
-    {
-      "id": 116,
-      "title": "라운드랩 1025 독도 수분 워터겔 마스크 30ml, 1개입, 30개",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 40350,
-      "originalPrice": 120000,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jOeQsoF2qG",
-      "image": "images/roundlab-1025-dokdo-water-gel-mask-30.jpg",
-      "hook": "66% 할인! 120,000원 → 40,350원(79,650원 할인), 라운드랩 1025 독도 수분 워터겔 마스크 30ml 30개입이에요. 평점 5.0에 리뷰 5,751개예요. 독도 해양심층수를 담은 수분 워터겔 마스크라 건조한 겨울 저녁 홈케어용이에요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/27 확인)",
-      "dateAdded": "2026-12-27",
-      "video": null
-    },
-    {
-      "id": 117,
-      "title": "비플레인 녹두 약산성 클렌징폼 120ml + 80ml 기획세트, 200ml, 1세트",
-      "category": "뷰티",
-      "partner": "쿠팡",
-      "price": 14860,
-      "originalPrice": 35000,
-      "grade": "특가",
-      "picks": [
-        "4050·주부픽",
-        "인기픽"
-      ],
-      "url": "https://link.coupang.com/a/jOeOeIEKSy",
-      "image": "images/beplain-mung-bean-mild-acidic-cleansing-foam-200ml.jpg",
-      "hook": "57% 할인! 35,000원 → 14,860원(20,140원 할인), 비플레인 녹두 약산성 클렌징폼 120ml + 80ml 기획세트 200ml 1세트예요. 오늘 쿠팡 골드박스 상품이고 평점 5.0에 리뷰 7,853개예요. 녹두 추출물을 담은 약산성 폼이라 겨울에도 당김 적게 세안할 수 있어요. 로켓배송이라 내일 도착해요. (쿠팡 와우회원가 기준·12/27 확인)",
-      "dateAdded": "2026-12-27",
-      "video": null
-    },
-    {
-      "id": 118,
-      "title": "Romeooera 대나무섬유 대나무숯 경추베개 3D 지퍼형커버, 3개",
-      "category": "생활템",
-      "partner": "쿠팡",
-      "price": 22060,
-      "originalPrice": 164280,
-      "grade": "초특가",
-      "picks": [
-        "4050·주부픽"
-      ],
-      "url": "https://link.coupang.com/a/jOeSzFGliu",
-      "image": "images/romeooera-bamboo-charcoal-neck-pillow-3.jpg",
-      "hook": "86% 할인! 164,280원 → 22,060원(142,220원 할인), Romeooera 대나무섬유 대나무숯 경추베개 3D 입체 지퍼형커버 3개예요. 오늘 쿠팡 골드박스 상품이고 평점 4.5에 리뷰 277개예요. 목을 받쳐 주는 인체공학 3D 입체 설계라 옆으로 자는 분들께 좋아요. 로켓배송(판매자 로켓)·내일 도착이에요. (쿠팡 와우회원가 기준·12/27 확인)",
-      "dateAdded": "2026-12-27",
       "video": null
     },
     {
